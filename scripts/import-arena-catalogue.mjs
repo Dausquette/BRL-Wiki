@@ -24,7 +24,7 @@ const names = (process.argv[3] ?? '').split(',').map(n => n.trim()).filter(Boole
 const NAMES = names ? new RegExp(`\\s*\\((?:${names})[^)]*\\)|[^\\n.(]*\\b(${names})\\b[^\\n.)]*\\.?`, 'g') : /(?!)/g;
 // Le catalogue est un document de travail : on retire ce qui s'adresse à son auteur.
 const clean = s => (s ?? '').replace(/\s*\((à nommer|à renommer|nom proposé|proposé|décidé[^)]*|à confirmer)\)/gi, '')
-  .replace(/\(proposé : /g, '(').replace(/ \(valeurs de la session[^)]*\)/g, '').replace(/\b(Proposé|Ma proposition)\s*:\s*/g, '').replace(/ ; plafond retiré/g, '').replace(/Attention\s*:.*session.*$/gim, '').replace(/ \(déjà là\)/g, ' (déjà en jeu)').replace(/À créer\.\s*/g, '').replace(/^Essaie le calculateur.*$/gim, '')
+  .replace(/^Avis de \S+\s*:.*$/gim, '').replace(/\s*\([^()]*conseillé[^()]*\)/g, '').replace(/\(proposé : /g, '(').replace(/ \(valeurs de la session[^)]*\)/g, '').replace(/\b(Proposé|Ma proposition)\s*:\s*/g, '').replace(/ ; plafond retiré/g, '').replace(/Attention\s*:.*session.*$/gim, '').replace(/ \(déjà là\)/g, ' (déjà en jeu)').replace(/À créer\.\s*/g, '').replace(/^Essaie le calculateur.*$/gim, '')
   .replace(/^(\S+ le remplit\.|Supprimé par \S+\.)$/g, '').replace(/\(ta phrase s'arrête là\)/g, '').replace(NAMES, '').replace(/[ \t]+/g, ' ').replace(/ ([.,])/g, '$1').trim();
 const ACTION = { 'Coup léger': 'coup-leger', 'Coup lourd': 'coup-lourd', 'Arbalète': 'sort-projectile', 'Canon': 'sort-de-controle', 'Ruée légère': 'coup-leger', 'Tourbillon': 'coup-leger', 'Ruée lourde': 'coup-lourd', 'Parade': 'sort-de-parade', 'Esquive': 'sort-d-esquive', 'Ultime': 'sort-ultimate' };
 const STATE_NAMES = new Set(['Brûlure', 'Saignement', 'Vulnérable', 'Gel', 'Effroi', 'Empoisonnement', 'Chaos', 'Courroux']);

@@ -96,21 +96,19 @@
     "id": "m-offensif",
     "name": "Malin offensif",
     "kind": "malin",
-    "family": "Attaque et dégâts",
-    "status": "draft",
-    "effect": "+15 % (×1,15) sur l'Attaque, la vitesse d'attaque, la Puissance, la chance de critique, les dégâts critiques et les dégâts du sweet spot.",
-    "malus": "−10 % sur la vie, l'armure et la vitesse de déplacement.",
+    "family": "Dégâts",
+    "status": "wip",
+    "effect": "Attaque, vitesse d'attaque, Puissance, chance de critique, dégâts critiques et dégâts du sweet spot : chaque stat ×1,15.",
+    "malus": "PV max, armure et vitesse de déplacement −10 %.",
     "stats": [
       "att",
       "aspd",
       "pow",
       "crit",
       "critd",
-      "ssm",
-      "hp",
-      "armor",
-      "ms"
-    ]
+      "ssm"
+    ],
+    "nameTbd": true
   },
   {
     "id": "m-reste",
@@ -138,11 +136,10 @@
     "kind": "mythique",
     "family": "Sort de parade",
     "status": "wip",
-    "effect": "Belle CDR et étourdissement plus long d'1 s.",
+    "effect": "Belle CDR.",
     "quest": "Réussir X parades.",
     "stats": [
-      "cdr",
-      "pst"
+      "cdr"
     ]
   },
   {
@@ -285,10 +282,10 @@
     "family": "Applique un état",
     "status": "draft",
     "effect": "Le sort projectile applique Saignement.",
-    "legendary": "À définir.",
+    "legendary": "L'étourdissement d'un ennemi qui saigne dure 2 s de plus, au lieu d'1.",
     "price": "300",
     "stats": [
-      "fat"
+      "pst"
     ],
     "states": [
       "saignement"
@@ -568,7 +565,8 @@
     "effect": "Fenêtre du sweet spot plus longue.",
     "price": "250",
     "stats": [
-      "ssw"
+      "ssw",
+      "gold"
     ],
     "values": [
       {
@@ -580,7 +578,8 @@
           "+3 images"
         ]
       }
-    ]
+    ],
+    "legendary": "Prime de chasse : chaque ennemi que tu tues te donne de l'or, 5 % de ses PV max."
   },
   {
     "id": "sweet-degats",
@@ -898,7 +897,8 @@
         ]
       }
     ],
-    "nameTbd": true
+    "nameTbd": true,
+    "legendary": "Ton coup lourd vole 5 d'armure à chaque ennemi touché, pendant 10 s (20 au plus par ennemi, 40 au plus pour toi)."
   },
   {
     "id": "vie-pow",
@@ -1230,5 +1230,405 @@
     "status": "wip",
     "effect": "Ressource rare du groupe, faite pour nourrir un compagnon et le faire monter de niveau. Une se cache dans une maison du [[poi:monde-1.royaume-de-koka|royaume de Koka]]. Elle ne sert encore à rien tant que les compagnons ne sont pas dans le jeu.",
     "model": "sucrerie-elfique"
+  },
+  {
+    "id": "ps-bretteur",
+    "name": "Stats du bretteur",
+    "kind": "partage",
+    "family": "Plusieurs stats",
+    "status": "draft",
+    "effect": "Un peu de chaque : Attaque, vitesse d'attaque, PV.",
+    "legendary": "Chacune de ces stats est multipliée par 1,05.",
+    "price": "300",
+    "stats": [
+      "att",
+      "aspd",
+      "hp"
+    ],
+    "values": [
+      {
+        "stat": "att",
+        "values": [
+          "+2",
+          "+4",
+          "+7",
+          "+7"
+        ]
+      },
+      {
+        "stat": "aspd",
+        "values": [
+          "+1 %",
+          "+2 %",
+          "+3 %",
+          "+3 %"
+        ]
+      },
+      {
+        "stat": "hp",
+        "values": [
+          "+8",
+          "+14",
+          "+22",
+          "+22"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "ps-assassin",
+    "name": "Stats de l'assassin",
+    "kind": "partage",
+    "family": "Plusieurs stats",
+    "status": "draft",
+    "effect": "Un peu de chaque : chance de critique, dégâts critiques, vitesse de déplacement.",
+    "legendary": "Chacune de ces stats est multipliée par 1,05.",
+    "price": "300",
+    "stats": [
+      "crit",
+      "critd",
+      "ms"
+    ],
+    "values": [
+      {
+        "stat": "crit",
+        "values": [
+          "+2 %",
+          "+4 %",
+          "+6 %",
+          "+6 %"
+        ]
+      },
+      {
+        "stat": "critd",
+        "values": [
+          "+0,03",
+          "+0,06",
+          "+0,1",
+          "+0,1"
+        ]
+      },
+      {
+        "stat": "ms",
+        "values": [
+          "+8 cm/s",
+          "+14 cm/s",
+          "+22 cm/s",
+          "+22 cm/s"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "ps-mage",
+    "name": "Stats du mage",
+    "kind": "partage",
+    "family": "Plusieurs stats",
+    "status": "draft",
+    "effect": "Un peu de chaque : Puissance, CDR, portée des sorts.",
+    "legendary": "Chacune de ces stats est multipliée par 1,05.",
+    "price": "300",
+    "stats": [
+      "pow",
+      "cdr",
+      "range"
+    ],
+    "values": [
+      {
+        "stat": "pow",
+        "values": [
+          "+4",
+          "+7",
+          "+12",
+          "+12"
+        ]
+      },
+      {
+        "stat": "cdr",
+        "values": [
+          "+1 %",
+          "+3 %",
+          "+5 %",
+          "+5 %"
+        ]
+      },
+      {
+        "stat": "range",
+        "values": [
+          "+3 %",
+          "+5 %",
+          "+8 %",
+          "+8 %"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "ps-mixte",
+    "name": "Stats du héros mixte",
+    "kind": "partage",
+    "family": "Plusieurs stats",
+    "status": "draft",
+    "effect": "Un peu de chaque : Attaque, Puissance, chance de critique, dégâts du sweet spot.",
+    "legendary": "Chacune de ces stats est multipliée par 1,05.",
+    "price": "300",
+    "stats": [
+      "att",
+      "pow",
+      "crit",
+      "ssm"
+    ],
+    "values": [
+      {
+        "stat": "att",
+        "values": [
+          "+2",
+          "+3",
+          "+5",
+          "+5"
+        ]
+      },
+      {
+        "stat": "pow",
+        "values": [
+          "+2",
+          "+4",
+          "+7",
+          "+7"
+        ]
+      },
+      {
+        "stat": "crit",
+        "values": [
+          "+1 %",
+          "+2 %",
+          "+3 %",
+          "+3 %"
+        ]
+      },
+      {
+        "stat": "ssm",
+        "values": [
+          "+0,02",
+          "+0,04",
+          "+0,07",
+          "+0,07"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "ps-gardien",
+    "name": "Stats du gardien",
+    "kind": "partage",
+    "family": "Plusieurs stats",
+    "status": "draft",
+    "effect": "Un peu de chaque : PV, armure, résistance aux effets, Ténacité.",
+    "legendary": "Chacune de ces stats est multipliée par 1,05.",
+    "price": "300",
+    "stats": [
+      "hp",
+      "armor",
+      "res",
+      "ten"
+    ],
+    "values": [
+      {
+        "stat": "hp",
+        "values": [
+          "+12",
+          "+20",
+          "+32",
+          "+32"
+        ]
+      },
+      {
+        "stat": "armor",
+        "values": [
+          "+3",
+          "+6",
+          "+10",
+          "+10"
+        ]
+      },
+      {
+        "stat": "res",
+        "values": [
+          "+2 %",
+          "+4 %",
+          "+6 %",
+          "+6 %"
+        ]
+      },
+      {
+        "stat": "ten",
+        "values": [
+          "+2 %",
+          "+4 %",
+          "+6 %",
+          "+6 %"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "ps-coureur",
+    "name": "Stats du coureur",
+    "kind": "partage",
+    "family": "Plusieurs stats",
+    "status": "draft",
+    "effect": "Un peu de chaque : vitesse de déplacement, vitesse d'attaque, recharge de l'esquive.",
+    "legendary": "Chacune de ces stats est multipliée par 1,05.",
+    "price": "300",
+    "stats": [
+      "ms",
+      "aspd",
+      "dcd"
+    ],
+    "values": [
+      {
+        "stat": "ms",
+        "values": [
+          "+10 cm/s",
+          "+18 cm/s",
+          "+28 cm/s",
+          "+28 cm/s"
+        ]
+      },
+      {
+        "stat": "aspd",
+        "values": [
+          "+1 %",
+          "+2 %",
+          "+4 %",
+          "+4 %"
+        ]
+      },
+      {
+        "stat": "dcd",
+        "values": [
+          "−3 %",
+          "−5 %",
+          "−8 %",
+          "−8 %"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "ps-soutien",
+    "name": "Stats du soutien",
+    "kind": "partage",
+    "family": "Plusieurs stats",
+    "status": "draft",
+    "effect": "Un peu de chaque : efficacité des soins, boucliers, durée des buffs, PV.",
+    "legendary": "Chacune de ces stats est multipliée par 1,05.",
+    "price": "300",
+    "stats": [
+      "heal",
+      "shield",
+      "bufd",
+      "hp"
+    ],
+    "values": [
+      {
+        "stat": "heal",
+        "values": [
+          "+4 %",
+          "+7 %",
+          "+11 %",
+          "+11 %"
+        ]
+      },
+      {
+        "stat": "shield",
+        "values": [
+          "+4 %",
+          "+7 %",
+          "+11 %",
+          "+11 %"
+        ]
+      },
+      {
+        "stat": "bufd",
+        "values": [
+          "+4 %",
+          "+7 %",
+          "+11 %",
+          "+11 %"
+        ]
+      },
+      {
+        "stat": "hp",
+        "values": [
+          "+8",
+          "+14",
+          "+22",
+          "+22"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "ps-briseur",
+    "name": "Stats du briseur",
+    "kind": "partage",
+    "family": "Plusieurs stats",
+    "status": "draft",
+    "effect": "Un peu de chaque : fatigue infligée, taille des sorts, armure, Attaque.",
+    "legendary": "Chacune de ces stats est multipliée par 1,05.",
+    "price": "300",
+    "stats": [
+      "fat",
+      "zone",
+      "armor",
+      "att"
+    ],
+    "values": [
+      {
+        "stat": "fat",
+        "values": [
+          "+4 %",
+          "+7 %",
+          "+11 %",
+          "+11 %"
+        ]
+      },
+      {
+        "stat": "zone",
+        "values": [
+          "+3 %",
+          "+5 %",
+          "+8 %",
+          "+8 %"
+        ]
+      },
+      {
+        "stat": "armor",
+        "values": [
+          "+2",
+          "+4",
+          "+7",
+          "+7"
+        ]
+      },
+      {
+        "stat": "att",
+        "values": [
+          "+1",
+          "+2",
+          "+4",
+          "+4"
+        ]
+      }
+    ],
+    "nameTbd": true
   }
 ]

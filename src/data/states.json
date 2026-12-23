@@ -10,7 +10,8 @@
       "4 + 4 % Attaque + 4 % Puissance toutes les 0,5 s.",
       "Explosion : 75 % de l'Attaque ou 50 % de la Puissance, selon la plus haute stat du héros. Zone de 3 m de diamètre, qui applique Brûlure."
     ],
-    "color": "#e8772e"
+    "color": "#e8772e",
+    "lock": true
   },
   {
     "id": "saignement",
@@ -24,7 +25,8 @@
       "Plaie ouverte : un ennemi qui attaque en saignant subit des dégâts bruts en plus. Montant à définir.",
       "Un ennemi étourdi pendant qu'il saigne le reste 1 s de plus, quelle que soit sa résistance."
     ],
-    "color": "#a3202a"
+    "color": "#a3202a",
+    "lock": true
   },
   {
     "id": "vulnerable",
@@ -36,7 +38,8 @@
     "rules": [
       "−30 % d'armure, soit environ +22 % de dégâts sur un ennemi à 100."
     ],
-    "color": "#9a6bd6"
+    "color": "#9a6bd6",
+    "lock": true
   },
   {
     "id": "gel",
@@ -50,7 +53,8 @@
       "Vitesse d'attaque : −10 %.",
       "3 + 8 % Puissance toutes les 1,5 s, par cumul. 3 cumuls : Gel éternel 3 s, puis 25 + 150 % Puissance, 10 s de recharge."
     ],
-    "color": "#7fc4e8"
+    "color": "#7fc4e8",
+    "lock": true
   },
   {
     "id": "empoisonnement",
@@ -63,7 +67,8 @@
       "2 + 10 % Puissance par seconde, pendant 8 s.",
       "L'ennemi met 1 s de plus à récupérer entre toutes ses attaques."
     ],
-    "color": "#a9b93a"
+    "color": "#a9b93a",
+    "lock": true
   },
   {
     "id": "chaos",
@@ -106,7 +111,8 @@
       "Aucun objet partagé, familier ou autre héros ne le pose."
     ],
     "color": "#a7a9ad",
-    "hero": "farnese"
+    "hero": "farnese",
+    "lock": true
   },
   {
     "id": "astral",

@@ -172,7 +172,7 @@
     "family": "Vie et défense",
     "base": "5",
     "bounds": "−100 à 400",
-    "summary": "Réduit tous les dégâts reçus, sauf le Saignement.",
+    "summary": "Réduit tous les dégâts reçus, sauf le Saignement et la Plaie ouverte.",
     "formula": [
       "Réduction = A^1,25 ÷ (A^1,25 + 316), plafond 75 %.",
       "10 → 5 %, 50 → 30 %, 100 → 50 %, 220 → 73 %.",
@@ -520,7 +520,7 @@
     "bounds": "0 à 5 s",
     "summary": "Entrave posée par une parade étourdissante.",
     "formula": [
-      "2 s, +1 s si l'ennemi saigne, +1 s avec le Mythique de la parade : 4 s au plus aujourd'hui, borne à 5 s."
+      "2 s, +1 s si l'ennemi saigne (+2 s avec la Lame crantée Légendaire) : 4 s au plus, borne à 5 s."
     ]
   },
   {

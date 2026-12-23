@@ -38,6 +38,7 @@ export function App() {
       <main id="contenu" tabIndex={-1}>{Page ? <Page path={route.path.slice(1)} /> : <NotFound />}</main>
       <footer className="foot">
         <p>Projet de fan non commercial, sans lien avec les ayants droit. {registry.size} fiches ; les chiffres viennent des tables du jeu.</p>
+        <p>Modèle 3D de Guts adapté de <a className="xlink" href="https://sketchfab.com/3d-models/berserk-guts-ps2-d065bdd5e4e545a99aa3f3755ffd7a23">Berserk Guts PS2</a>, par <a className="xlink" href="https://sketchfab.com/guts2">guts2</a> (<a className="xlink" href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>).</p>
         <p><a className="xlink" href="#/lexique">Lexique des états et des stats</a></p>
       </footer>
       <Drawer />

@@ -31,3 +31,8 @@ Tout est dans `src/data/`, un fichier par héros, créature et map ; le code des
 ## Mise en ligne
 
 Chaque push sur `main` lance `.github/workflows/deploy.yml`. Une seule fois, dans le dépôt : **Settings > Pages > Source : GitHub Actions**.
+
+## Crédits
+
+- Modèle de Guts : adapté de [Berserk Guts PS2](https://sketchfab.com/3d-models/berserk-guts-ps2-d065bdd5e4e545a99aa3f3755ffd7a23), par [guts2](https://sketchfab.com/guts2), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Retouché, animé et compressé pour ce site.
+- Polices : [Grenze Gotisch](https://fonts.google.com/specimen/Grenze+Gotisch) et [Alegreya Sans](https://fonts.google.com/specimen/Alegreya+Sans), licence SIL OFL 1.1.

@@ -71,6 +71,8 @@ export const prices = (i: Item) => {
 
 function ItemSheet({ i }: { i: Item }) {
   const cost = prices(i), rarities = i.values?.length || (i.kind === 'partage' && !i.flat && cost.length > 1);
+  // Une seule valeur par stat (Malins) : pas de tableau par rareté.
+  const single = !!i.values?.length && cost.length < 2 && i.values.every(v => v.values.length === 1);
   return <>
     <Head icon={itemIcon(i)} color={i.states?.[0] ? states.find(s => s.id === i.states![0])?.color : undefined} kind={i.kind === 'consommable' ? 'Consommable' : `Objet ${i.kind === 'aventure' ? "d'aventure" : KIND_LABEL[i.kind].toLowerCase()}, ${i.family.toLowerCase()}`} name={i.name} status={i.status} />
     {(i.model || i.image) && <ModelStage name={i.name} model={i.model} image={imageOf(i)} icon={i.kind} />}
@@ -79,7 +81,8 @@ function ItemSheet({ i }: { i: Item }) {
     {i.quest && <p><b>Quête.</b> <Rich text={i.quest} /></p>}
     {i.malus && <p className="malus"><b>Contrepartie.</b> <Rich text={i.malus} /></p>}
     {i.legendary && <p className="legendary"><b>Légendaire.</b> <Rich text={i.legendary} /></p>}
-    {rarities ? (
+    {single && <dl className="figures">{i.values!.map(v => <div key={v.stat}><dt><EntryLink to={`stat:${v.stat}`} /></dt><dd>{v.values[0]}</dd></div>)}</dl>}
+    {rarities && !single ? (
       <div className="table-wrap"><table className="moves rarity">
         <thead><tr><th scope="col">Rareté</th>{RARITY.map(r => <th key={r} scope="col">{r}</th>)}</tr></thead>
         <tbody>

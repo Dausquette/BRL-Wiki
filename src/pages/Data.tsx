@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { NotFound } from '../App';
+import { HeroStat, heroStatName } from '../components/HeroStats';
 import { Icon } from '../components/Icon';
 import { Bullets, EntryLink, Rich, StatusTag, useFocus } from '../components/ui';
-import { backlinks, dataInfo, frames, gameMoves, heroes, plain, states, stats } from '../lib/data';
+import { backlinks, dataInfo, frames, gameMoves, heroes, plain, states, stats, valueLabel } from '../lib/data';
 import { MOVE_COLUMNS } from '../lib/format';
 import { fold } from '../lib/search';
 import type { Term } from '../lib/types';
@@ -29,9 +30,20 @@ function Stats({ focus }: { focus?: string }) {
     <div className="data" ref={root}>
       <nav className="data-nav" aria-label="Familles de stats">
         <input type="search" value={text} onChange={e => setText(e.target.value)} placeholder="Filtrer les stats" aria-label="Filtrer les stats" />
-        <ul>{families.map(f => <li key={f.id}><button type="button" onClick={() => document.getElementById(`famille-${f.id}`)?.scrollIntoView()}>{f.name}</button></li>)}</ul>
+        <ul>{!want && <li><button type="button" onClick={() => document.getElementById('famille-heros')?.scrollIntoView()}>Stats par héros</button></li>}{families.map(f => <li key={f.id}><button type="button" onClick={() => document.getElementById(`famille-${f.id}`)?.scrollIntoView()}>{f.name}</button></li>)}</ul>
       </nav>
       <div>
+        {!want && <section id="famille-heros" className="data-family">
+          <h2><Icon name="heros" size={28} />Stats par héros</h2>
+          <div className="table-wrap" tabIndex={0} role="region" aria-label="Stats de départ de chaque héros">
+            <table className="moves compare">
+              <thead><tr><th scope="col">Stat</th>{heroes.map(h => <th key={h.id} scope="col"><EntryLink to={`hero:${h.id}`} /></th>)}</tr></thead>
+              <tbody>{dataInfo.heroStats.map(id => <tr key={id}><th scope="row">{heroStatName(id)}</th>{heroes.map(h => <td key={h.id}><HeroStat hero={h} id={id} /></td>)}</tr>)}</tbody>
+            </table>
+          </div>
+          <h3 className="common-title">La même base pour tous les héros</h3>
+          <dl className="ledger wide">{stats.filter(s => s.common).map(s => <div key={s.id}><dt><EntryLink to={`stat:${s.id}`} /></dt><dd>{s.base}</dd></div>)}</dl>
+        </section>}
         {families.map(f => (
           <section key={f.id} id={`famille-${f.id}`} className="data-family">
             <h2><Icon name={f.icon} size={28} />{f.name}</h2>
@@ -45,7 +57,7 @@ function Stats({ focus }: { focus?: string }) {
                     <Bullets items={s.formula} />
                   </div>
                   <dl className="stat-values">
-                    {s.base && <div><dt>{f.shared ? 'Valeur' : 'Guts'}</dt><dd>{s.base}</dd></div>}
+                    {s.base && <div><dt>{valueLabel(s)}</dt><dd>{s.base}</dd></div>}
                     {s.serpico && <div><dt>Serpico</dt><dd>{s.serpico}</dd></div>}
                     {s.bounds && <div className="limit"><dt>Limites</dt><dd>{s.bounds}</dd></div>}
                   </dl>

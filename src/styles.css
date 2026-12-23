@@ -438,3 +438,9 @@ main:focus { outline: none; }
 .coming > div { display: grid; gap: .75rem; align-content: start; }
 @media (min-width: 961px) { .coming { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } }
 .bond strong { white-space: nowrap; } @media (max-width: 640px) { .bond { gap: .6rem; } .bond strong { font-size: .875rem; } }
+
+.compare { width: 100%; max-width: 720px; } .compare td { white-space: normal; }
+.compare .status, .ledger .status { margin-left: .4rem; }
+.compare thead th { font-size: 1.0625rem; }
+.common-title { margin-top: 1.75rem; }
+.common-title + .ledger { margin-top: .5rem; }

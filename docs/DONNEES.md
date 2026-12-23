@@ -100,6 +100,8 @@ Les liens de retour (« Infligé par… ») sont calculés seuls.
 
 - N'y mettre que des stats qui agissent en jeu, aux valeurs du mode Arène. Une stat seulement prévue reste dans `stats.json` : elle s'ouvre depuis les objets, sans paraître dans l'onglet.
 - `key` : colonne de `CombatStats.csv`, et `cap` : ligne de `StatCaps.csv`. Valeurs et limites s'affichent alors seules après `npm run sync`. `format` : `num`, `pct`, `plus`, `mult`, `frames`, `sec`, `speed`, `metre`, `deg`.
+- `heroStats` : les stats affichées sur chaque fiche de héros et dans le tableau comparatif. `projectile` et `gauge` se règlent dans la fiche du héros (`{ "name": "Rage", "stat": "rsize" }` ; `status` pour une jauge pas encore en jeu).
+- `common` : même base pour tous les héros, une seule valeur affichée.
 - `guts`, `serpico` et `bounds` remplacent ces valeurs par un texte, pour ce qui vient des règles de l'arène.
 - Une entrée de même `id` que dans `stats.json` la remplace partout sur le site.
 - Une durée se donne en images et en secondes (60 images par seconde).

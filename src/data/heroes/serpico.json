@@ -13,6 +13,7 @@
   ],
   "model": "serpico",
   "models": [{ "id": "serpico", "label": "Serpico" }],
+  "gauge": { "name": "Charges de vent", "status": "soon" },
   "predisposedStates": ["tornade"],
   "spells": [
     {

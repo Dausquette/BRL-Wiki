@@ -1,10 +1,10 @@
 import { NotFound } from '../App';
+import { HeroStat, heroStatName } from '../components/HeroStats';
 import { Icon } from '../components/Icon';
 import { ModelStage } from '../components/ModelStage';
 import { MoveTable } from '../components/MoveTable';
 import { Backlinks, Bullets, EntryLink, Rich, StateChips, StatusTag, Thumb, useFocus } from '../components/ui';
-import { gameStats, get, heroes, imageOf, trees, upcomingHeroes } from '../lib/data';
-import { GAME_STATS } from '../lib/format';
+import { dataInfo, get, heroes, imageOf, trees, upcomingHeroes } from '../lib/data';
 import type { Hero } from '../lib/types';
 
 export function Heroes({ path }: { path: string[] }) {
@@ -21,7 +21,7 @@ export function Heroes({ path }: { path: string[] }) {
 }
 
 function HeroSheet({ hero, focus }: { hero: Hero; focus?: string }) {
-  const root = useFocus(focus, `${hero.id}/${focus}`), base = hero.gameId ? gameStats[hero.gameId] : undefined;
+  const root = useFocus(focus, `${hero.id}/${focus}`);
   return (
     <div ref={root}>
       <div className="sheet">
@@ -34,12 +34,8 @@ function HeroSheet({ hero, focus }: { hero: Hero; focus?: string }) {
           {hero.description.map((t, i) => <p key={i}><Rich text={t} /></p>)}
           <h2>États prédisposés</h2>
           {hero.predisposedStates.length ? <StateChips ids={hero.predisposedStates} /> : <p className="aside">À décider.</p>}
-          {base && <>
-            <h2>Stats de départ</h2>
-            <dl className="ledger">
-              {Object.entries(base).filter(([k, v]) => GAME_STATS[k] && v !== 0 && !(k === 'CrossbowBoltReloadTime' && !base.MaxCrossbowBolts)).map(([k, v]) => { const [label, stat, format] = GAME_STATS[k]; return <div key={k}><dt>{stat ? <EntryLink to={`stat:${stat}`}>{label}</EntryLink> : label}</dt><dd>{format(v)}</dd></div>; })}
-            </dl>
-          </>}
+          <h2>Stats de départ</h2>
+          <dl className="ledger">{dataInfo.heroStats.map(id => <div key={id}><dt>{heroStatName(id, hero)}</dt><dd><HeroStat hero={hero} id={id} /></dd></div>)}</dl>
         </div>
       </div>
 

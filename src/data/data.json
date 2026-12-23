@@ -63,7 +63,8 @@
           "cap": "CritDamage",
           "formula": [
             "Multiplie tout le coup, dégâts de base compris, juste avant l'armure de la cible."
-          ]
+          ],
+          "common": true
         },
         {
           "id": "low",
@@ -96,7 +97,8 @@
             "La même pour toutes les jauges du héros.",
             "La zone verte commence toujours au même moment : seule sa fin bouge.",
             "La vitesse d'attaque ne la change pas."
-          ]
+          ],
+          "common": true
         },
         {
           "id": "ssm",
@@ -109,7 +111,8 @@
             "Multiplie la part de stat du coup, à pleine charge. Pas ses dégâts de base.",
             "Concerne le 4e coup léger, le coup lourd, le tourbillon et le canon.",
             "Un sweet spot réussi raccourcit aussi la récupération et rapporte de la rage à Guts."
-          ]
+          ],
+          "common": true
         }
       ],
       "id": "sweet-spot"
@@ -325,11 +328,11 @@
           "name": "Fenêtre de parade",
           "summary": "Temps autour de l'impact où la garde pare le coup.",
           "guts": "6 images avant, 7 après (0,22 s)",
-          "serpico": "8 images avant, 6 après (0,23 s)",
           "bounds": "0 à 15 images de chaque côté",
           "formula": [
             "Les images après l'impact pardonnent une parade un peu tardive."
-          ]
+          ],
+          "common": true
         },
         {
           "id": "pperf",
@@ -386,8 +389,10 @@
           "cap": "Riposte",
           "formula": [
             "Dure 5 s. Une nouvelle parade relance le compte.",
-            "S'ajoute aux autres % de l'Attaque et de la Puissance."
-          ]
+            "S'ajoute aux autres % de l'Attaque et de la Puissance.",
+            "Ce sera le premier bonus d'une des deux voies principales de la parade, dans l'[[node:guts.sort-de-parade|arbre de compétences]]. Aujourd'hui, toute parade réussie la donne encore."
+          ],
+          "status": "wip"
         },
         {
           "id": "pcd",
@@ -970,5 +975,17 @@
       "name": "Vague",
       "text": "Un groupe d'ennemis à vaincre. Une salle de l'arène en compte trois, sauf contre un boss."
     }
+  ],
+  "heroStats": [
+    "hp",
+    "armor",
+    "att",
+    "pow",
+    "crit",
+    "res",
+    "projectile",
+    "ms",
+    "cdr",
+    "gauge"
   ]
 }

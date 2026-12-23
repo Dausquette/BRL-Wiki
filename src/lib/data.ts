@@ -57,9 +57,11 @@ const limits = (s: DataStat) => {
 const known = new Map((statsJson as unknown as Stat[]).map(s => [s.id, s]));
 for (const f of dataInfo.families) for (const s of f.stats) known.set(s.id, {
   id: s.id, name: s.name, family: f.name, summary: s.summary, formula: s.formula ?? known.get(s.id)?.formula ?? [], status: s.status,
-  base: s.guts ?? show(s, 'Guts'), serpico: f.only || f.shared ? undefined : s.serpico ?? show(s, 'Serpico'), bounds: s.bounds ?? (limits(s) || (known.get(s.id)?.bounds ?? '')),
+  base: s.guts ?? show(s, 'Guts'), common: s.common, serpico: f.only || f.shared || s.common ? undefined : s.serpico ?? show(s, 'Serpico'), bounds: s.bounds ?? (limits(s) || (known.get(s.id)?.bounds ?? '')),
 });
 export const stats = [...known.values()];
+/** Étiquette de la valeur principale d'une stat. */
+export const valueLabel = (s: Stat) => (s.common ? 'Tous' : dataInfo.families.find(f => f.name === s.family)?.shared ? 'Valeur' : 'Guts');
 export const trees: Record<string, TreeNode[]> = Object.fromEntries(
   Object.entries(treeFiles).map(([file, nodes]) => [file.split('/').pop()!.replace('.json', ''), nodes as TreeNode[]]),
 );

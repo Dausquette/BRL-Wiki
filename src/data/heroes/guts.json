@@ -16,6 +16,8 @@
     { "id": "guts", "label": "Chevalier noir" },
     { "id": "guts-armure", "label": "Armure du fauve" }
   ],
+  "projectile": { "name": "Carreaux", "stat": "ech" },
+  "gauge": { "name": "Rage", "stat": "rsize" },
   "predisposedStates": ["brulure", "saignement", "chaos"],
   "spells": [
     {
@@ -77,7 +79,7 @@
       "sources": ["Parries/Guts_Parry"],
       "description": "Pressée juste avant, pendant ou juste après l'impact, elle annule le coup et [[state:etourdissement|étourdit]] l'attaquant ou dévie son attaque.",
       "details": [
-        "Réussie, elle rend Guts invulnérable un court instant et lui donne la riposte : +10 % d'[[stat:att|Attaque]] et de [[stat:pow|Puissance]].",
+        "Réussie, elle rend Guts invulnérable un court instant et lui donne la [[stat:rip|riposte]] : +10 % d'[[stat:att|Attaque]] et de [[stat:pow|Puissance]]. À terme, ce sera un bonus de son arbre.",
         "Ratée, elle le bloque un instant et passe en recharge. Réussie, elle n'a pas de recharge.",
         "Plusieurs coups parés d'une même série allongent l'étourdissement."
       ],

@@ -20,6 +20,7 @@ export interface Spell {
 export interface Hero {
   id: string; gameId?: string; name: string; title: string; status: Status; role: string; era: string; tagline: string;
   description: string[]; model?: string; models?: ModelRef[]; image?: string; predisposedStates: string[]; spells: Spell[];
+  projectile?: { name: string; stat: string }; gauge?: { name: string; stat?: string; status?: Status };
   gameplay: { title: string; text: string }[]; notes?: string[];
 }
 export interface UpcomingHero {
@@ -36,12 +37,12 @@ export interface CompanionInfo {
 export interface State {
   id: string; name: string; kind: 'etat' | 'entrave'; status: Status; duration: string; summary: string; rules: string[]; color?: string;
 }
-export interface Stat { id: string; name: string; family: string; base: string; bounds: string; summary: string; formula: string[]; serpico?: string; status?: Status }
-export interface DataStat { id: string; name: string; summary: string; formula?: string[]; key?: string; cap?: string; format?: string; guts?: string; serpico?: string; bounds?: string; status?: Status }
+export interface Stat { id: string; name: string; family: string; base: string; bounds: string; summary: string; formula: string[]; serpico?: string; common?: boolean; status?: Status }
+export interface DataStat { id: string; name: string; summary: string; formula?: string[]; key?: string; cap?: string; format?: string; guts?: string; serpico?: string; bounds?: string; common?: boolean; status?: Status }
 export interface DataFamily { id: string; name: string; icon: string; only?: string; shared?: boolean; stats: DataStat[] }
 export interface Term { id: string; name: string; text: string }
 export interface DataInfo {
-  lead: string; note: string; families: DataFamily[]; words: Term[];
+  lead: string; note: string; families: DataFamily[]; words: Term[]; heroStats: string[];
   damage: { steps: { title: string; text: string }[]; example: string };
   timing: { lead: string; terms: Term[]; note: string };
   moves: Record<string, { name: string; source: string; recovery: number; note?: string }[]>;

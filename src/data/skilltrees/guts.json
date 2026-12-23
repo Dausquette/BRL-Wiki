@@ -84,10 +84,10 @@
         "branches": 2
       }
     ],
-    "upgrades": [],
-    "ideas": [
-      "riposte +10 % (déjà en jeu)"
+    "upgrades": [
+      "Premier bonus d'une des deux voies principales : la [[stat:rip|riposte]], +10 % d'Attaque et de Puissance pendant 5 s après une parade réussie. La voie reste à choisir."
     ],
+    "ideas": [],
     "stats": [
       "rip"
     ]

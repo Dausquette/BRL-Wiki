@@ -54,6 +54,7 @@ const inText = (where, v) => { for (const [, type, id] of JSON.stringify(v).matc
 for (const [f, v] of [...heroes, ...mobs, ...maps, ...trees, ['items.json', items], ['states.json', states], ['stats.json', stats], ['data.json', info], ['blessings.json', blessings], ['companions.json', companions], ['heroes/a-venir.json', upcoming]]) inText(f, v);
 for (const m of Object.values(info.moves).flat()) source('data.json', m.source);
 for (const [f, h] of heroes) {
+  [h.projectile?.stat, h.gauge?.stat].filter(Boolean).forEach(x => ref(f, 'stat', x));
   h.predisposedStates.forEach(s => ref(f, 'state', s)); [h.model, ...(h.models ?? []).map(m => m.id)].forEach(m => model(f, m)); image(f, h.image);
   if (h.gameId && !gameStats[h.gameId]) errors.push(`${f} : gameId inconnu « ${h.gameId} »`);
   h.spells.forEach(s => { s.states.forEach(x => ref(f, 'state', x)); s.sources.forEach(x => source(f, x)); });

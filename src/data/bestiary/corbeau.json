@@ -1,0 +1,24 @@
+{
+  "id": "corbeau",
+  "gameId": "Enemy_Crow",
+  "name": "Corbeau",
+  "status": "ready",
+  "rank": "animal",
+  "worlds": [
+    1
+  ],
+  "family": "Animaux",
+  "tagline": "Perché sur les arbres morts et les gibets, il s'envole à votre approche.",
+  "description": [
+    "Les corbeaux se posent sur les arbres morts, les ruines et les gibets. Quand vous approchez, ils volent vers un autre perchoir.",
+    "Ils n'attaquent pas et ne rapportent encore aucun butin."
+  ],
+  "model": "corbeau",
+  "states": [],
+  "moves": [],
+  "tips": [
+    "Approchez lentement ou frappez à distance avant qu'ils ne s'envolent."
+  ],
+  "related": [],
+  "places": []
+}

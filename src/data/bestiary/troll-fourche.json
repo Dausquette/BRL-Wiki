@@ -1,0 +1,51 @@
+{
+  "id": "troll-fourche",
+  "gameId": "Enemy_TrollTrident",
+  "name": "Troll à la fourche",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 1,
+  "worlds": [
+    1
+  ],
+  "family": "Trolls",
+  "tagline": "Un troll qui cherche à vous embrocher d'un estoc à deux mains.",
+  "description": [
+    "Armé d'une fourche à deux mains, il frappe plus loin devant lui que les autres trolls au contact.",
+    "À sa première rencontre avec un héros, le troll marque un temps d'arrêt, surpris, avant d'attaquer ; un coup l'interrompt."
+  ],
+  "model": "troll-fourche",
+  "states": [],
+  "moves": [
+    {
+      "id": "estoc",
+      "name": "Estoc de fourche",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_TrollTrident_Thrust"
+      ],
+      "description": "Il jette le pied en avant et pousse sa fourche, qu'il relève pour vous enfourcher. La zone touche devant lui sur une bande. Une parade l'étourdit.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "La fourche touche en ligne devant lui : sortez sur le côté plutôt qu'en reculant.",
+    "Paré, il est étourdi et lâche son arme.",
+    "Sa récupération est la plus longue des trois trolls au contact : une bonne fenêtre pour attaquer."
+  ],
+  "related": [
+    "mob:troll-hachette",
+    "mob:troll-cailloux"
+  ],
+  "places": [
+    "monde-1.groupe-de-brigands",
+    "monde-1.village-de-survivants",
+    "monde-1.tour-de-garde",
+    "monde-1.repaire-d-apotre",
+    "monde-1.convoi-attaque",
+    "monde-1.bucher-des-heretiques",
+    "monde-1.elfes-captifs",
+    "monde-1.chateau-du-comte"
+  ]
+}

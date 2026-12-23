@@ -1,0 +1,20 @@
+{
+ "Default": {
+  "HealthMultiplier": 4,
+  "DamageMultiplier": 1.5,
+  "SizeMultiplier": 1.25,
+  "SpeedMultiplier": 1
+ },
+ "Spirit": {
+  "HealthMultiplier": 10,
+  "DamageMultiplier": 2,
+  "SizeMultiplier": 1.5,
+  "SpeedMultiplier": 0.8
+ },
+ "Apostle": {
+  "HealthMultiplier": 3,
+  "DamageMultiplier": 1.3,
+  "SizeMultiplier": 1.2,
+  "SpeedMultiplier": 1.1
+ }
+}

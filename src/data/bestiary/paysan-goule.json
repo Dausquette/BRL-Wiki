@@ -1,0 +1,51 @@
+{
+  "id": "paysan-goule",
+  "gameId": "Enemy_GhoulPeasant",
+  "name": "Paysan goule",
+  "status": "wip",
+  "rank": "normal",
+  "tier": 2,
+  "worlds": [
+    1
+  ],
+  "family": "Humains",
+  "tagline": "Un pauvre hère à la serpe qui cache bien pire.",
+  "description": [
+    "Un paysan rongé du marécage, armé d'une serpe. Il n'a qu'un coup, et paraît inoffensif.",
+    "Vaincu, il ne meurt pas : des pattes d'insecte lui percent les flancs et l'[[mob:apotre-mante]] éclate hors de lui."
+  ],
+  "model": "paysan-goule",
+  "states": [],
+  "moves": [
+    {
+      "id": "serpe",
+      "name": "Coup de serpe",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_GhoulPeasant_Sickle"
+      ],
+      "description": "Un coup de serpe devant lui, annoncé au sol en gris. Paré, il est étourdi.",
+      "states": []
+    },
+    {
+      "id": "transformation",
+      "name": "Métamorphose",
+      "kind": "passive",
+      "sources": [],
+      "description": "À sa mort, son corps se cambre, craque et laisse sortir six pattes avant d'exploser en apôtre.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Parez la serpe pour l'étourdir.",
+    "Avant de l'achever, soyez prêt pour l'apôtre."
+  ],
+  "notes": [
+    "Rencontré dans la tour d'arène.",
+    "La récompense vient de l'apôtre, pas du paysan."
+  ],
+  "related": [
+    "mob:apotre-mante"
+  ]
+}

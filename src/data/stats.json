@@ -1,0 +1,705 @@
+[
+  {
+    "id": "att",
+    "name": "Attaque",
+    "family": "Attaque et dégâts",
+    "base": "10",
+    "bounds": "−50 à 300 ; 400 avec tous les bonus",
+    "summary": "Force des coups d'épée et de l'arbalète.",
+    "formula": [
+      "Attaque effective = (Attaque + points fixes) × (1 + somme des %).",
+      "Dégâts d'un coup = base du coup + arrondi supérieur(Attaque effective × part du coup × charge × sweet spot).",
+      "Puis le critique, puis l'armure de la cible.",
+      "Parts : léger 0,85 / 0,7 / 0,7 / 1,5 ; lourd 2 ; ruée légère 1,35 ; tourbillon 1,5 ; ruée lourde 1,75 ; carreau 0,5.",
+      "Exemple : coup lourd au sweet spot, Attaque 10 : 25 + 10 × 2 × 1,5 × 1,5 = 70."
+    ]
+  },
+  {
+    "id": "pow",
+    "name": "Puissance",
+    "family": "Attaque et dégâts",
+    "base": "3",
+    "bounds": "−50 à 400",
+    "summary": "Force des sorts de Puissance. Chez Guts : le canon seulement, plus le Gel et le Courroux.",
+    "formula": [
+      "Même formule que l'Attaque, sans le passif de vie basse.",
+      "Canon au sweet spot = 15 × 2 + Puissance × 0,8 × 2 × 1,5.",
+      "Puissance 3 : 38 dégâts. Puissance 83 : 230 dégâts (×6)."
+    ]
+  },
+  {
+    "id": "aspd",
+    "name": "Vitesse d'attaque",
+    "family": "Attaque et dégâts",
+    "base": "×1, soit 1,8 coup/s",
+    "bounds": "×0,75 à ×1,5",
+    "summary": "Cadence des coups.",
+    "formula": [
+      "Divise la préparation et la récupération des coups. N'accélère jamais le maintien d'une charge, donc pas le temps pour atteindre le sweet spot.",
+      "Frénésie comprise, le total reste sous ×1,5."
+    ]
+  },
+  {
+    "id": "prep",
+    "name": "Préparation des sorts",
+    "family": "Attaque et dégâts",
+    "base": "selon le sort",
+    "bounds": "jamais sous 6 images",
+    "summary": "Temps entre le départ du coup et son impact.",
+    "formula": [
+      "Préparation réelle = préparation × (1 − réduction) ÷ cadence. Jamais sous 6 images."
+    ]
+  },
+  {
+    "id": "crit",
+    "name": "Chance de critique",
+    "family": "Attaque et dégâts",
+    "base": "1 %",
+    "bounds": "66 % dans le jeu",
+    "summary": "Chance qu'un coup soit critique.",
+    "formula": [
+      "Tirée par l'hôte à chaque coup qui touche.",
+      "Dégâts moyens = dégâts × (1 + chance × (multiplicateur − 1)).",
+      "Au-delà de 100 %, le surplus devient des dégâts critiques (+1 % par 1 %)."
+    ]
+  },
+  {
+    "id": "critd",
+    "name": "Dégâts critiques",
+    "family": "Attaque et dégâts",
+    "base": "×1,5",
+    "bounds": "×1,25 à ×3",
+    "summary": "Multiplicateur d'un coup critique.",
+    "formula": [
+      "Appliqué en dernier, juste avant l'armure.",
+      "Avec l'Assassin : 1,5 + 0,065 × rang, soit ×2,02 au rang 8."
+    ]
+  },
+  {
+    "id": "low",
+    "name": "Passif de vie basse",
+    "family": "Attaque et dégâts",
+    "base": "jusqu'à +50 % d'Attaque",
+    "bounds": "0 à 100 %",
+    "summary": "Plus la vie de Guts baisse, plus son Attaque monte.",
+    "formula": [
+      "S'ajoute à la somme des % de l'Attaque (pas de la Puissance)."
+    ]
+  },
+  {
+    "id": "elite",
+    "name": "Dégâts contre élites, apôtres et boss",
+    "family": "Attaque et dégâts",
+    "base": "0 %",
+    "bounds": "à fixer",
+    "summary": "Bonus contre les gros ennemis.",
+    "formula": [
+      "multiplie les dégâts du coup avant l'armure."
+    ]
+  },
+  {
+    "id": "dot",
+    "name": "Dégâts des états",
+    "family": "Attaque et dégâts",
+    "base": "0 %",
+    "bounds": "à fixer",
+    "summary": "Renforce Brûlure, Saignement, Gel et Empoisonnement.",
+    "formula": [
+      "Dégâts d'un tic × (1 + bonus)."
+    ]
+  },
+  {
+    "id": "dur",
+    "name": "Durée des états infligés",
+    "family": "Attaque et dégâts",
+    "base": "×1",
+    "bounds": "à fixer",
+    "summary": "Allonge les états posés sur les ennemis.",
+    "formula": [
+      "Pas l'épuisement ni l'étourdissement, qui sont des entraves."
+    ]
+  },
+  {
+    "id": "range",
+    "name": "Portée des sorts",
+    "family": "Attaque et dégâts",
+    "base": "×1",
+    "bounds": "×0,66 à ×5",
+    "summary": "Longueur des tirs et du canon.",
+    "formula": [
+      "Prévue dans le code, sans effet aujourd'hui. Arbalète 15 m, canon 4 m, onde du coup lourd 1,5 à 5,25 m."
+    ]
+  },
+  {
+    "id": "zone",
+    "name": "Taille des sorts",
+    "family": "Attaque et dégâts",
+    "base": "×1",
+    "bounds": "à fixer",
+    "summary": "Largeur et rayon des zones de coup.",
+    "formula": [
+      "Chaos : +30 % pendant l'attente de l'épée de Damoclès."
+    ]
+  },
+  {
+    "id": "push",
+    "name": "Recul des ennemis et dégâts de poussée",
+    "family": "Attaque et dégâts",
+    "base": "aucun",
+    "bounds": "",
+    "summary": "Repousse la cible et la blesse.",
+    "formula": [
+      "Même recul pour tous les ennemis, sans règle de poids. Prévu aussi pour le passif de Serpico."
+    ]
+  },
+  {
+    "id": "hp",
+    "name": "PV max",
+    "family": "Survie",
+    "base": "150",
+    "bounds": "1 à 5 000",
+    "summary": "Vie maximale.",
+    "formula": [
+      "PV = (150 + points fixes) × (1 + %).",
+      "Chaque tranche de 25 PV donne aussi 2,5 % de Résistance aux effets."
+    ]
+  },
+  {
+    "id": "armor",
+    "name": "Armure",
+    "family": "Survie",
+    "base": "10",
+    "bounds": "−100 à 400",
+    "summary": "Réduit tous les dégâts reçus, sauf le Saignement.",
+    "formula": [
+      "Réduction = A^1,25 ÷ (A^1,25 + 316), plafond 75 %.",
+      "10 → 5 %, 50 → 30 %, 100 → 50 %, 220 → 73 %.",
+      "En mode arène, les ennemis ont +100 d'armure : ils prennent la moitié des dégâts."
+    ]
+  },
+  {
+    "id": "res",
+    "name": "Résistance aux effets",
+    "family": "Survie",
+    "base": "5 %",
+    "bounds": "0 à 90 %",
+    "summary": "Raccourcit les états et entraves subis.",
+    "formula": [
+      "Durée subie = durée × (1 − résistance).",
+      "+2,5 % par tranche de 25 PV max, 50 % au plus par la vie."
+    ]
+  },
+  {
+    "id": "ten",
+    "name": "Ténacité",
+    "family": "Survie",
+    "base": "vient de l'armure",
+    "bounds": "50 % au plus",
+    "summary": "Affaiblit les états et ralentissements subis (la force, pas la durée).",
+    "formula": [
+      "5 % par tranche de 10 d'armure. Un bonus de bénédiction s'y ajoute."
+    ]
+  },
+  {
+    "id": "dr",
+    "name": "Réduction des dégâts (hors armure)",
+    "family": "Survie",
+    "base": "0 %",
+    "bounds": "à fixer",
+    "summary": "Réduction en plus de l'armure.",
+    "formula": [
+      "Se multiplie avec l'armure."
+    ]
+  },
+  {
+    "id": "ls",
+    "name": "Vol de vie",
+    "family": "Survie",
+    "base": "0 %",
+    "bounds": "sous condition",
+    "summary": "Rend une part des dégâts infligés.",
+    "formula": [
+      "Seulement par un Malin, à vie basse, contre des PV max."
+    ]
+  },
+  {
+    "id": "heal",
+    "name": "Efficacité des soins",
+    "family": "Survie",
+    "base": "×1",
+    "bounds": "à fixer",
+    "summary": "Renforce tous les soins reçus.",
+    "formula": [
+      "Soin × (1 + bonus). Le Démon la baisse de 10 % par rang."
+    ]
+  },
+  {
+    "id": "shield",
+    "name": "Puissance et durée des boucliers",
+    "family": "Survie",
+    "base": "×1",
+    "bounds": "à fixer",
+    "summary": "Renforce les boucliers donnés et reçus.",
+    "formula": [
+      "Courage : 0,2 % des PV max par point de rage, 20 % au plus, 5 s."
+    ]
+  },
+  {
+    "id": "bufd",
+    "name": "Durée des buffs",
+    "family": "Survie",
+    "base": "×1",
+    "bounds": "à fixer",
+    "summary": "Allonge les bonus qu'on se donne ou qu'un allié nous donne : bouclier, stat…",
+    "formula": [
+      "Durée × (1 + bonus)."
+    ]
+  },
+  {
+    "id": "iframe",
+    "name": "Invulnérabilité après un coup reçu",
+    "family": "Survie",
+    "base": "10 images",
+    "bounds": "0 à 60 images",
+    "summary": "Court répit après un coup encaissé.",
+    "formula": [
+      "Ne joue pas contre un ennemi ordinaire."
+    ]
+  },
+  {
+    "id": "dust",
+    "name": "Soin de la poussière de fée",
+    "family": "Survie",
+    "base": "30 % des PV",
+    "bounds": "0 à 100 %",
+    "summary": "Poussière gagnée à chaque étage.",
+    "formula": [
+      "Propre au mode arène."
+    ]
+  },
+  {
+    "id": "ms",
+    "name": "Vitesse de déplacement",
+    "family": "Déplacement et recharges",
+    "base": "600 cm/s",
+    "bounds": "400 à 1 500 ; bonus ×1,75 au plus",
+    "summary": "Vitesse de course.",
+    "formula": [
+      "Vitesse × bonus × ralentissements."
+    ]
+  },
+  {
+    "id": "cdr",
+    "name": "Réduction de recharge (CDR)",
+    "family": "Déplacement et recharges",
+    "base": "0 %",
+    "bounds": "40 % au plus dans la tour ; 60 % avec un objet Légendaire",
+    "summary": "Raccourcit la recharge des sorts, sauf les charges de projectiles.",
+    "formula": [
+      "Recharge = recharge de base × (1 − CDR), en dernier.",
+      "Sorcier rang 8 : 24 %. Le jeu de base garde son plafond de 25 %.",
+      "Elle joue sur tous les sorts, esquive et ultime compris, même au-delà de 40 %."
+    ]
+  },
+  {
+    "id": "ssw",
+    "name": "Fenêtre du sweet spot",
+    "family": "Sweet spot",
+    "base": "5 images",
+    "bounds": "3 à 7 images",
+    "summary": "Durée de la zone verte des jauges.",
+    "formula": [
+      "Temps fixe, jamais changé par la cadence. +3 images demande de monter la borne à 8."
+    ]
+  },
+  {
+    "id": "ssm",
+    "name": "Multiplicateur du sweet spot",
+    "family": "Sweet spot",
+    "base": "×1,5",
+    "bounds": "×1,25 à ×3",
+    "summary": "Bonus d'un coup relâché dans le vert.",
+    "formula": [
+      "Multiplie la part de stat du coup, pas sa base. Vaut pour le coup lourd, le canon, le 4e coup léger et le tourbillon. L'arbalète n'en a pas."
+    ]
+  },
+  {
+    "id": "rst",
+    "name": "Coup de rage",
+    "family": "Passif",
+    "base": "×1,5 à ×2,5, 3 charges, 10 s",
+    "bounds": "jusqu'à ×3,5",
+    "summary": "Coups renforcés par la rage.",
+    "formula": [
+      "Multiplicateur final, selon la jauge vidée."
+    ]
+  },
+  {
+    "id": "rgain",
+    "name": "Gain de rage",
+    "family": "Passif",
+    "base": "×1",
+    "bounds": "×3 au plus",
+    "summary": "Vitesse de remplissage de la jauge.",
+    "formula": [
+      "Léger 5 / 3 / 3 / 8, lourd 13, canon 6, parade 10, sweet spot 5."
+    ]
+  },
+  {
+    "id": "rsize",
+    "name": "Taille et baisse de la jauge de rage",
+    "family": "Passif",
+    "base": "100 ; −3 toutes les 0,25 s après 15 s",
+    "bounds": "",
+    "summary": "Réserve de rage.",
+    "formula": []
+  },
+  {
+    "id": "light",
+    "name": "Combo léger",
+    "family": "Coup léger",
+    "base": "46 + 3,75 × Attaque pour les 4 coups",
+    "bounds": "",
+    "summary": "Le combo de base.",
+    "formula": [
+      "12 + 0,85 A ; 8 + 0,7 A ; 8 + 0,7 A ; 18 + 1,5 A."
+    ]
+  },
+  {
+    "id": "dashl",
+    "name": "Ruée légère",
+    "family": "Coup léger",
+    "base": "22 + 1,35 × Attaque",
+    "bounds": "",
+    "summary": "Coup après une esquive.",
+    "formula": []
+  },
+  {
+    "id": "spin",
+    "name": "Ruée chargée (tourbillon)",
+    "family": "Coup léger",
+    "base": "18 + 1,5 × Attaque",
+    "bounds": "",
+    "summary": "Ruée légère maintenue.",
+    "formula": [
+      "Jusqu'à ×1,3 en charge."
+    ]
+  },
+  {
+    "id": "dashw",
+    "name": "Enchaînement après une ruée",
+    "family": "Coup léger",
+    "base": "24 images",
+    "bounds": "0 à 30 images",
+    "summary": "Temps pour enchaîner sur le combo.",
+    "formula": []
+  },
+  {
+    "id": "dashh",
+    "name": "Ruée lourde",
+    "family": "Coup lourd",
+    "base": "20 + 1,75 × Attaque",
+    "bounds": "",
+    "summary": "Consomme le coup lourd.",
+    "formula": []
+  },
+  {
+    "id": "heavy",
+    "name": "Coup lourd",
+    "family": "Coup lourd",
+    "base": "25 + 2 × Attaque",
+    "bounds": "recharge 7 s en arène",
+    "summary": "Onde de 1,5 à 5,25 m.",
+    "formula": [
+      "Jusqu'à ×1,5 en charge, puis ×1,5 au sweet spot."
+    ]
+  },
+  {
+    "id": "ech",
+    "name": "Charges du sort projectile",
+    "family": "Sort projectile",
+    "base": "3 carreaux",
+    "bounds": "3 à 10",
+    "summary": "Nombre de tirs en réserve.",
+    "formula": [
+      "Chaque carreau revient en 45 s, sur son propre minuteur."
+    ]
+  },
+  {
+    "id": "echr",
+    "name": "Recharge du sort projectile",
+    "family": "Sort projectile",
+    "base": "45 s par carreau",
+    "bounds": "1 à 60 s",
+    "summary": "Temps pour regagner un tir.",
+    "formula": [
+      "Chaque carreau a son propre minuteur : tirer les trois lance trois recharges de 45 s.",
+      "La CDR ne s'y applique pas : seule cette stat la raccourcit.",
+      "−45 % donne 24,75 s par carreau."
+    ]
+  },
+  {
+    "id": "enb",
+    "name": "Projectiles par tir",
+    "family": "Sort projectile",
+    "base": "1",
+    "bounds": "",
+    "summary": "Tirs lancés d'un coup.",
+    "formula": []
+  },
+  {
+    "id": "cch",
+    "name": "Charges du sort de contrôle",
+    "family": "Sort de contrôle",
+    "base": "1",
+    "bounds": "",
+    "summary": "Nombre de décharges en réserve.",
+    "formula": [
+      "Recharge 12 s."
+    ]
+  },
+  {
+    "id": "czone",
+    "name": "Zone laissée par le sort de contrôle",
+    "family": "Sort de contrôle",
+    "base": "aucune",
+    "bounds": "",
+    "summary": "Zone qui reste après la décharge.",
+    "formula": [
+      "Piste : 5 s."
+    ]
+  },
+  {
+    "id": "pw",
+    "name": "Fenêtre de parade",
+    "family": "Sort de parade",
+    "base": "6 images avant, 7 après",
+    "bounds": "0 à 15 images",
+    "summary": "Temps où la parade réussit.",
+    "formula": [
+      "Parade parfaite (arène) : 5 images."
+    ]
+  },
+  {
+    "id": "pa",
+    "name": "Angle de parade",
+    "family": "Sort de parade",
+    "base": "240°",
+    "bounds": "0 à 360°",
+    "summary": "Côtés couverts par la garde.",
+    "formula": []
+  },
+  {
+    "id": "php",
+    "name": "Vie rendue par une parade parfaite",
+    "family": "Sort de parade",
+    "base": "3 % des PV",
+    "bounds": "0 à 20 %",
+    "summary": "Petit soin du mode arène.",
+    "formula": []
+  },
+  {
+    "id": "pcd",
+    "name": "Recharge après une parade ratée",
+    "family": "Sort de parade",
+    "base": "1,5 s en arène",
+    "bounds": "",
+    "summary": "Temps avant de pouvoir parer à nouveau.",
+    "formula": []
+  },
+  {
+    "id": "pst",
+    "name": "Étourdissement de la parade",
+    "family": "Sort de parade",
+    "base": "2 s",
+    "bounds": "0 à 5 s",
+    "summary": "Entrave posée par une parade étourdissante.",
+    "formula": [
+      "2 s, +1 s si l'ennemi saigne, +1 s avec le Mythique de la parade : 4 s au plus aujourd'hui, borne à 5 s."
+    ]
+  },
+  {
+    "id": "rip",
+    "name": "Riposte",
+    "family": "Sort de parade",
+    "base": "+10 % pendant 5 s",
+    "bounds": "0 à 50 %, 1 à 15 s",
+    "summary": "Bonus d'Attaque et de Puissance après une parade.",
+    "formula": [
+      "S'ajoute à la somme des %."
+    ]
+  },
+  {
+    "id": "dch",
+    "name": "Charges d'esquive",
+    "family": "Sort d'esquive",
+    "base": "2 en arène",
+    "bounds": "1 à 5",
+    "summary": "Esquives en réserve.",
+    "formula": [
+      "Une parade réussie en rend une."
+    ]
+  },
+  {
+    "id": "dcd",
+    "name": "Recharge de l'esquive",
+    "family": "Sort d'esquive",
+    "base": "3 s par charge en arène",
+    "bounds": "",
+    "summary": "Temps pour regagner une charge.",
+    "formula": [
+      "La CDR s'y applique aussi."
+    ]
+  },
+  {
+    "id": "dinv",
+    "name": "Distance et invincibilité de l'esquive",
+    "family": "Sort d'esquive",
+    "base": "4 m, 9 images + 6",
+    "bounds": "",
+    "summary": "Portée et protection de l'esquive.",
+    "formula": []
+  },
+  {
+    "id": "cour",
+    "name": "Rayon du sort soutien",
+    "family": "Sort soutien",
+    "base": "5 m",
+    "bounds": "0 à 15 m",
+    "summary": "Distance des alliés protégés.",
+    "formula": []
+  },
+  {
+    "id": "coud",
+    "name": "Recharge du sort soutien",
+    "family": "Sort soutien",
+    "base": "30 s",
+    "bounds": "",
+    "summary": "Compte après la fin du bouclier.",
+    "formula": []
+  },
+  {
+    "id": "ally",
+    "name": "Bonus donnés aux alliés",
+    "family": "Sort soutien",
+    "base": "aucun",
+    "bounds": "",
+    "summary": "Armure, vitesse, invincibilité…",
+    "formula": []
+  },
+  {
+    "id": "ult",
+    "name": "Durée du sort ultimate",
+    "family": "Sort ultimate",
+    "base": "20 s, recharge 90 s",
+    "bounds": "",
+    "summary": "Ultime de Guts, mécanique à refondre. Seul sort débloqué à un niveau.",
+    "formula": [
+      "+50 % d'Attaque et de Puissance, ×1,2 en déplacement, ×1,25 en cadence."
+    ]
+  },
+  {
+    "id": "fat",
+    "name": "Fatigue infligée",
+    "family": "Fatigue des ennemis",
+    "base": "1 à 10 % par coup, 40 % par parade",
+    "bounds": "",
+    "summary": "Remplit la jauge d'épuisement.",
+    "formula": [
+      "Selon les dégâts du coup, 10 % atteint à 25 dégâts."
+    ]
+  },
+  {
+    "id": "fatd",
+    "name": "Durée de l'épuisement",
+    "family": "Fatigue des ennemis",
+    "base": "20 s",
+    "bounds": "0 à 60 s",
+    "summary": "Entrave : l'ennemi perd 80 % d'armure.",
+    "formula": [
+      "Un ennemi à 100 d'armure prend environ 1,8 fois plus de dégâts."
+    ]
+  },
+  {
+    "id": "gold",
+    "name": "Or gagné",
+    "family": "Or et tirage",
+    "base": "(50 × vague + part de l'étage) × jauge ; à passer à 80",
+    "bounds": "",
+    "summary": "Or reçu à chaque vague. Bonus et bourse personnels.",
+    "formula": [
+      "Or de la vague : le même pour tout le groupe, selon la jauge.",
+      "Or reçu = or de la vague × (1 + somme de tes bonus d'or). Chacun a sa bourse.",
+      "La jauge part de 100 % et se vide pendant la vague : finir vite paie plus."
+    ]
+  },
+  {
+    "id": "price",
+    "name": "Prix des objets",
+    "family": "Or et tirage",
+    "base": "Commun : 250 à 350 or",
+    "bounds": "",
+    "summary": "Achat, revente.",
+    "formula": [
+      "Rare = Commun × 1,75, arrondi à la dizaine. Épique = Commun × 3. Le Légendaire n'est jamais en vente.",
+      "Revente : 70 % du prix payé chez le marchand, 40 % au PNJ."
+    ]
+  },
+  {
+    "id": "luck",
+    "name": "Chance",
+    "family": "Or et tirage",
+    "base": "0, et +10 chez le marchand",
+    "bounds": "100 au plus",
+    "summary": "Tire les objets vers les raretés hautes.",
+    "formula": [
+      "Tirage de chaque carte, dans cet ordre (C = Chance) :",
+      "1. Unique, Mythique ou Malin, au PNJ seulement : 0,001 % + 10 % × (C ÷ 100)².",
+      "2. Épique : 25 % × (C ÷ 100)^1,4.",
+      "3. Rare : R + (100 % − R) × 0,9 × C ÷ 100, où R = 10 % + 0,6 % × étage.",
+      "4. Sinon, Commun. Jamais de Légendaire tiré."
+    ]
+  },
+  {
+    "id": "own",
+    "name": "Objet déjà possédé proposé",
+    "family": "Or et tirage",
+    "base": "0 %",
+    "bounds": "2 cartes sur 3 au plus",
+    "summary": "Aide à fusionner.",
+    "formula": [
+      "2 des 3 cartes tentent chacune leur chance. Posséder plusieurs exemplaires ne change rien."
+    ]
+  },
+  {
+    "id": "dice",
+    "name": "Dés du destin",
+    "family": "Or et tirage",
+    "base": "0",
+    "bounds": "pas de plafond",
+    "summary": "Relancent les cartes proposées.",
+    "formula": [
+      "Un objet refusé ne revient pas pendant les 2 premiers dés. Relancer un coffre magnifique coûte le double."
+    ]
+  },
+  {
+    "id": "tree",
+    "name": "Fragments divins",
+    "family": "Or et tirage",
+    "base": "0 au départ, 150 or pièce",
+    "bounds": "120 : 8 voies de 15",
+    "summary": "Points de l'arbre.",
+    "formula": [
+      "Tous les 6 points : un état prédisposé plus fort, ou 2 Dés du destin, ou 1 charge de bénédiction."
+    ]
+  },
+  {
+    "id": "lives",
+    "name": "Vies du groupe",
+    "family": "Or et tirage",
+    "base": "4",
+    "bounds": "0 à 20",
+    "summary": "Vies partagées par l'équipe.",
+    "formula": []
+  }
+]

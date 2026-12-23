@@ -1,0 +1,89 @@
+{
+  "id": "moine-oublie",
+  "gameId": "Enemy_ForgottenMonk",
+  "name": "Moine oublié",
+  "status": "wip",
+  "rank": "normal",
+  "tier": 3,
+  "worlds": [
+    1
+  ],
+  "family": "Moines",
+  "tagline": "Un géant à l'encensoir, lent à frapper, long à tuer, qui se soigne si on le laisse prier.",
+  "description": [
+    "Le moine-guerrier d'un royaume mort, haut de 3,50 m, balance un encensoir géant au bout d'une chaîne qui s'allonge. Ses coups sont lents et portent loin, et il laisse une belle ouverture après chaque sort.",
+    "Entre deux sorts d'attaque, il lui faut d'abord un combo ou un temps de répit."
+  ],
+  "model": "moine-oublie",
+  "states": [],
+  "moves": [
+    {
+      "id": "encensoir",
+      "name": "Coups d'encensoir",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_ForgottenMonk_Combo1",
+        "MeleeAttacks/Enemy_ForgottenMonk_Combo2"
+      ],
+      "description": "Un coup de droite puis un revers, avec un pas en avant. La parade les dévie.",
+      "states": []
+    },
+    {
+      "id": "ecrasement",
+      "name": "Écrasement",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_ForgottenMonk_Combo3"
+      ],
+      "description": "Le troisième coup, très lent. Il n'est étourdi que si les trois coups de la série ont été parés.",
+      "states": []
+    },
+    {
+      "id": "tournoiements",
+      "name": "Tournoiements",
+      "kind": "zone",
+      "parry": "unparryable",
+      "sources": [
+        "MobSpells/ForgottenMonk_Spin"
+      ],
+      "description": "Trois fois de suite : un tour en avançant vers vous, puis une frappe en cercle de 7 m de diamètre, marquée en rouge dès le début du tour.",
+      "states": []
+    },
+    {
+      "id": "ondes",
+      "name": "Ondes de choc",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": [
+        "MobSpells/ForgottenMonk_Waves"
+      ],
+      "description": "L'encensoir s'écrase et deux ondes de terre se propagent jusqu'à 16 m ; quatre, plus rapides, quand il est sous 40 % de vie. Une esquive au moment où le front arrive permet de le traverser.",
+      "states": []
+    },
+    {
+      "id": "meditation",
+      "name": "Méditation",
+      "kind": "support",
+      "sources": [
+        "MobSpells/ForgottenMonk_Prayer"
+      ],
+      "description": "Il s'élève et prie 8 secondes : armure renforcée et soin continu, plus fort quand il est mal en point. Des perles tournent autour de lui (8, plus 3 par joueur en plus) ; chaque coup en éteint une, un coup lourd ou le canon trois, et le soin baisse avec elles. La dernière brise la prière et l'étourdit.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Ne le laissez jamais prier : frappez les perles sans relâche, avec un coup lourd ou le canon si possible.",
+    "Sortez du grand cercle rouge à chaque tour, sans rester à portée de la chaîne.",
+    "Esquivez à travers les ondes plutôt que de les fuir."
+  ],
+  "notes": [
+    "Rencontré dans la tour d'arène, où l'épuisement interrompt aussi sa prière.",
+    "Équilibrage de la prière encore à vérifier en jeu."
+  ],
+  "related": [
+    "mob:apotre-mante",
+    "mob:egorgeur"
+  ]
+}

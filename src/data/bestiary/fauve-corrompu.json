@@ -1,0 +1,79 @@
+{
+  "id": "fauve-corrompu",
+  "gameId": "Enemy_CorruptedBeast",
+  "name": "Fauve corrompu",
+  "status": "wip",
+  "rank": "apostle",
+  "tier": 4,
+  "worlds": [
+    1
+  ],
+  "family": "Apôtres",
+  "tagline": "La bête d'ombre née du chasseur, qui peut vous sceller un sort.",
+  "description": [
+    "Un apôtre fait d'encre et aux yeux de lune pâle. Il rôde en arc de cercle après chaque attaque avant de revenir à la charge. Blessé, il plonge volontiers dans l'ombre.",
+    "Sa meute d'ombres peut sceller l'un de vos sorts : il devient inutilisable pendant une minute. L'ultime, la parade et le coup léger ne sont jamais touchés."
+  ],
+  "model": "fauve-corrompu",
+  "states": [],
+  "moves": [
+    {
+      "id": "griffe",
+      "name": "Griffe",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_CorruptedBeast_Claw"
+      ],
+      "description": "Un coup de griffe, aussitôt suivi de la queue.",
+      "states": []
+    },
+    {
+      "id": "queue",
+      "name": "Balayage de la queue",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_CorruptedBeast_Tail"
+      ],
+      "description": "La queue balaie un large cône devant lui. Elle l'étourdit si la griffe a été parée aussi ; passer dans son dos l'évite.",
+      "states": []
+    },
+    {
+      "id": "traque",
+      "name": "Traque dans l'ombre",
+      "kind": "dash",
+      "parry": "stun",
+      "sources": [
+        "MobSpells/CorruptedBeast_ShadowStalk",
+        "MeleeAttacks/Enemy_CorruptedBeast_Bite"
+      ],
+      "description": "Il fond en une flaque intouchable qui file vers vous, tandis qu'un cercle gris clignote sous vos pieds. Il ressurgit dans votre dos et mord. Parée, la morsure l'étourdit ; semé, il ressort là où est sa flaque.",
+      "states": []
+    },
+    {
+      "id": "meute",
+      "name": "Meute d'ombres",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": [
+        "MobSpells/CorruptedBeast_ShadowPack"
+      ],
+      "description": "Il hurle, et trois bandes rouges se croisent sur vous. Trois chiens d'ombre les parcourent l'un après l'autre. Un héros touché a un sort scellé.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Sortez des bandes pendant le hurlement, ou traversez les chiens avec l'[[spell:guts.sort-d-esquive|esquive]].",
+    "Ne restez jamais au croisement : vous prendriez plusieurs chiens.",
+    "Pendant la traque, suivez les yeux de la flaque et parez la morsure, ou écartez-vous juste avant qu'elle ne tombe."
+  ],
+  "notes": [
+    "Rencontré dans la tour d'arène, à la mort du [[mob:chasseur]].",
+    "Le choix du sort scellé suivra l'arbre de compétences ; pour l'instant, il est pris au hasard."
+  ],
+  "related": [
+    "mob:chasseur",
+    "mob:apotre-mante"
+  ]
+}

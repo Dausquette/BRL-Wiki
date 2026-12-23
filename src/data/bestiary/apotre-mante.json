@@ -1,0 +1,76 @@
+{
+  "id": "apotre-mante",
+  "gameId": "Enemy_MantisApostle",
+  "name": "Apôtre mante",
+  "status": "wip",
+  "rank": "apostle",
+  "tier": 4,
+  "worlds": [
+    1
+  ],
+  "family": "Apôtres",
+  "tagline": "Une mante religieuse géante aux faux d'os, qui ne vous lâche pas.",
+  "description": [
+    "Une mante de 2,80 m à la chitine sombre, née du [[mob:paysan-goule]]. Elle colle à sa proie et ses faux s'allongent à chaque coup.",
+    "Elle n'enchaîne jamais plus de deux sorts : après chacun, elle reste un moment sans en lancer et ne se retourne pas pendant sa récupération."
+  ],
+  "model": "apotre-mante",
+  "states": [],
+  "moves": [
+    {
+      "id": "faux",
+      "name": "Combo de faux",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_MantisApostle_Combo1"
+      ],
+      "description": "Les trois premiers coups d'une série de quatre, rapides. La parade les dévie. Elle se retourne vers vous entre deux coups.",
+      "states": []
+    },
+    {
+      "id": "dernier-coup",
+      "name": "Dernier coup de faux",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_MantisApostle_Combo4"
+      ],
+      "description": "Le quatrième coup, plus lent et plus fort. Il ne l'étourdit que si toute la série a été parée.",
+      "states": []
+    },
+    {
+      "id": "faux-jaillissantes",
+      "name": "Faux jaillissantes",
+      "kind": "zone",
+      "parry": "unparryable",
+      "sources": [
+        "MobSpells/MantisApostle_ScytheLine"
+      ],
+      "description": "Elle plante ses faux : cinq cercles rouges apparaissent en ligne droite, puis une faux d'os géante en jaillit l'un après l'autre. Elle reste ensuite plantée.",
+      "states": []
+    },
+    {
+      "id": "croissant-et-bond",
+      "name": "Croissant puis bond",
+      "kind": "dash",
+      "sources": [
+        "MobSpells/MantisApostle_ScytheLeap"
+      ],
+      "description": "D'abord un croissant d'os le long d'une ligne grise : on peut le parer, ce qui le brise. Puis elle bondit : un cercle rouge vous suit, se fige à mi-saut, et le saut ne se pare pas.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Quittez la ligne des cercles de côté, puis frappez pendant qu'elle est plantée.",
+    "Après le croissant, attendez que le cercle se fige puis courez-en hors.",
+    "Passez dans son dos pendant la récupération d'un sort."
+  ],
+  "notes": [
+    "Rencontré dans la tour d'arène."
+  ],
+  "related": [
+    "mob:paysan-goule",
+    "mob:fauve-corrompu"
+  ]
+}

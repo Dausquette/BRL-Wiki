@@ -1,0 +1,337 @@
+{
+ "floors": [
+  {
+   "id": "etage-00",
+   "number": 0,
+   "title": "Palier d'entrée",
+   "waves": [],
+   "coop": null,
+   "boss": null,
+   "npc": "Godo",
+   "biome": null,
+   "room": null
+  },
+  {
+   "id": "etage-01",
+   "number": 1,
+   "title": "Trolls et fantômes",
+   "waves": [
+    "TrollAxe + Ghost",
+    "TrollTrident + Ghost",
+    "Elite:TrollTrident + Ghost"
+   ],
+   "coop": "Ghost + Elite:TrollAxe + TrollTrident",
+   "boss": null,
+   "npc": "Kristof",
+   "biome": "Caverne",
+   "room": null
+  },
+  {
+   "id": "etage-02",
+   "number": 2,
+   "title": "La bande de trolls",
+   "waves": [
+    "Shooter + Ghost",
+    "TrollTrident + TrollRock",
+    "TrollAxe + TrollRock > Elite:TrollAxe"
+   ],
+   "coop": "TrollAxe + Elite:TrollTrident + Ghost",
+   "boss": null,
+   "npc": "Jordius",
+   "biome": "Aride",
+   "room": null
+  },
+  {
+   "id": "etage-03",
+   "number": 3,
+   "title": "La meute",
+   "waves": [
+    "Wolf x2",
+    "SkeletonSword + Avorton",
+    "Elite:Wolf + Horde:Wolf x2"
+   ],
+   "coop": "Wolf + Elite:SkeletonSword + Wolf",
+   "boss": null,
+   "npc": "Marchand",
+   "biome": "Neige",
+   "room": null
+  },
+  {
+   "id": "etage-04",
+   "number": 4,
+   "title": "Les revenants",
+   "waves": [
+    "Ghoul + Shooter",
+    "Elite:SkeletonSword + Avorton",
+    "Elite:Ghost + Horde:Ghost x2"
+   ],
+   "coop": "SkeletonSword + Elite:Ghoul + Ghost",
+   "boss": null,
+   "npc": "Paysan",
+   "biome": "Marecage",
+   "room": null
+  },
+  {
+   "id": "etage-05",
+   "number": 5,
+   "title": "La nécromancienne",
+   "waves": [
+    "Necromancer"
+   ],
+   "coop": null,
+   "boss": null,
+   "npc": "Rafuke",
+   "biome": null,
+   "room": "Etoile"
+  },
+  {
+   "id": "etage-06",
+   "number": 6,
+   "title": "La charge des sangliers",
+   "waves": [
+    "Boar + GuardFootman",
+    "GuardLance + GuardCrossbow",
+    "Boar + Elite:GuardFootman > Boar"
+   ],
+   "coop": "GuardFootman + Elite:GuardLance + Boar",
+   "boss": null,
+   "npc": "Marchand",
+   "biome": "Foret",
+   "room": null
+  },
+  {
+   "id": "etage-07",
+   "number": 7,
+   "title": "Le retour des trolls",
+   "waves": [
+    "Boar + GuardCrossbow",
+    "Elite:GuardAxe + Ghost",
+    "Elite:TrollAxe + Horde:TrollTrident + Horde:TrollRock"
+   ],
+   "coop": "TrollTrident + Elite:TrollAxe + TrollRock",
+   "boss": null,
+   "npc": "Vargas",
+   "biome": "Caverne",
+   "room": null
+  },
+  {
+   "id": "etage-08",
+   "number": 8,
+   "title": "Un paysan égaré",
+   "waves": [
+    "GhoulPeasant"
+   ],
+   "coop": null,
+   "boss": null,
+   "npc": "Marin",
+   "biome": "Foret",
+   "room": null
+  },
+  {
+   "id": "etage-09",
+   "number": 9,
+   "title": "Le chef des brigands",
+   "waves": [
+    "Cutthroat + GuardFootman",
+    "GhoulHeal + Ghoul",
+    "BrigandChief + GuardFootman"
+   ],
+   "coop": "GuardFootman + Elite:GuardFootman + Ghoul",
+   "boss": null,
+   "npc": "Marchand",
+   "biome": "Marecage",
+   "room": null
+  },
+  {
+   "id": "etage-10",
+   "number": 10,
+   "title": "Sir Bayrou",
+   "waves": [
+    "BayrouApostle"
+   ],
+   "coop": null,
+   "boss": null,
+   "npc": "Godo",
+   "biome": null,
+   "room": null
+  },
+  {
+   "id": "etage-11",
+   "number": 11,
+   "title": "Morts-vivants d'élite",
+   "waves": [
+    "Elite:SkeletonSword + GuardSword",
+    "Elite:Avorton + SkeletonSword",
+    "ForgottenMonk + Elite:SkeletonSword"
+   ],
+   "coop": "SkeletonSword + Elite:SkeletonSword + Shooter",
+   "boss": null,
+   "npc": "Paysan",
+   "biome": "Aride",
+   "room": null
+  },
+  {
+   "id": "etage-12",
+   "number": 12,
+   "title": "Les portiers",
+   "waves": [
+    "GuardFootman > Elite:GuardLanceGate",
+    "Elite:GuardFootman + GuardAxe",
+    "GuardLanceGate + Elite:GuardSword"
+   ],
+   "coop": "GuardFootman + Elite:GuardAxe + GuardLance",
+   "boss": null,
+   "npc": "Marchand",
+   "biome": null,
+   "room": null
+  },
+  {
+   "id": "etage-13",
+   "number": 13,
+   "title": "Le nid des goules",
+   "waves": [
+    "Elite:Ghost + Ghoul x2",
+    "GhoulHeal + Ghoul",
+    "Elite:Ghoul + Horde:Ghoul x2 > GhoulHeal"
+   ],
+   "coop": "Ghoul + Elite:Ghoul + Ghost",
+   "boss": null,
+   "npc": "Kristof",
+   "biome": "Marecage",
+   "room": null
+  },
+  {
+   "id": "etage-14",
+   "number": 14,
+   "title": "Un chasseur solitaire",
+   "waves": [
+    "Hunter"
+   ],
+   "coop": null,
+   "boss": null,
+   "npc": "Vargas",
+   "biome": "Neige",
+   "room": null
+  },
+  {
+   "id": "etage-15",
+   "number": 15,
+   "title": "Le baron Serpent",
+   "waves": [],
+   "coop": null,
+   "boss": "Baron Serpent",
+   "npc": "Marchand",
+   "biome": null,
+   "room": null
+  },
+  {
+   "id": "etage-16",
+   "number": 16,
+   "title": "Les sorciers",
+   "waves": [
+    "Elite:Ghoul + Avorton",
+    "Elite:SkeletonSword + GhoulHeal",
+    "ForgottenMonk + Avorton"
+   ],
+   "coop": "SkeletonSword + Elite:SkeletonSword + Avorton",
+   "boss": null,
+   "npc": "Jordius",
+   "biome": "Aride",
+   "room": null
+  },
+  {
+   "id": "etage-17",
+   "number": 17,
+   "title": "Élites et capitaines",
+   "waves": [
+    "Cutthroat > BrigandChief",
+    "GhoulHeal + Elite:Ghoul",
+    "Elite:GuardLance + Elite:GuardCrossbow"
+   ],
+   "coop": "GuardFootman + Elite:GuardLance + GuardSword",
+   "boss": null,
+   "npc": "Kristof",
+   "biome": null,
+   "room": null
+  },
+  {
+   "id": "etage-18",
+   "number": 18,
+   "title": "Les plus forts du monde 1",
+   "waves": [
+    "ForgottenMonk + SkeletonSword",
+    "Elite:GuardAxe + Elite:GuardFootman",
+    "Elite:GuardLanceGate + GhoulHeal"
+   ],
+   "coop": "SkeletonSword + Elite:GuardSword + GuardFootman",
+   "boss": null,
+   "npc": "Marchand",
+   "biome": "Neige",
+   "room": null
+  },
+  {
+   "id": "etage-19",
+   "number": 19,
+   "title": "Le dernier assaut",
+   "waves": [
+    "Elite:GuardSword + GuardCrossbow",
+    "Elite:Cutthroat + SkeletonSword",
+    "Elite:BrigandChief + GuardLanceGate"
+   ],
+   "coop": "GuardFootman + Elite:SkeletonSword + GuardLance",
+   "boss": null,
+   "npc": "Godo",
+   "biome": null,
+   "room": null
+  },
+  {
+   "id": "etage-20",
+   "number": 20,
+   "title": "Le comte",
+   "waves": [],
+   "coop": null,
+   "boss": "Le comte",
+   "npc": null,
+   "biome": null,
+   "room": null
+  }
+ ],
+ "tiers": {
+  "Enemy_TrollAxe": 1,
+  "Enemy_TrollTrident": 1,
+  "Enemy_TrollRock": 1,
+  "Enemy_Spirit": 1,
+  "Enemy_Ghost": 1,
+  "Enemy_Shooter": 1,
+  "Enemy_Elf": 1,
+  "Enemy_Wolf": 1,
+  "Enemy_SkeletonSword": 2,
+  "Enemy_Ghoul": 2,
+  "Enemy_Avorton": 2,
+  "Enemy_Heavy": 2,
+  "Enemy_GuardFootman": 2,
+  "Enemy_GuardCrossbow": 2,
+  "Enemy_GuardLance": 3,
+  "Enemy_GuardSword": 3,
+  "Enemy_GuardAxe": 3,
+  "Enemy_GuardLanceGate": 3,
+  "Enemy_GhoulHeal": 3,
+  "Enemy_Boar": 3,
+  "Enemy_Cobra": 3,
+  "Enemy_BrigandChief": 3,
+  "Enemy_ApostleHuman": 4,
+  "Enemy_Apostle": 4,
+  "Enemy_Necromancer": 4,
+  "Boss_SirBayrou": 5,
+  "Boss_SirBayrouApostle": 5,
+  "Boss_BaronSerpent": 5,
+  "Boss_Count": 5,
+  "Boss_CountApostle": 5,
+  "Enemy_ForgottenMonk": 3,
+  "Enemy_Cutthroat": 3,
+  "Enemy_GhoulPeasant": 2,
+  "Enemy_Hunter": 2,
+  "Enemy_MantisApostle": 4,
+  "Enemy_CorruptedBeast": 4
+ }
+}

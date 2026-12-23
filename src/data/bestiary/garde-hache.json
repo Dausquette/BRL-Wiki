@@ -1,0 +1,83 @@
+{
+  "id": "garde-hache",
+  "gameId": "Enemy_GuardAxe",
+  "name": "Garde à la hache",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 3,
+  "worlds": [
+    1
+  ],
+  "family": "Gardes de Koka",
+  "tagline": "Un colosse de Koka qui lance un cri de guerre et projette les héros d'un coup de pied.",
+  "description": [
+    "Garde du faubourg de Koka, à l'armure plus simple que celle des chevaliers du comte, armé d'une hache. Il patrouille en petite ronde dans les rues et accompagne les brigands de la taverne.",
+    "En ville, les gardes repèrent un héros qui s'approche, et frapper l'un d'eux lance toute sa ronde contre lui."
+  ],
+  "model": "garde-hache",
+  "states": [
+    "etourdissement"
+  ],
+  "moves": [
+    {
+      "id": "cri-de-guerre",
+      "name": "Cri de guerre",
+      "kind": "support",
+      "sources": [
+        "GuardSpells/WarCry"
+      ],
+      "description": "Quand il repère un héros, il se frappe la poitrine, immobile. Tous les ennemis à moins de 10 m, lui compris, courent ensuite 15 % plus vite pendant 8 secondes. Une fois par combat ; étourdi pendant le cri, il le perd et le retente.",
+      "states": []
+    },
+    {
+      "id": "combo-de-hache",
+      "name": "Double coup de hache",
+      "kind": "melee",
+      "sources": [
+        "MeleeAttacks/Enemy_GuardAxe_Strike1",
+        "MeleeAttacks/Enemy_GuardAxe_Strike2"
+      ],
+      "description": "Deux coups enchaînés. Le premier est seulement dévié à la parade ; le second ne l'étourdit que si le premier a été paré aussi.",
+      "states": []
+    },
+    {
+      "id": "coup-lourd",
+      "name": "Coup lourd",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_GuardAxe_Heavy"
+      ],
+      "description": "La hache s'abat de haut en bas, avec un pas en avant.",
+      "states": []
+    },
+    {
+      "id": "coup-de-pied",
+      "name": "Coup de pied",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_GuardAxe_Kick"
+      ],
+      "description": "Dès qu'un héros est tout près, un coup de pied rapide, signalé seulement par l'icône de parade. Non paré, il étourdit une seconde et repousse de 3 m.",
+      "states": [
+        "etourdissement"
+      ]
+    }
+  ],
+  "tips": [
+    "Parez les deux coups du double coup de hache pour l'étourdir.",
+    "Au contact, guettez l'icône de parade : le coup de pied part vite.",
+    "Étourdissez-le pendant son cri de guerre pour empêcher l'accélération."
+  ],
+  "notes": [
+    "Dans la tour d'arène, ses dégâts sont réduits."
+  ],
+  "related": [
+    "mob:garde-fantassin",
+    "mob:chef-des-brigands"
+  ],
+  "places": [
+    "monde-1.royaume-de-koka"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "egorgeur",
+  "gameId": "Enemy_Cutthroat",
+  "name": "Égorgeur",
+  "status": "wip",
+  "rank": "normal",
+  "tier": 3,
+  "worlds": [
+    1
+  ],
+  "family": "Humains",
+  "tagline": "Un assassin au masque d'oiseau qui tourne, fond, frappe et s'échappe.",
+  "description": [
+    "Masque à long bec, deux dagues courbes et un fusil à fumée en bandoulière : c'est l'ennemi le plus rapide de son niveau. Il ne reste jamais en face, mais tourne autour de sa proie en attendant l'ouverture."
+  ],
+  "model": "egorgeur",
+  "states": [
+    "ralentissement"
+  ],
+  "moves": [
+    {
+      "id": "ruees",
+      "name": "Quatre ruées",
+      "kind": "dash",
+      "parry": "unparryable",
+      "sources": [
+        "MobSpells/Cutthroat_Dashes"
+      ],
+      "description": "Quatre ruées d'affilée, chacune annoncée par une bande rouge qui anticipe votre course. La bande se fige juste avant le départ et ses lames luisent. Il récupère après la dernière.",
+      "states": []
+    },
+    {
+      "id": "gorge",
+      "name": "Coup à la gorge",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Cutthroat_Throat"
+      ],
+      "description": "Il s'avance et vise la gorge. Paré, il est étourdi et l'enchaînement s'arrête ; sinon il bondit en arrière et lance ses dagues.",
+      "states": []
+    },
+    {
+      "id": "dagues",
+      "name": "Dagues croisées",
+      "kind": "ranged",
+      "parry": "deflect",
+      "sources": [
+        "MobSpells/Cutthroat_Throat"
+      ],
+      "description": "Après son bond arrière, deux dagues partent en se croisant, le long de deux lignes grises. Une seule parade les dévie toutes les deux ; un mur les arrête.",
+      "states": []
+    },
+    {
+      "id": "fumee",
+      "name": "Fusil à fumée",
+      "kind": "zone",
+      "parry": "unparryable",
+      "sources": [
+        "MobSpells/Cutthroat_Smoke"
+      ],
+      "description": "Il se replace, puis tire un grand cône rouge. La fumée reste 3 secondes et blesse ceux qui y demeurent. Elle engourdit : déplacement et attaques deux fois plus lents pendant quelques secondes. Un mur en abrite.",
+      "states": [
+        "ralentissement"
+      ]
+    }
+  ],
+  "tips": [
+    "Changez de direction dès que la bande de ruée se fige et que ses lames luisent.",
+    "Parez le coup à la gorge : il coupe court au reste.",
+    "Ne restez pas dans la fumée ; une esquive traverse le tir, pas le nuage."
+  ],
+  "notes": [
+    "Rencontré dans la tour d'arène.",
+    "Les dégâts du nuage et les durées sont encore en réglage."
+  ],
+  "related": [
+    "mob:chasseur",
+    "mob:garde-arbaletrier"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "sir-bayrou-apotre",
+  "gameId": "Boss_SirBayrouApostle",
+  "name": "Sir Bayrou, forme apôtre",
+  "status": "wip",
+  "rank": "miniboss",
+  "worlds": [
+    1
+  ],
+  "family": "Apôtres",
+  "tagline": "Un colosse à la masse hérissée qui peut se changer en sanglier géant.",
+  "description": [
+    "À la mort de [[mob:sir-bayrou|Sir Bayrou]], son apôtre se relève au centre du village tandis qu'une arène d'os sort du sol et enferme les héros. Ses sangliers encore vivants meurent avec lui.",
+    "Il alterne entre une forme d'apôtre humain en armure et une forme de sanglier, avec une seule barre de vie."
+  ],
+  "model": "sir-bayrou-apotre",
+  "states": [],
+  "moves": [
+    {
+      "id": "combo",
+      "name": "Combo de masse",
+      "kind": "melee",
+      "parry": "deflect",
+      "phase": "Apôtre humain",
+      "sources": [
+        "MeleeAttacks/SirBayrouApotre_Combo1",
+        "MeleeAttacks/SirBayrouApotre_Combo2",
+        "MeleeAttacks/SirBayrouApotre_Combo3"
+      ],
+      "description": "Trois coups parables au rythme irrégulier : le deuxième est retenu, le troisième très vif.",
+      "states": []
+    },
+    {
+      "id": "coup-lourd",
+      "name": "Coup lourd",
+      "kind": "melee",
+      "parry": "unparryable",
+      "phase": "Apôtre humain",
+      "sources": [
+        "MeleeAttacks/SirBayrouApotre_Lourd"
+      ],
+      "description": "Une frappe en cône, annoncée par une marque rouge qui clignote.",
+      "states": []
+    },
+    {
+      "id": "lancer-de-massue",
+      "name": "Lancer de massue",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "phase": "Apôtre humain",
+      "sources": [
+        "BayrouApostleSpells/Massue",
+        "BayrouApostleSpells/MassuePhase2"
+      ],
+      "description": "Il tournoie puis lance sa massue sur le côté de sa cible. Elle rebondit 5 fois sur le mur d'os, son trajet marqué au sol, et touche un même héros 2 fois au plus. Il va ensuite la ramasser, immobile et moins protégé.",
+      "states": []
+    },
+    {
+      "id": "forme-du-sanglier",
+      "name": "Forme du sanglier",
+      "kind": "support",
+      "phase": "Apôtre humain",
+      "sources": [
+        "BayrouApostleSpells/FormeSanglier"
+      ],
+      "description": "Il se ramasse en grondant puis devient sanglier, plus rapide et moins protégé. Une jauge d'épuisement, de 100 %, perd 3 % par seconde et 5 % à chaque coup reçu de plus de 10 dégâts, et remonte de 12 % quand il touche un héros. À zéro, il redevient humain et reste essoufflé : la grande fenêtre pour le punir.",
+      "states": []
+    },
+    {
+      "id": "charge",
+      "name": "Charge",
+      "kind": "dash",
+      "parry": "unparryable",
+      "phase": "Apôtre sanglier",
+      "sources": [
+        "MeleeAttacks/SirBayrouApotre_Charge",
+        "BayrouApostleSpells/Charge"
+      ],
+      "description": "Il fonce en ligne droite jusqu'au mur d'os. S'il n'a touché personne, ses défenses s'y plantent : il reste vulnérable et sa jauge d'épuisement perd 20 %.",
+      "states": []
+    },
+    {
+      "id": "boutoir",
+      "name": "Coup de boutoir",
+      "kind": "melee",
+      "parry": "deflect",
+      "phase": "Apôtre sanglier",
+      "sources": [
+        "MeleeAttacks/SirBayrouApotre_Boutoir"
+      ],
+      "description": "Un coup de hure parable, à courte portée.",
+      "states": []
+    },
+    {
+      "id": "stomp",
+      "name": "Stomp",
+      "kind": "zone",
+      "parry": "unparryable",
+      "phase": "Les deux formes",
+      "sources": [
+        "BayrouApostleSpells/Stomp",
+        "BayrouApostleSpells/StompPhase2"
+      ],
+      "description": "Tous les 3 coups, il frappe le sol : 10 rayons de cornes jaillissent autour de lui, après avoir clignoté en rouge.",
+      "states": []
+    },
+    {
+      "id": "constance",
+      "name": "Trois parades d'affilée",
+      "kind": "passive",
+      "phase": "Les deux formes",
+      "sources": [
+        "BayrouApostleSpells/Parades"
+      ],
+      "description": "Une parade seule ne fait que dévier son coup. 3 parades d'affilée, tous héros confondus, sans qu'il touche personne entre-temps, l'[[state:etourdissement|étourdissent]]. Trois losanges sous sa barre de vie tiennent le compte.",
+      "states": []
+    },
+    {
+      "id": "phase-deux",
+      "name": "Rugissement",
+      "kind": "support",
+      "phase": "Sous 50 % de vie",
+      "sources": [
+        "BayrouApostleSpells/Phase2"
+      ],
+      "description": "Une fois sous la moitié de sa vie, il rugit et prend la forme du sanglier. Ensuite ses pauses sont plus courtes, il marche plus vite, fait un stomp tous les 2 coups avec 12 rayons et sa massue rebondit 7 fois.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Attendez la sortie de la massue : tant qu'elle vole, il ne fait rien d'autre.",
+    "Dos au mur d'os, esquivez la charge au dernier moment pour le planter.",
+    "En sanglier, évitez d'être touché : sa jauge se vide et il finit essoufflé.",
+    "Parez à tour de rôle pour atteindre les trois parades d'affilée."
+  ],
+  "notes": [
+    "Combat récent, encore en cours de réglage."
+  ],
+  "related": [
+    "mob:sir-bayrou"
+  ],
+  "places": [
+    "monde-1.ile-de-bayrout"
+  ],
+  "models": [
+    {
+      "id": "sir-bayrou-apotre",
+      "label": "Forme d’apôtre"
+    },
+    {
+      "id": "sir-bayrou-sanglier",
+      "label": "Forme de sanglier"
+    }
+  ]
+}

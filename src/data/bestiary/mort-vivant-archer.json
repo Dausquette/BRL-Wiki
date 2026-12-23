@@ -1,0 +1,61 @@
+{
+  "id": "mort-vivant-archer",
+  "gameId": "Enemy_Shooter",
+  "name": "Mort-vivant archer",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 1,
+  "worlds": [
+    1
+  ],
+  "family": "Morts-vivants squelettiques",
+  "tagline": "Un archer squelette qui garde ses distances et bondit hors de portée.",
+  "description": [
+    "Il bande son arc accroupi tout en reculant, puis décoche une flèche rapide. Si vous approchez trop, il tourne le dos et s'enfuit.",
+    "Il possède un bond, utilisé quand vous attaquez près de lui. Trois de vos coups encaissés pendant la recharge le lui rendent. Jamais plus de deux archers par groupe de lieu."
+  ],
+  "model": "mort-vivant-archer",
+  "states": [],
+  "moves": [
+    {
+      "id": "tir",
+      "name": "Tir à l'arc",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": [
+        "RangedAttacks/Enemy_Shooter_Shot"
+      ],
+      "description": "Une ligne de mire au sol suit sa cible puis se fige juste avant le tir. La flèche accélère en vol et retombe au bout de sa course.",
+      "states": []
+    },
+    {
+      "id": "coup-d-arc",
+      "name": "Coup d'arc",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Shooter_Bash"
+      ],
+      "description": "Un revers avec son arc. Dans son comportement actuel, il préfère fuir ou tirer et ne le donne pas.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "La flèche ne se pare pas : quittez la ligne de mire une fois figée, ou utilisez l'[[spell:guts.sort-d-esquive|esquive]].",
+    "Un coup lui fait lâcher son tir et fuir : harcelez-le pour l'empêcher de tirer.",
+    "Coincez-le dans un angle : acculé, il ne peut plus que tirer sur place.",
+    "Sa fuite est rattrapable, surtout après son bond, qui met longtemps à revenir."
+  ],
+  "related": [
+    "mob:mort-vivant-guerrier"
+  ],
+  "places": [
+    "monde-1.groupe-de-brigands",
+    "monde-1.tour-de-garde",
+    "monde-1.repaire-d-apotre",
+    "monde-1.convoi-attaque",
+    "monde-1.bucher-des-heretiques",
+    "monde-1.elfes-captifs",
+    "monde-1.chateau-du-comte"
+  ]
+}

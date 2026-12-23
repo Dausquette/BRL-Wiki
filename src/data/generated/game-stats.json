@@ -1,0 +1,334 @@
+{
+ "Guts": {
+  "MaxHealth": 150,
+  "Armor": 10,
+  "MaxWalkSpeed": 600,
+  "EffectResistance": 0.05,
+  "Attack": 10,
+  "Power": 3,
+  "CritChance": 0.01,
+  "CritDamage": 1.5,
+  "MaxRage": 100,
+  "MaxCrossbowBolts": 3,
+  "CrossbowBoltReloadTime": 45,
+  "SweetSpotWindowFrames": 5,
+  "SweetSpotMultiplier": 1.5,
+  "LowHealthDamageBonus": 0.5,
+  "RiposteBonus": 0.1
+ },
+ "TrainingDummy": {
+  "MaxHealth": 500,
+  "Armor": 0,
+  "MaxWalkSpeed": 0,
+  "EffectResistance": 0
+ },
+ "Enemy_TrollAxe": {
+  "MaxHealth": 100,
+  "Armor": 0,
+  "MaxWalkSpeed": 360,
+  "EffectResistance": 0
+ },
+ "Enemy_TrollTrident": {
+  "MaxHealth": 120,
+  "Armor": 0,
+  "MaxWalkSpeed": 360,
+  "EffectResistance": 0
+ },
+ "Enemy_TrollRock": {
+  "MaxHealth": 90,
+  "Armor": 0,
+  "MaxWalkSpeed": 360,
+  "EffectResistance": 0
+ },
+ "Enemy_Spirit": {
+  "MaxHealth": 20,
+  "Armor": 0,
+  "MaxWalkSpeed": 460,
+  "EffectResistance": 0
+ },
+ "Enemy_Ghost": {
+  "MaxHealth": 30,
+  "Armor": 0,
+  "MaxWalkSpeed": 380,
+  "EffectResistance": 0
+ },
+ "Enemy_Shooter": {
+  "MaxHealth": 110,
+  "Armor": 0,
+  "MaxWalkSpeed": 360,
+  "EffectResistance": 0
+ },
+ "Enemy_Heavy": {
+  "MaxHealth": 260,
+  "Armor": 0,
+  "MaxWalkSpeed": 250,
+  "EffectResistance": 0.4
+ },
+ "Enemy_ApostleHuman": {
+  "MaxHealth": 80,
+  "Armor": 0,
+  "MaxWalkSpeed": 380,
+  "EffectResistance": 0
+ },
+ "Enemy_Apostle": {
+  "MaxHealth": 200,
+  "Armor": 0,
+  "MaxWalkSpeed": 330,
+  "EffectResistance": 0
+ },
+ "Enemy_Elf": {
+  "MaxHealth": 20,
+  "Armor": 0,
+  "MaxWalkSpeed": 560,
+  "EffectResistance": 0
+ },
+ "Enemy_Ghoul": {
+  "MaxHealth": 290,
+  "Armor": 10,
+  "MaxWalkSpeed": 285,
+  "EffectResistance": 0.1
+ },
+ "Enemy_GhoulHeal": {
+  "MaxHealth": 720,
+  "Armor": 10,
+  "MaxWalkSpeed": 270,
+  "EffectResistance": 0.1
+ },
+ "Enemy_Necromancer": {
+  "MaxHealth": 2000,
+  "Armor": 40,
+  "MaxWalkSpeed": 330,
+  "EffectResistance": 0.3
+ },
+ "Enemy_Avorton": {
+  "MaxHealth": 210,
+  "Armor": 0,
+  "MaxWalkSpeed": 180,
+  "EffectResistance": 0
+ },
+ "Enemy_Boar": {
+  "MaxHealth": 460,
+  "Armor": 5,
+  "MaxWalkSpeed": 600,
+  "EffectResistance": 0
+ },
+ "Enemy_Cobra": {
+  "MaxHealth": 430,
+  "Armor": 0,
+  "MaxWalkSpeed": 180,
+  "EffectResistance": 0
+ },
+ "Enemy_Deer": {
+  "MaxHealth": 1,
+  "Armor": 0,
+  "MaxWalkSpeed": 650,
+  "EffectResistance": 0
+ },
+ "Enemy_Wolf": {
+  "MaxHealth": 100,
+  "Armor": 0,
+  "MaxWalkSpeed": 620,
+  "EffectResistance": 0
+ },
+ "Enemy_Crow": {
+  "MaxHealth": 10,
+  "Armor": 0,
+  "MaxWalkSpeed": 300,
+  "EffectResistance": 0
+ },
+ "Enemy_SkeletonSword": {
+  "MaxHealth": 180,
+  "Armor": 0,
+  "MaxWalkSpeed": 420,
+  "EffectResistance": 0
+ },
+ "Villager": {
+  "MaxHealth": 30,
+  "Armor": 0,
+  "MaxWalkSpeed": 0,
+  "EffectResistance": 0
+ },
+ "Vargas": {
+  "MaxHealth": 120,
+  "Armor": 0,
+  "MaxWalkSpeed": 150,
+  "EffectResistance": 0
+ },
+ "Wagon": {
+  "MaxHealth": 400,
+  "Armor": 0,
+  "MaxWalkSpeed": 0,
+  "EffectResistance": 0
+ },
+ "Boss_Count": {
+  "MaxHealth": 3000,
+  "Armor": 0,
+  "MaxWalkSpeed": 140,
+  "EffectResistance": 0.5
+ },
+ "Boss_CountApostle": {
+  "MaxHealth": 4500,
+  "Armor": 0,
+  "MaxWalkSpeed": 220,
+  "EffectResistance": 0.5
+ },
+ "Boss_SirBayrou": {
+  "MaxHealth": 2500,
+  "Armor": 0,
+  "MaxWalkSpeed": 150,
+  "EffectResistance": 0.75
+ },
+ "Boss_SirBayrouApostle": {
+  "MaxHealth": 3500,
+  "Armor": 70,
+  "MaxWalkSpeed": 450,
+  "EffectResistance": 0.75
+ },
+ "Boss_BaronSerpent": {
+  "MaxHealth": 3000,
+  "Armor": 66,
+  "MaxWalkSpeed": 900,
+  "EffectResistance": 0.5
+ },
+ "Casca": {
+  "MaxHealth": 150,
+  "Armor": 10,
+  "MaxWalkSpeed": 600,
+  "EffectResistance": 0.05,
+  "Attack": 10,
+  "Power": 3,
+  "CritChance": 0.01,
+  "CritDamage": 1.5,
+  "MaxRage": 100,
+  "MaxCrossbowBolts": 5,
+  "CrossbowBoltReloadTime": 8,
+  "SweetSpotWindowFrames": 5,
+  "SweetSpotMultiplier": 1.5,
+  "LowHealthDamageBonus": 0.25,
+  "RiposteBonus": 0.2
+ },
+ "Schierke": {
+  "MaxHealth": 150,
+  "Armor": 10,
+  "MaxWalkSpeed": 600,
+  "EffectResistance": 0.05,
+  "Attack": 10,
+  "Power": 3,
+  "CritChance": 0.01,
+  "CritDamage": 1.5,
+  "MaxRage": 100,
+  "MaxCrossbowBolts": 5,
+  "CrossbowBoltReloadTime": 8,
+  "SweetSpotWindowFrames": 5,
+  "SweetSpotMultiplier": 1.5,
+  "LowHealthDamageBonus": 0.25,
+  "RiposteBonus": 0.25
+ },
+ "Serpico": {
+  "MaxHealth": 120,
+  "Armor": 6,
+  "MaxWalkSpeed": 660,
+  "EffectResistance": 0.05,
+  "Attack": 10,
+  "Power": 3,
+  "CritChance": 0.05,
+  "CritDamage": 1.5,
+  "MaxRage": 0,
+  "MaxCrossbowBolts": 0,
+  "CrossbowBoltReloadTime": 45,
+  "SweetSpotWindowFrames": 3,
+  "SweetSpotMultiplier": 1.5,
+  "LowHealthDamageBonus": 0.5,
+  "RiposteBonus": 0.1
+ },
+ "Enemy_GuardLance": {
+  "MaxHealth": 330,
+  "Armor": 0,
+  "MaxWalkSpeed": 470,
+  "EffectResistance": 0
+ },
+ "Enemy_GuardLanceGate": {
+  "MaxHealth": 660,
+  "Armor": 0,
+  "MaxWalkSpeed": 568,
+  "EffectResistance": 0
+ },
+ "Enemy_GuardSword": {
+  "MaxHealth": 420,
+  "Armor": 10,
+  "MaxWalkSpeed": 420,
+  "EffectResistance": 0
+ },
+ "Enemy_GuardCrossbow": {
+  "MaxHealth": 270,
+  "Armor": 0,
+  "MaxWalkSpeed": 306,
+  "EffectResistance": 0
+ },
+ "Enemy_GuardAxe": {
+  "MaxHealth": 550,
+  "Armor": 5,
+  "MaxWalkSpeed": 460,
+  "EffectResistance": 0.2
+ },
+ "Enemy_GuardFootman": {
+  "MaxHealth": 200,
+  "Armor": 0,
+  "MaxWalkSpeed": 390,
+  "EffectResistance": 0
+ },
+ "Enemy_BrigandChief": {
+  "MaxHealth": 650,
+  "Armor": 5,
+  "MaxWalkSpeed": 460,
+  "EffectResistance": 0.2
+ },
+ "ValiantPeasant": {
+  "MaxHealth": 90,
+  "Armor": 0,
+  "MaxWalkSpeed": 620,
+  "EffectResistance": 0
+ },
+ "Jordius": {
+  "MaxHealth": 66,
+  "Armor": 0,
+  "MaxWalkSpeed": 700,
+  "EffectResistance": 0
+ },
+ "Enemy_Cutthroat": {
+  "MaxHealth": 420,
+  "Armor": 15,
+  "MaxWalkSpeed": 520,
+  "EffectResistance": 0.2
+ },
+ "Enemy_Hunter": {
+  "MaxHealth": 200,
+  "Armor": 0,
+  "MaxWalkSpeed": 400,
+  "EffectResistance": 0
+ },
+ "Enemy_CorruptedBeast": {
+  "MaxHealth": 1000,
+  "Armor": 20,
+  "MaxWalkSpeed": 620,
+  "EffectResistance": 0.35
+ },
+ "Enemy_GhoulPeasant": {
+  "MaxHealth": 220,
+  "Armor": 0,
+  "MaxWalkSpeed": 320,
+  "EffectResistance": 0
+ },
+ "Enemy_MantisApostle": {
+  "MaxHealth": 1100,
+  "Armor": 30,
+  "MaxWalkSpeed": 480,
+  "EffectResistance": 0.35
+ },
+ "Enemy_ForgottenMonk": {
+  "MaxHealth": 650,
+  "Armor": 75,
+  "MaxWalkSpeed": 420,
+  "EffectResistance": 0.3
+ }
+}

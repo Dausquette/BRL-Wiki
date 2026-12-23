@@ -1,0 +1,18 @@
+{
+ "1": {
+  "HealthMultiplier": 1,
+  "EnemyCountMultiplier": 1
+ },
+ "2": {
+  "HealthMultiplier": 1.6,
+  "EnemyCountMultiplier": 1.25
+ },
+ "3": {
+  "HealthMultiplier": 2.2,
+  "EnemyCountMultiplier": 1.5
+ },
+ "4": {
+  "HealthMultiplier": 2.8,
+  "EnemyCountMultiplier": 1.75
+ }
+}

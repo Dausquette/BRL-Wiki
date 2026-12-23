@@ -1,0 +1,23 @@
+{
+ "ElfDust": {
+  "HealMaxHealthShare": 0.5,
+  "HealAmount": 0,
+  "HealDuration": 2,
+  "DropChance": 0,
+  "Price": 0
+ },
+ "NecroSigil": {
+  "HealMaxHealthShare": 0,
+  "HealAmount": 0,
+  "HealDuration": 0,
+  "DropChance": 0.01,
+  "Price": 0
+ },
+ "Rafuke": {
+  "HealMaxHealthShare": 0,
+  "HealAmount": 200,
+  "HealDuration": 2,
+  "DropChance": 0,
+  "Price": 67
+ }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "cobra",
+  "gameId": "Enemy_Cobra",
+  "name": "Cobra du baron",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 3,
+  "worlds": [
+    1
+  ],
+  "family": "Serpents du baron",
+  "tagline": "Les petits cobras qui empoisonnent les héros et protègent le baron Serpent.",
+  "description": [
+    "Le [[mob:baron-serpent]] les invoque sur la grand-place de Koka, après un moment de combat puis à mesure qu'il perd de la vie. Une invocation complète leur nombre jusqu'à quatre.",
+    "Tant qu'ils vivent, le baron porte un bouclier ; chaque cobra tué en retire une part. Mais tuer un cobra attire aussitôt le baron sur le tueur."
+  ],
+  "model": "cobra",
+  "states": [
+    "empoisonnement"
+  ],
+  "moves": [
+    {
+      "id": "morsure",
+      "name": "Morsure en ruée",
+      "kind": "dash",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Cobra_Bite",
+        "CobraSpells/Morsure"
+      ],
+      "description": "Il s'enroule puis file droit sur quelques mètres, le long d'une ligne de mire grise. La morsure empoisonne pendant quelques secondes ; parée, il est étourdi.",
+      "states": [
+        "empoisonnement"
+      ]
+    },
+    {
+      "id": "crachat",
+      "name": "Crachat en éventail",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": [
+        "CobraSpells/Crachat"
+      ],
+      "description": "Il gagne son poste (un coin ou le milieu de la place, selon le nombre de cobras), puis crache trois vagues de quatre jets verts en éventail. Chaque jet zigzague jusqu'au premier mur. Il n'empoisonne pas.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Parez la morsure avec la [[spell:guts.sort-de-parade|parade]] : pas de poison, et le cobra reste étourdi.",
+    "Avant d'en achever un, préparez-vous à recevoir la charge du baron.",
+    "Surveillez les coins de la place : un cobra qui s'y poste va cracher."
+  ],
+  "notes": [
+    "L'effet visuel du crachat est encore provisoire."
+  ],
+  "related": [
+    "mob:baron-serpent",
+    "mob:chef-des-brigands"
+  ],
+  "places": [
+    "monde-1.royaume-de-koka"
+  ]
+}

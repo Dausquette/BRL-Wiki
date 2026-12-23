@@ -1,0 +1,61 @@
+{
+  "id": "sanglier",
+  "gameId": "Enemy_Boar",
+  "name": "Sanglier",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 3,
+  "worlds": [
+    1
+  ],
+  "family": "La harde de Sir Bayrou",
+  "tagline": "Les cinq sangliers qui protègent Sir Bayrou tant qu'ils vivent.",
+  "description": [
+    "[[mob:sir-bayrou]] appelle sa harde de cinq sangliers au début de son combat. Tant qu'il en reste un, il est très difficile à abattre : chaque sanglier mort ouvre une brèche.",
+    "Ils chargent par vagues, puis rôdent autour du cercle en fuyant les héros. Laissés tranquilles loin du centre, ils se couchent et reprennent des forces. La tour d'arène en aligne aussi, seuls."
+  ],
+  "model": "sanglier",
+  "states": [
+    "etourdissement"
+  ],
+  "moves": [
+    {
+      "id": "charge",
+      "name": "Charge",
+      "kind": "dash",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Boar_Charge"
+      ],
+      "description": "Il recule en suivant sa cible, gratte le sol, puis fonce en ligne droite jusqu'au premier obstacle. La bande au sol clignote en rouge avec des hures, mais la charge se pare : la parade l'étourdit. Non parée, elle étourdit le héros une seconde. La préparation raccourcit à chaque sanglier mort.",
+      "states": [
+        "etourdissement"
+      ]
+    },
+    {
+      "id": "coup-de-corne",
+      "name": "Coup de corne",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Boar_Horn"
+      ],
+      "description": "Hors des charges, un coup de corne sur un héros tout proche, tourné vers lui.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Parez la charge malgré sa marque rouge : l'icône de parade fait foi.",
+    "Abattez-les un par un : chaque mort affaiblit Sir Bayrou.",
+    "Chaque coup les ralentit un instant.",
+    "À la mort d'un sanglier, les autres récupèrent une partie de leur vie : concentrez vos coups."
+  ],
+  "notes": [],
+  "related": [
+    "mob:sir-bayrou",
+    "mob:sir-bayrou-apotre"
+  ],
+  "places": [
+    "monde-1.ile-de-bayrout"
+  ]
+}

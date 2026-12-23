@@ -1,0 +1,56 @@
+{
+  "id": "troll-cailloux",
+  "gameId": "Enemy_TrollRock",
+  "name": "Troll lanceur de cailloux",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 1,
+  "worlds": [
+    1
+  ],
+  "family": "Trolls",
+  "tagline": "Un troll sans arme : un caillou de loin, un crochet de près.",
+  "description": [
+    "Il n'a pas d'arme. De loin, il lance un caillou d'une main, un peu comme un singe ; entre deux cailloux, il vient au contact pour cogner.",
+    "À sa première rencontre avec un héros, le troll marque un temps d'arrêt, surpris, avant d'attaquer ; un coup l'interrompt."
+  ],
+  "model": "troll-cailloux",
+  "states": [],
+  "moves": [
+    {
+      "id": "crochet",
+      "name": "Crochet du droit",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_TrollRock_Punch"
+      ],
+      "description": "Un gros crochet engagé de tout le corps, suivi d'une pause avant son coup suivant. Une parade l'étourdit.",
+      "states": []
+    },
+    {
+      "id": "caillou",
+      "name": "Lancer de caillou",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": [
+        "RangedAttacks/Enemy_TrollRock_Throw"
+      ],
+      "description": "Le caillou apparaît dans son poing pendant une longue préparation, avec une ligne de mire rouge au sol. Il reste sur place et vous suit lentement du regard ; la visée se fige juste avant le lâcher.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "La ligne rouge suit lentement : déplacez-vous de côté au dernier moment, ou utilisez l'[[spell:guts.sort-d-esquive|esquive]].",
+    "Le caillou ne se pare pas.",
+    "Il ne recule pas : après son lancer, attendez-vous à ce qu'il vienne vous cogner."
+  ],
+  "related": [
+    "mob:troll-hachette",
+    "mob:troll-fourche"
+  ],
+  "places": [
+    "monde-1.village-de-survivants",
+    "monde-1.chateau-du-comte"
+  ]
+}

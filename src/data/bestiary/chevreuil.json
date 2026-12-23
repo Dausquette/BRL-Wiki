@@ -1,0 +1,27 @@
+{
+  "id": "chevreuil",
+  "gameId": "Enemy_Deer",
+  "name": "Chevreuil",
+  "status": "ready",
+  "rank": "animal",
+  "worlds": [
+    1
+  ],
+  "family": "Animaux",
+  "tagline": "Un gibier qui fuit plus vite qu'un héros ne court.",
+  "description": [
+    "Les chevreuils broutent en hardes. Ils fuient les héros et les loups, puis se remettent à brouter plus loin.",
+    "Un seul coup suffit à les abattre. Ils ne rapportent encore aucun butin."
+  ],
+  "model": "chevreuil",
+  "states": [],
+  "moves": [],
+  "tips": [
+    "Surprenez-les : ils courent plus vite que vous.",
+    "Une ruée ou un carreau permet de les rattraper."
+  ],
+  "related": [
+    "mob:loup"
+  ],
+  "places": []
+}

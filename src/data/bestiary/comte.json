@@ -1,0 +1,62 @@
+{
+  "id": "comte",
+  "gameId": "Boss_Count",
+  "name": "Le comte",
+  "status": "ready",
+  "rank": "boss",
+  "worlds": [1],
+  "family": "Apôtres",
+  "tagline": "Le maître du château, obèse, baveux et bien plus dangereux qu'il n'en a l'air.",
+  "description": [
+    "Boss du monde 1, le comte attend dans la salle du trône de son [[poi:monde-1.chateau-du-comte|château]]. Au début du combat, il se tourne vers le héros le plus proche et part d'un rire mauvais avant d'attaquer.",
+    "Il enchaîne ensuite la ruée, le fouet, le baiser et le barrage de crachats. Sa mort n'est pas la fin : il se transforme en [[mob:comte-apotre|apôtre]]."
+  ],
+  "model": "comte",
+  "states": ["ralentissement", "etourdissement"],
+  "moves": [
+    {
+      "id": "ruee-baveuse",
+      "name": "Ruée baveuse",
+      "kind": "dash",
+      "parry": "unparryable",
+      "sources": ["SlimeDashes/Count_SlimeDash"],
+      "description": "Une longue marque au sol montre sa trajectoire, puis il fonce et traverse les héros. Il laisse derrière lui des flaques de bave qui ralentissent.",
+      "states": ["ralentissement"]
+    },
+    {
+      "id": "fouet-tentaculaire",
+      "name": "Fouet tentaculaire",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": ["MeleeAttacks/Count_TentacleWhip", "MeleeAttacks/Count_TentacleWhip_Chain", "MeleeAttacks/Count_TentacleWhip_Final"],
+      "description": "Ses avant-bras deviennent des tentacules qui claquent l'un après l'autre, en 3 à 5 coups, tous parables. Les coups intermédiaires parés sont déviés. Le dernier l'[[state:etourdissement|étourdit]] seulement si toute la série a été parée.",
+      "states": []
+    },
+    {
+      "id": "bisou-limacique",
+      "name": "Bisou limacique",
+      "kind": "melee",
+      "parry": "unparryable",
+      "sources": ["SlimyKisses/Count_SlimyKiss"],
+      "description": "Il se penche, bras tendus, puis saisit le héros le plus proche devant lui. Le héros saisi ne peut plus rien faire pendant qu'une limace lui colle au visage et le draine ; le comte se soigne de 5 fois la vie volée. Les autres joueurs l'interrompent en lui infligeant 120 dégâts, ce qui l'étourdit.",
+      "states": ["etourdissement"]
+    },
+    {
+      "id": "barrage-de-crachats",
+      "name": "Barrage de crachats",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": ["SpitBarrages/Count_SpitBarrage"],
+      "description": "Son jabot gonfle, puis il crache 14 salves vers le plafond. Les boules retombent à la verticale sur des marques au sol : une sur chaque héros, plus une pluie dans toute la salle. Certaines laissent une flaque de bave.",
+      "states": ["ralentissement"]
+    }
+  ],
+  "tips": [
+    "Parez tous les coups du fouet, ou aucun ne l'étourdira à la fin.",
+    "Pendant le baiser, lâchez tout sur le comte pour libérer votre allié avant qu'il ne se soigne.",
+    "La ruée et le baiser ne se parent pas : gardez votre esquive pour eux.",
+    "Pendant le barrage, ne restez pas immobile et surveillez les marques au sol."
+  ],
+  "related": ["mob:comte-apotre"],
+  "places": ["monde-1.chateau-du-comte"]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "troll-hachette",
+  "gameId": "Enemy_TrollAxe",
+  "name": "Troll à la hachette",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 1,
+  "worlds": [
+    1
+  ],
+  "family": "Trolls",
+  "tagline": "Petit troll brutal qui abat sa hachette comme un marteau.",
+  "description": [
+    "Les trolls remplacent le simple combattant du monde 1. Celui-ci tient une hachette à une main et charge en galopant comme un gorille.",
+    "À sa première rencontre avec un héros, le troll marque un temps d'arrêt, surpris, avant d'attaquer ; un coup l'interrompt. Il vous repère de loin, parfois avant que vous ne le voyiez."
+  ],
+  "model": "troll-hachette",
+  "states": [],
+  "moves": [
+    {
+      "id": "coup-de-hachette",
+      "name": "Coup de hachette",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_TrollAxe_Strike"
+      ],
+      "description": "Il arme sa hachette au-dessus de l'épaule puis l'abat, avec un petit pas en avant. Il continue d'avancer lentement pendant la préparation. Une parade l'étourdit.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Parez son coup avec la [[spell:guts.sort-de-parade|parade]] : il est étourdi et lâche sa hachette, le temps de le punir.",
+    "Sa récupération est longue : frappez juste après que la hachette est retombée.",
+    "Il avance pendant sa préparation : reculer en ligne droite ne suffit pas toujours, préférez une esquive de côté."
+  ],
+  "related": [
+    "mob:troll-fourche",
+    "mob:troll-cailloux"
+  ],
+  "places": [
+    "monde-1.groupe-de-brigands",
+    "monde-1.village-de-survivants",
+    "monde-1.tour-de-garde",
+    "monde-1.repaire-d-apotre",
+    "monde-1.convoi-attaque",
+    "monde-1.bucher-des-heretiques",
+    "monde-1.elfes-captifs",
+    "monde-1.chateau-du-comte"
+  ]
+}

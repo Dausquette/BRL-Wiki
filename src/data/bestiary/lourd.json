@@ -1,0 +1,57 @@
+{
+  "id": "lourd",
+  "gameId": "Enemy_Heavy",
+  "name": "Lourd",
+  "status": "wip",
+  "rank": "normal",
+  "tier": 2,
+  "worlds": [
+    1
+  ],
+  "family": "Lourds",
+  "tagline": "Lent mais massif : deux coups d'épaule puis un écrasement.",
+  "description": [
+    "Un colosse lent et très résistant qui enchaîne seul ses trois coups. On le trouve dans les lieux les plus difficiles.",
+    "Son apparence définitive n'est pas encore faite."
+  ],
+  "states": [],
+  "moves": [
+    {
+      "id": "coup-d-epaule",
+      "name": "Coups d'épaule",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_Heavy_Shoulder"
+      ],
+      "description": "Deux coups d'épaule enchaînés. La parade les dévie.",
+      "states": []
+    },
+    {
+      "id": "ecrasement",
+      "name": "Écrasement",
+      "kind": "zone",
+      "parry": "unparryable",
+      "sources": [
+        "MeleeAttacks/Enemy_Heavy_Smash"
+      ],
+      "description": "Il termine par un grand coup imparable, à large zone, avec une longue préparation.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Quand l'écrasement se prépare, ne parez pas : éloignez-vous ou utilisez l'[[spell:guts.sort-d-esquive|esquive]].",
+    "Profitez de sa lenteur pour choisir vos fenêtres d'attaque.",
+    "Parer les deux coups d'épaule reste possible, mais sans l'étourdir."
+  ],
+  "related": [],
+  "places": [
+    "monde-1.groupe-de-brigands",
+    "monde-1.village-de-survivants",
+    "monde-1.tour-de-garde",
+    "monde-1.convoi-attaque",
+    "monde-1.bucher-des-heretiques",
+    "monde-1.elfes-captifs",
+    "monde-1.chateau-du-comte"
+  ]
+}

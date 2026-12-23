@@ -1,0 +1,72 @@
+{
+  "id": "garde-arbaletrier",
+  "gameId": "Enemy_GuardCrossbow",
+  "name": "Garde arbalétrier",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 2,
+  "worlds": [
+    1
+  ],
+  "family": "Gardes du comte",
+  "tagline": "Il tire par salves, et empoisonne ses carreaux quand un garde tombe près de lui.",
+  "description": [
+    "Arbalétrier du château, reconnaissable à son chapeau. Il tient ses distances, tire en reculant et ne fuit que si on l'approche vraiment. Touché, il garde sa visée et continue de tirer.",
+    "Le premier carreau d'une salve est le mieux ajusté ; les suivants visent de moins en moins bien."
+  ],
+  "model": "garde-arbaletrier",
+  "states": [
+    "empoisonnement"
+  ],
+  "moves": [
+    {
+      "id": "salve",
+      "name": "Salve de carreaux",
+      "kind": "ranged",
+      "sources": [
+        "RangedAttacks/Enemy_GuardCrossbow_Shot"
+      ],
+      "description": "Trois carreaux tirés à une seconde d'intervalle, puis une longue pause.",
+      "states": []
+    },
+    {
+      "id": "carreaux-empoisonnes",
+      "name": "Carreaux empoisonnés",
+      "kind": "support",
+      "sources": [
+        "GuardSpells/PoisonedBolts"
+      ],
+      "description": "Quand un autre garde meurt à moins de 25 m, ses trois prochains carreaux sont empoisonnés et il recharge sa salve deux fois plus lentement. Une pointe qui goutte de venin vert les annonce. Le héros touché perd de la vie pendant quelques secondes et se déplace moins vite ; un nouveau carreau relance la durée sans la cumuler.",
+      "states": [
+        "empoisonnement"
+      ]
+    },
+    {
+      "id": "coup-de-crosse",
+      "name": "Coup de crosse",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_GuardCrossbow_Bash"
+      ],
+      "description": "Au corps à corps, il frappe avec son arbalète.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Sa longue pause entre deux salves est le moment de le charger.",
+    "Après la mort d'un garde voisin, surveillez la pointe de son arme : venin vert, carreaux à éviter absolument.",
+    "Éliminez-le avant les autres gardes pour ne pas subir ses carreaux empoisonnés."
+  ],
+  "notes": [
+    "Dans la tour d'arène, ses dégâts sont réduits."
+  ],
+  "related": [
+    "mob:garde-lancier",
+    "mob:garde-epee"
+  ],
+  "places": [
+    "monde-1.ville-du-comte",
+    "monde-1.chateau-du-comte"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "avorton",
+  "gameId": "Enemy_Avorton",
+  "name": "Avorton nécromancien",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 2,
+  "worlds": [
+    1
+  ],
+  "family": "Nécromancie",
+  "tagline": "Une petite lanceuse de sorts voûtée, de la même engeance que la prêtresse.",
+  "description": [
+    "Elle ne donne aucun coup au contact : elle garde ses distances et lance ses sorts. Seuls un étourdissement ou la mort les interrompent.",
+    "Elle peut aussi être appelée par la [[mob:necromancienne|nécromancienne]]."
+  ],
+  "model": "avorton",
+  "states": [],
+  "moves": [
+    {
+      "id": "hache",
+      "name": "Hache spectrale",
+      "kind": "ranged",
+      "parry": "deflect",
+      "sources": [
+        "AvortonSpells/Axe"
+      ],
+      "description": "Elle forme une grande hache violette et la lance comme un boomerang, avec une ligne de mire grise. À l'aller, elle suit un peu le héros visé ; au retour, elle revient vers l'avorton. Une parade la détruit.",
+      "states": []
+    },
+    {
+      "id": "zone",
+      "name": "Zone mobile",
+      "kind": "zone",
+      "parry": "unparryable",
+      "sources": [
+        "AvortonSpells/Zone"
+      ],
+      "description": "Un disque rouge apparaît devant elle, puis un sceau violet glisse au sol à la poursuite de sa cible et la blesse tant qu'elle reste dedans. L'avorton reste figé tant qu'elle le guide.",
+      "states": []
+    },
+    {
+      "id": "teleportation",
+      "name": "Téléportation",
+      "kind": "support",
+      "sources": [
+        "AvortonSpells/Teleport"
+      ],
+      "description": "Une seule fois par vie, quand sa vie devient basse et qu'un héros est proche, elle disparaît et ressort loin de vous.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Parez la hache avec la [[spell:guts.sort-de-parade|parade]] : elle est détruite, à l'aller comme au retour.",
+    "Une fois la hache passée, un pas de côté suffit à éviter sa tête chercheuse.",
+    "Pendant qu'elle guide la zone, elle est immobile : attaquez-la, un étourdissement éteint la zone.",
+    "La hache touche à l'aller et au retour : ne l'oubliez pas derrière vous."
+  ],
+  "related": [
+    "mob:necromancienne"
+  ],
+  "places": []
+}

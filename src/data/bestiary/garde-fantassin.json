@@ -1,0 +1,46 @@
+{
+  "id": "garde-fantassin",
+  "gameId": "Enemy_GuardFootman",
+  "name": "Garde fantassin",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 2,
+  "worlds": [
+    1
+  ],
+  "family": "Gardes de Koka",
+  "tagline": "Une épée courte, aucun sort, mais il ne fuit jamais.",
+  "description": [
+    "Le plus léger des gardes de Koka : tabard, camail et épée courte, sans écu. On le trouve dans les rondes du faubourg, devant la porte et à la taverne.",
+    "Entre deux coups, il reste en garde face à sa cible et ne recule que d'un pas quand on le serre de trop près."
+  ],
+  "model": "garde-fantassin",
+  "states": [],
+  "moves": [
+    {
+      "id": "coup-d-epee",
+      "name": "Coup d'épée",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_GuardFootman_Slash"
+      ],
+      "description": "Un coup d'épée parable, avec un pas en avant.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Parez son coup pour l'étourdir : il n'a rien d'autre.",
+    "En ville, frapper un seul garde attire toute sa ronde."
+  ],
+  "notes": [
+    "Dans la tour d'arène, ses dégâts sont un peu réduits."
+  ],
+  "related": [
+    "mob:garde-hache",
+    "mob:chef-des-brigands"
+  ],
+  "places": [
+    "monde-1.royaume-de-koka"
+  ]
+}

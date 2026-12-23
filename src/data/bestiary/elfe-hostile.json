@@ -1,0 +1,54 @@
+{
+  "id": "elfe-hostile",
+  "gameId": "Enemy_Elf",
+  "name": "Elfe hostile",
+  "status": "wip",
+  "rank": "normal",
+  "tier": 1,
+  "worlds": [
+    1
+  ],
+  "family": "Elfes",
+  "tagline": "Petite, rapide, et capable de vous aveugler.",
+  "description": [
+    "Certaines rondes d'elfes en liberté se montrent hostiles : les elfes attaquent alors en groupe. Elles sont fragiles mais très rapides.",
+    "Leur apparence définitive n'est pas encore faite."
+  ],
+  "states": [
+    "eblouissement"
+  ],
+  "moves": [
+    {
+      "id": "piqure",
+      "name": "Piqûre",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Elf_Sting"
+      ],
+      "description": "Une petite piqûre rapide. Une parade l'étourdit.",
+      "states": []
+    },
+    {
+      "id": "eblouissement",
+      "name": "Éblouissement",
+      "kind": "zone",
+      "sources": [
+        "Dazzles/Enemy_Elf_Dazzle"
+      ],
+      "description": "Après une courte préparation, un éclat éblouit les héros proches : écran voilé de blanc et déplacement ralenti. Un mur ou une esquive protège.",
+      "states": [
+        "eblouissement"
+      ]
+    }
+  ],
+  "tips": [
+    "Esquivez l'éclat, ou mettez un mur entre elles et vous.",
+    "Elles sont très fragiles : éliminez-les une à une avant qu'elles ne se regroupent.",
+    "La [[spell:guts.sort-de-parade|parade]] étourdit sur la piqûre."
+  ],
+  "related": [],
+  "places": [
+    "monde-1.clairiere-aux-elfes"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "baron-serpent",
+  "gameId": "Boss_BaronSerpent",
+  "name": "Baron Serpent",
+  "status": "wip",
+  "rank": "miniboss",
+  "worlds": [1],
+  "family": "Apôtres",
+  "tagline": "Le seigneur de Koka, à cheval, la hache à la main et ses cobras autour de lui.",
+  "description": [
+    "Le baron Serpent combat toujours monté, au milieu de la grand-place du [[poi:monde-1.royaume-de-koka|royaume de Koka]]. Quand le combat commence, des éboulis ferment les rues : on ne sort plus avant sa mort.",
+    "Il invoque des [[mob:cobra|cobras]] qui le protègent d'un bouclier et empoisonnent les héros."
+  ],
+  "model": "baron-serpent",
+  "states": ["etourdissement", "empoisonnement"],
+  "moves": [
+    {
+      "id": "serie",
+      "name": "Série à la hache",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": ["MeleeAttacks/BaronSerpent_Horizontal1", "MeleeAttacks/BaronSerpent_Horizontal2", "MeleeAttacks/BaronSerpent_CoupVertical", "BaronSerpentSpells/Serie"],
+      "description": "Deux grands coups horizontaux, puis, après un temps, un coup vertical pendant que le cheval se cabre. Tout est parable. Parer les deux horizontaux l'[[state:etourdissement|étourdit]] et annule le vertical ; sinon le vertical se pare seul et l'étourdit aussi.",
+      "states": []
+    },
+    {
+      "id": "hache-lancee",
+      "name": "Hache lancée",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": ["BaronSerpentSpells/Hache"],
+      "description": "Contre un héros éloigné, sa hache vole sur une ellipse marquée au sol et revient dans sa main, pendant qu'il recule. Chaque héros n'est touché qu'une fois par lancer ; l'esquive passe à travers.",
+      "states": []
+    },
+    {
+      "id": "ruade",
+      "name": "Ruade",
+      "kind": "melee",
+      "parry": "unparryable",
+      "sources": ["MeleeAttacks/BaronSerpent_Ruade", "BaronSerpentSpells/Ruade"],
+      "description": "Le cheval rue contre un héros placé derrière lui et l'[[state:etourdissement|étourdit]] pendant 3 secondes.",
+      "states": ["etourdissement"]
+    },
+    {
+      "id": "ruees",
+      "name": "Ruées au galop",
+      "kind": "dash",
+      "parry": "deflect",
+      "sources": ["MeleeAttacks/BaronSerpent_Ruee1", "MeleeAttacks/BaronSerpent_Ruee2", "BaronSerpentSpells/Ruees"],
+      "description": "3 charges au galop, chacune avec un double coup parable ; parer les deux l'étourdit. Il ne s'en sert que si 2 cobras au plus sont en vie.",
+      "states": []
+    },
+    {
+      "id": "invocation-des-cobras",
+      "name": "Invocation des cobras",
+      "kind": "summon",
+      "sources": ["BaronSerpentSpells/Cobras"],
+      "description": "Après un début de combat, puis à chaque tiers de sa vie perdu, il complète sa garde jusqu'à 4 cobras et reçoit un bouclier de 25 % de sa vie, qui perd un quart à chaque cobra tué. Les cobras mordent, empoisonnent et crachent en éventail depuis les bords de la place. Quand l'un meurt, il charge son tueur.",
+      "states": ["empoisonnement"]
+    }
+  ],
+  "tips": [
+    "Parez les deux coups horizontaux pour l'étourdir avant le coup vertical.",
+    "Ne restez pas derrière le cheval.",
+    "Tuer des cobras entame son bouclier, mais il fond aussitôt sur le tueur : préparez-vous à parer.",
+    "Tant que 3 cobras ou plus vivent, il ne fait pas ses ruées au galop."
+  ],
+  "notes": [
+    "Il est prévu en quête annexe, à la place de Sir Bayrou une partie sur deux ; il apparaît pour l'instant à chaque partie.",
+    "Sa forme d'apôtre cobra, sa mort animée et sa furie à bas niveau de vie ne sont pas encore en jeu."
+  ],
+  "related": ["mob:cobra"],
+  "places": ["monde-1.royaume-de-koka"]
+}

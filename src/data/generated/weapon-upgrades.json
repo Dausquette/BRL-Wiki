@@ -1,0 +1,26 @@
+{
+ "1": {
+  "Cost": 0,
+  "AttackBonus": 6
+ },
+ "2": {
+  "Cost": 80,
+  "AttackBonus": 6
+ },
+ "3": {
+  "Cost": 200,
+  "AttackBonus": 6
+ },
+ "4": {
+  "Cost": 450,
+  "AttackBonus": 6
+ },
+ "5": {
+  "Cost": 1000,
+  "AttackBonus": 6
+ },
+ "6": {
+  "Cost": 2500,
+  "AttackBonus": 6
+ }
+}

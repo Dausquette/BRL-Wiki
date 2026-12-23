@@ -1,0 +1,71 @@
+{
+  "id": "chef-des-brigands",
+  "gameId": "Enemy_BrigandChief",
+  "name": "Chef des brigands",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 3,
+  "worlds": [
+    1
+  ],
+  "family": "Brigands de Koka",
+  "tagline": "Deux lames serpent, un bond qui vous suit et un ciseau impossible à parer.",
+  "description": [
+    "Il tient la taverne du faubourg de Koka avec ses hommes, une lame ondulée dans chaque main. La première fois qu'un héros entre, il fait le malin aux dépens d'un paysan avant de se retourner vers lui.",
+    "À la taverne, on ne peut pas le tuer : presque à bout de forces, il s'écroule, puis rampe jusqu'à la sortie. On le retrouve en ville, remis sur pied, avec deux gardes à la hache près de la cour du Puits."
+  ],
+  "model": "chef-des-brigands",
+  "states": [],
+  "moves": [
+    {
+      "id": "double-lame",
+      "name": "Double lame",
+      "kind": "melee",
+      "sources": [
+        "MeleeAttacks/Enemy_BrigandChief_ComboR",
+        "MeleeAttacks/Enemy_BrigandChief_ComboL"
+      ],
+      "description": "La lame droite puis la gauche, avec un petit élan. La première est seulement déviée à la parade ; la seconde l'étourdit si la première a été parée.",
+      "states": []
+    },
+    {
+      "id": "bond",
+      "name": "Bond en ciseau",
+      "kind": "dash",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_BrigandChief_Leap"
+      ],
+      "description": "Une ligne grise le relie au héros visé pendant qu'il se prépare au sol, puis il bondit et abat ses deux lames. Il suit encore sa cible au tout début du vol : courir ne suffit pas.",
+      "states": []
+    },
+    {
+      "id": "ciseau",
+      "name": "Ciseau du serpent",
+      "kind": "melee",
+      "parry": "unparryable",
+      "sources": [
+        "MeleeAttacks/Enemy_BrigandChief_Ciseau"
+      ],
+      "description": "Une grande marque rouge en forme de goutte s'étend devant lui et ne bouge plus. Il s'élance au dernier instant et referme ses lames sur toute la zone.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Parez, esquivez ou écartez-vous au dernier moment du bond, pas avant.",
+    "Devant la goutte rouge, inutile de parer : sortez-en tôt, ou traversez avec l'[[spell:guts.sort-d-esquive|esquive]].",
+    "Vaincu en ville, il donne 252 pièces d'or à chaque joueur."
+  ],
+  "notes": [
+    "Il quitte la ville pendant le combat contre le [[mob:baron-serpent]].",
+    "Une partie de ses gestes est encore provisoire."
+  ],
+  "related": [
+    "mob:garde-hache",
+    "mob:garde-fantassin",
+    "mob:baron-serpent"
+  ],
+  "places": [
+    "monde-1.royaume-de-koka"
+  ]
+}

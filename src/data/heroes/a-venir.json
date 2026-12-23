@@ -1,0 +1,12 @@
+{
+  "upcoming": [
+    { "id": "casca", "name": "Casca", "era": "Âge d'or", "role": "Combattante rapide", "signature": "Ordres de commandement qui renforcent les alliés proches" },
+    { "id": "judeau", "name": "Judeau", "era": "Âge d'or", "role": "Polyvalent", "signature": "Couteaux de lancer, ramassage et relance" },
+    { "id": "pippin", "name": "Pippin", "era": "Âge d'or", "role": "Tank", "signature": "Charge, saisie, protection des alliés" },
+    { "id": "corkus", "name": "Corkus", "era": "Âge d'or", "role": "Harcèlement", "signature": "Bonus de dégâts sur les cibles affaiblies ou de dos" },
+    { "id": "griffith", "name": "Griffith", "era": "Âge d'or", "role": "Duelliste", "signature": "Parade supérieure qui renvoie les dégâts, contre-attaque, aura de charisme" },
+    { "id": "isidro", "name": "Isidro", "era": "Post-Éclipse", "role": "Agile", "signature": "Projectiles, dague de feu, esquives enchaînées" },
+    { "id": "farnese", "name": "Farnese", "era": "Post-Éclipse", "role": "Support et contrôle", "signature": "Barrières et sorts de protection" },
+    { "id": "schierke", "name": "Schierke", "era": "Post-Éclipse", "role": "Magie de zone", "signature": "Sorts élémentaires, contrôle des foules" }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "fantome",
+  "gameId": "Enemy_Ghost",
+  "name": "Fantôme",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 1,
+  "worlds": [
+    1
+  ],
+  "family": "Fantômes",
+  "tagline": "Mi-vivant, mi-spectre, il traverse les murs et ne vous lâche plus.",
+  "description": [
+    "Un torse noir à deux têtes, un homme et un loup, qui se défait en lambeaux et en lianes translucides. Il flotte au ras du sol et traverse les murs.",
+    "La nuit, des groupes de fantômes surgissent autour des héros ; ils hantent aussi le charnier et certains lieux où des elfes sont prisonniers. Dans un lieu, il reste caché sous terre jusqu'à ce qu'un héros approche."
+  ],
+  "model": "fantome",
+  "states": [],
+  "moves": [
+    {
+      "id": "griffe",
+      "name": "Griffe en revers",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_Ghost_Claw"
+      ],
+      "description": "Il s'abaisse, se tord en arrière bras ouvert, puis fouette de sa grande griffe. Parée, elle est déviée : il recule, mais n'est pas étourdi.",
+      "states": []
+    },
+    {
+      "id": "traversee",
+      "name": "Traversée",
+      "kind": "dash",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_Ghost_Pass"
+      ],
+      "description": "Il se ramasse, puis son corps décrit un cercle qui passe à travers la zone devant lui. Au point le plus loin, tout l'intérieur du cercle est touché. Il est intouchable pendant le cercle.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Frappez-le pendant qu'il se ramasse avant la traversée : il est alors vulnérable.",
+    "Pendant le cercle, ni dégâts ni effets ne le touchent : gardez vos sorts pour la récupération.",
+    "La parade dévie ses coups sans jamais l'étourdir.",
+    "Un mur ne vous protège pas : il passe à travers, et ses coups aussi."
+  ],
+  "related": [
+    "mob:esprit-elite"
+  ],
+  "places": [
+    "monde-1.charnier-hante",
+    "monde-1.elfes-captifs"
+  ]
+}

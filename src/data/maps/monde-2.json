@@ -1,0 +1,31 @@
+{
+  "id": "monde-2",
+  "mode": "aventure",
+  "order": 2,
+  "name": "La vallée de la brume",
+  "status": "soon",
+  "statusLabel": "À venir",
+  "tagline": "Une forêt ouverte où des enfants disparaissent.",
+  "description": [
+    "Le deuxième monde prévu après l'Éclipse : une forêt ouverte, des enfants disparus, des cocons à brûler et des villageois à protéger la nuit. Au bout du chemin attend Rosine."
+  ],
+  "facts": [
+    {
+      "label": "Format",
+      "value": "Forêt ouverte"
+    },
+    {
+      "label": "Objectifs",
+      "value": "Retrouver les enfants disparus, brûler les cocons, protéger les villageois la nuit"
+    },
+    {
+      "label": "Boss intermédiaire",
+      "value": "La cour des elfes apôtres"
+    },
+    {
+      "label": "Boss",
+      "value": "Rosine"
+    }
+  ],
+  "pois": []
+}

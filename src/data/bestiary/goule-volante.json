@@ -1,0 +1,72 @@
+{
+  "id": "goule-volante",
+  "gameId": "Enemy_Ghoul",
+  "name": "Goule volante",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 2,
+  "worlds": [
+    1
+  ],
+  "family": "Goules",
+  "tagline": "Une goule ailée acharnée, aux griffes vives et à la langue interminable.",
+  "description": [
+    "Elle vole bas, harcèle sa cible et ne la lâche jamais, quelle que soit la distance. Sa taille varie d'un individu à l'autre.",
+    "Ses yeux suivent le héros visé. Blessée à mi-vie ou moins, elle devient nettement plus rapide."
+  ],
+  "model": "goule-volante",
+  "states": [],
+  "moves": [
+    {
+      "id": "griffe-gauche",
+      "name": "Griffe gauche",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_Ghoul_ClawLeft"
+      ],
+      "description": "Elle se ramasse, bat des ailes de plus en plus vite et avance, puis s'élance. Parée, la griffe est déviée.",
+      "states": []
+    },
+    {
+      "id": "griffe-droite",
+      "name": "Griffe droite",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Ghoul_ClawRight"
+      ],
+      "description": "Enchaînée aussitôt après la gauche. Elle n'est étourdissante que si la gauche a été parée aussi.",
+      "states": []
+    },
+    {
+      "id": "langue",
+      "name": "Coup de langue",
+      "kind": "ranged",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Ghoul_Tongue"
+      ],
+      "description": "Après deux séries de griffes, elle monte, rejette la tête en arrière et convulse, puis projette sa langue très loin en ligne droite. Une ligne de mire grise qui clignote l'annonce. Une parade l'étourdit.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Parez les deux griffes à la suite : la seconde l'étourdit.",
+    "La langue vise un peu en retard : déplacez-vous de côté pendant qu'elle se prépare.",
+    "Parer la langue l'étourdit, avec la [[spell:guts.sort-de-parade|parade]].",
+    "Finissez-la vite une fois à mi-vie : elle accélère."
+  ],
+  "related": [
+    "mob:goule-soigneuse"
+  ],
+  "places": [
+    "monde-1.groupe-de-brigands",
+    "monde-1.village-de-survivants",
+    "monde-1.tour-de-garde",
+    "monde-1.repaire-d-apotre",
+    "monde-1.convoi-attaque",
+    "monde-1.elfes-captifs",
+    "monde-1.chateau-du-comte"
+  ]
+}

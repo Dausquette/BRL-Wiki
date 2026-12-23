@@ -1,0 +1,692 @@
+{
+  "id": "monde-1",
+  "mode": "aventure",
+  "order": 1,
+  "name": "Les terres du comte",
+  "status": "wip",
+  "statusLabel": "En cours de création",
+  "tagline": "Une campagne post-Éclipse, ses villages et ses marais, jusqu'au château du comte.",
+  "description": [
+    "Le premier monde se joue en deux temps : une carte ouverte à explorer, puis le [[poi:monde-1.chateau-du-comte|château du comte]], un donjon qui mène au [[mob:comte]].",
+    "Chaque partie peut tirer une carte nouvelle : sa forme, ses zones reliées par des passages, ses lieux et ses régions changent. Les lieux deviennent plus durs à mesure qu'on s'éloigne du départ vers la ville.",
+    "Deux quêtes annexes mènent hors de la carte : l'[[poi:monde-1.ile-de-bayrout|île de Bayrout]] et le [[poi:monde-1.royaume-de-koka|royaume de Koka]]."
+  ],
+  "facts": [
+    {
+      "label": "Durée visée",
+      "value": "Environ 20 minutes"
+    },
+    {
+      "label": "Joueurs",
+      "value": "1 à 4"
+    },
+    {
+      "label": "Boss",
+      "value": "Le comte, en forme humaine puis en apôtre"
+    },
+    {
+      "label": "Boss intermédiaire",
+      "value": "Gardien de l'entrée du château, pas encore en place"
+    },
+    {
+      "label": "Mini-boss annexes",
+      "value": "Sir Bayrou et le baron Serpent"
+    },
+    {
+      "label": "Génération",
+      "value": "Carte tirée d'une graine (ou carte de test fixe)"
+    },
+    {
+      "label": "Taille de la carte de test",
+      "value": "200 × 195 m"
+    },
+    {
+      "label": "Lieux par partie générée",
+      "value": "7 à 10, dans 5 à 7 zones"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Le hub",
+      "text": "Tout au sud : la [[poi:monde-1.zone-sure]], d'où part la route."
+    },
+    {
+      "name": "La plage",
+      "text": "Toujours le long du bord nord, face à la mer. Le galion pour Bayrout y est amarré au bout d'une digue."
+    },
+    {
+      "name": "La zone froide",
+      "text": "Au nord-ouest : sol givré, neige par plaques et épicéas."
+    },
+    {
+      "name": "Le marécage",
+      "text": "Dans les basses terres de la côte : vase, saules, roseaux, mares et brume."
+    },
+    {
+      "name": "La pierre volcanique",
+      "text": "Au pied des murailles de l'est : roche noire, cendre, arbres calcinés et vent chargé de fumée."
+    },
+    {
+      "name": "La forêt verdoyante",
+      "text": "Entre les précédentes : une forêt dense où la brume est plus épaisse."
+    },
+    {
+      "name": "Le reste de la campagne",
+      "text": "Prairies, bois, rocaille et terre brûlée, parcourus de chemins, avec des ruines, des chevreuils, des loups et des corbeaux. Une partie générée ne garde que 2 ou 3 des quatre régions particulières."
+    },
+    {
+      "name": "Entre les lieux",
+      "text": "De petits groupes errants de [[mob:mort-vivant-guerrier|morts-vivants]], de goules et de trolls, et près du grand escalier trois patrouilles de six gardes du comte, qui lâchent chacune un morceau de la clef du donjon."
+    },
+    {
+      "name": "La muraille et la ville",
+      "text": "La haute muraille du domaine du comte ferme l'est. La grande porte de la [[poi:monde-1.ville-du-comte]] s'y ouvre en haut d'un escalier."
+    },
+    {
+      "name": "La chapelle en ruine",
+      "text": "Son petit coffre donne une poussière d'elfe à chaque joueur, mais attire une [[mob:goule-soigneuse]]."
+    }
+  ],
+  "cycle": "Un jour complet dure 12 minutes et la partie commence à 9 h ; la pluie tombe au hasard et un cadran solaire montre l'heure. La nuit, la Marque attire des groupes de [[mob:fantome|fantômes]] autour de chaque héros resté dehors, d'abord après 15 secondes puis toutes les 20 secondes, avec de temps en temps un [[mob:esprit-elite]]. Vaincre tout un groupe offre 90 secondes de répit. La zone sûre et les lieux intérieurs mettent à l'abri, et le jour brûle les fantômes restants.",
+  "pois": [
+    {
+      "id": "zone-sure",
+      "name": "Zone sûre",
+      "status": "ready",
+      "icon": "zone-sure",
+      "group": "lieu",
+      "x": 46.3,
+      "y": 85.6,
+      "summary": "Le point de départ du groupe, tout au sud de la carte : un hub clos par une enceinte de pieux, avec son feu de camp.",
+      "objective": "Se rassembler, puis franchir la porte pour entrer dans le monde.",
+      "actions": [
+        "Ouvrir la porte du hub avec la touche Interagir.",
+        "Suivre la route qui en part pour explorer la carte.",
+        "Revenir s'y abriter la nuit, à l'écart des fantômes."
+      ],
+      "reward": "Un refuge : aucun ennemi n'y entre et aucun coup ennemi n'y blesse un héros.",
+      "mobs": [],
+      "notes": [
+        "Aucun lieu avec des ennemis n'est placé à moins de 10 m de son bord.",
+        "Le feu de camp ne soigne pas.",
+        "Le marchand prévu à cet endroit n'est pas encore là."
+      ]
+    },
+    {
+      "id": "hameau",
+      "name": "Hameau des parents",
+      "status": "ready",
+      "icon": "hameau",
+      "group": "lieu",
+      "x": 19.3,
+      "y": 57.8,
+      "summary": "Un petit hameau paysan sur la route de Koka : maisons, enclos, champs et habitants. Ses enfants ont été enlevés.",
+      "objective": "Rapporter les provisions volées, puis convaincre le chef d'ouvrir le portail vers Koka.",
+      "actions": [
+        "Parler au chef du hameau : la quête « Le hameau crie famine » commence et Kristof, le paysan vaillant, rejoint le groupe.",
+        "Vaincre les pillards qui gardent chacune des trois caisses de provisions.",
+        "Demander à Kristof de porter la caisse jusqu'à la vieille du hameau, et le défendre en route.",
+        "Vaincre au moins un apôtre dans la partie.",
+        "Reparler au chef, qui ouvre le portail, puis suivre la charrette vers [[poi:monde-1.royaume-de-koka|Koka]]."
+      ],
+      "reward": "Les trois caisses rapportées : 100 pièces d'or pour chaque joueur.",
+      "fail": "Kristof perdu avant la dernière remise : les caisses restantes disparaissent avec lui et il n'y a pas d'or.",
+      "mobs": [
+        "troll-hachette",
+        "troll-fourche",
+        "troll-cailloux"
+      ],
+      "notes": [
+        "Chaque caisse est gardée par 6 à 8 pillards, entre 65 et 100 m du hameau.",
+        "Kristof tombé à terre peut être relevé pendant 30 secondes (maintenir la touche Interagir 5 secondes).",
+        "Le hameau n'apparaît pas encore dans les parties générées, seulement sur la carte de test."
+      ],
+      "details": [
+        {
+          "title": "Kristof, le paysan vaillant",
+          "text": "Il suit Guts en priorité, frappe à l'épée et au pied, et porte les provisions une par une. Chargé, il ne se bat plus et les ennemis le visent avant les héros."
+        }
+      ]
+    },
+    {
+      "id": "royaume-de-koka",
+      "name": "Royaume de Koka",
+      "status": "wip",
+      "icon": "royaume-de-koka",
+      "group": "lieu",
+      "x": 7.7,
+      "y": 78.3,
+      "summary": "Un faubourg fortifié sous la pluie, hors de la carte du monde, où la charrette des enfants volés emmène le groupe. Il abrite le [[mob:baron-serpent]].",
+      "objective": "Retrouver les enfants du hameau et, pour qui ose, affronter le baron Serpent sur la grand-place.",
+      "actions": [
+        "Traverser le pont de bois et passer la porte du royaume.",
+        "Chercher la maison qui sert de planque aux ravisseurs.",
+        "Vaincre ses gardes pour que Kristof libère les enfants.",
+        "Ramasser l'objet que Kristof laisse aux héros.",
+        "Affronter le baron Serpent sur la grand-place."
+      ],
+      "reward": "L'objet de Kristof : +50 % de résistance au poison pour toute la partie.",
+      "fail": "Kristof perdu ne fait pas échouer la libération : les enfants se lèvent et l'objet les attend.",
+      "mobs": [
+        "baron-serpent",
+        "cobra",
+        "chef-des-brigands",
+        "garde-fantassin",
+        "garde-hache"
+      ],
+      "notes": [
+        "Accès : la quête du [[poi:monde-1.hameau]] réussie et au moins un apôtre vaincu.",
+        "Tant que Kristof accompagne le groupe sans les enfants, la sortie de Koka reste fermée.",
+        "Le retour en charrette avance l'horloge du ciel de 2 heures.",
+        "Plusieurs bâtiments sont encore vides et les quêtes de la mairie sont à venir."
+      ],
+      "details": [
+        {
+          "title": "Les quartiers",
+          "text": "On arrive au milieu d'un pont, sur une île de vase dans un lac de marécage. Passé la porte : la cour de la porte et sa fontaine, la grand-rue, la cour du Puits, la ruelle des traboules, l'église et la grand-place, devant le donjon."
+        },
+        {
+          "title": "La taverne",
+          "text": "Le [[mob:chef-des-brigands|chef des brigands]] et ses hommes y malmènent les clients. Sous 25 points de vie, il s'écroule, rampe vers la sortie puis reparaît en ville avec sa troupe. Le tuer rapporte 252 pièces d'or à chaque joueur."
+        },
+        {
+          "title": "Rafuké, le soigneur",
+          "text": "Assis à la taverne, il se lève à l'approche d'un héros et propose un soin de 200 points de vie pour 67 pièces d'or, une fois par héros."
+        },
+        {
+          "title": "Jordius, le vagabond",
+          "text": "Il rôde au marécage près de l'entrée, n'attaque jamais et grimpe à son arbre pour fuir. Si le groupe le tue, Rafuké refuse de soigner qui que ce soit pour le reste de la partie."
+        },
+        {
+          "title": "La planque",
+          "text": "Elle change d'une partie à l'autre. Quatre enfants y sont assis au fond, gardés par un garde à la hache et trois fantassins."
+        },
+        {
+          "title": "Les rondes",
+          "text": "Des gardes paisibles patrouillent par trois. En frapper un lance toute sa ronde contre le héros. Ils repèrent aussi un héros qui s'approche à moins de 4 m."
+        },
+        {
+          "title": "Le combat du baron",
+          "text": "Des éboulis ferment les trois rues de la grand-place au début du combat. Les habitants disparaissent jusqu'à sa mort."
+        },
+        {
+          "title": "Lieux à voir",
+          "text": "Le tableau des avis, l'église aux vitraux au cobra, la halle, la mairie et la tombe du marécage. La plupart attendent encore leur rôle."
+        }
+      ]
+    },
+    {
+      "id": "ile-de-bayrout",
+      "name": "Île de Bayrout",
+      "status": "ready",
+      "icon": "ile-de-bayrout",
+      "group": "lieu",
+      "x": 82.1,
+      "y": 10.2,
+      "summary": "Une île en pleine mer avec un village entouré d'une palissade. [[mob:sir-bayrou]] y attend le groupe. Il y fait toujours jour.",
+      "objective": "Entrer dans le village et vaincre Sir Bayrou, puis sa forme d'apôtre.",
+      "actions": [
+        "Vaincre au moins un apôtre dans la partie.",
+        "Rassembler le groupe près du marin, au bout de la digue au nord, et embarquer sur le galion.",
+        "Ouvrir la porte du village avec la touche Interagir.",
+        "Affronter Sir Bayrou et sa harde de sangliers dans l'arène au centre du village.",
+        "Revenir par le galion."
+      ],
+      "reward": "De la poussière d'elfe, une par joueur, à la mort de la forme humaine de Sir Bayrou.",
+      "mobs": [
+        "sir-bayrou",
+        "sir-bayrou-apotre",
+        "sanglier"
+      ],
+      "notes": [
+        "La traversée coûte 2 heures sur la réserve de temps de la partie (24 heures au départ), à l'aller comme au retour.",
+        "La porte du village est scellée pendant le combat.",
+        "Aucune chasse de nuit sur l'île."
+      ],
+      "details": [
+        {
+          "title": "Le marin",
+          "text": "Assis sur un tonneau au bout de la digue, il refuse de partir tant qu'aucun apôtre n'a été vaincu."
+        },
+        {
+          "title": "Le village",
+          "text": "Palissade de pieux, maison du chef au nord, six bâtiments, et au centre l'arène marquée d'un grand crâne de bête cornu."
+        }
+      ]
+    },
+    {
+      "id": "ville-du-comte",
+      "name": "Ville du comte",
+      "status": "wip",
+      "icon": "ville-du-comte",
+      "group": "lieu",
+      "x": 82.5,
+      "y": 44.9,
+      "summary": "Une ville médiévale fortifiée, à l'est de la carte, au fond de laquelle se dresse le [[poi:monde-1.chateau-du-comte]].",
+      "objective": "Traverser la ville jusqu'à la porte du château.",
+      "actions": [
+        "Monter le grand escalier à l'est de la carte.",
+        "Rassembler tous les joueurs vivants devant la grande porte et maintenir la touche Interagir 2 secondes (sans retour).",
+        "Traverser la ville depuis la zone sûre d'arrivée.",
+        "Vaincre les ennemis qui gardent la porte du château."
+      ],
+      "reward": "L'accès au château du comte.",
+      "mobs": [
+        "garde-lancier-porte",
+        "garde-lancier",
+        "garde-epee",
+        "garde-arbaletrier",
+        "lourd",
+        "troll-hachette",
+        "goule-volante"
+      ],
+      "notes": [
+        "Deux lanciers gardent la grande porte, à l'entrée de la ville.",
+        "Il n'y a pas de retour vers la carte du monde.",
+        "Citadins, couvre-feu, abris et rafle sont encore à venir."
+      ],
+      "details": [
+        {
+          "title": "Le plan",
+          "text": "La ville est générée : enceinte et ses portes, grand-rue vers le parvis, rues et maisons, marché, église, caserne, puis le donjon contre le rempart du fond."
+        },
+        {
+          "title": "Les gardes",
+          "text": "Une trentaine de gardes, en patrouilles et en paires, restent paisibles tant qu'on ne les frappe pas et qu'on ne les approche pas à moins de 2 m. En provoquer un alerte ses voisins."
+        },
+        {
+          "title": "La porte du château",
+          "text": "Elle est tenue par un lourd élite et deux autres ennemis, en attendant un vrai gardien. Elle s'ouvre quand ils sont vaincus et que le groupe est réuni."
+        }
+      ],
+      "plan": "ville"
+    },
+    {
+      "id": "chateau-du-comte",
+      "name": "Château du comte",
+      "status": "wip",
+      "icon": "chateau-du-comte",
+      "group": "lieu",
+      "x": 93.2,
+      "y": 48.9,
+      "summary": "Le donjon du monde 1 : des salles générées à chaque partie, avec combats, clés et énigmes, jusqu'à la salle du trône.",
+      "objective": "Trouver la grande clé et atteindre le [[mob:comte]].",
+      "actions": [
+        "Explorer les salles dans l'ordre voulu et vaincre leurs occupants.",
+        "Ramasser les clés pour ouvrir les portes verrouillées.",
+        "Résoudre les énigmes.",
+        "Trouver la grande clé, traverser le hub du marchand et l'antichambre.",
+        "Entrer dans la salle du trône."
+      ],
+      "reward": "Des coffres : clés, grande clé ou or.",
+      "mobs": [
+        "troll-hachette",
+        "troll-fourche",
+        "troll-cailloux",
+        "mort-vivant-archer",
+        "goule-volante",
+        "lourd",
+        "garde-epee",
+        "garde-arbaletrier",
+        "garde-lancier",
+        "comte",
+        "comte-apotre"
+      ],
+      "notes": [
+        "On n'en ressort pas et tout le groupe passe les portes ensemble.",
+        "Le combat du comte est encore en construction.",
+        "La boutique du marchand et les bonus de salle sont à venir ; la fin de run n'est pas encore en place."
+      ],
+      "details": [
+        {
+          "title": "Les salles",
+          "text": "Une dizaine de salles. Une salle de combat se ferme dès l'arrivée, avec un seul groupe d'ennemis. La carte du château se dévoile salle par salle."
+        },
+        {
+          "title": "L'œil de pierre",
+          "text": "Une ou deux statues dont l'œil se ferme quand on approche à moins de 5 m. Il faut les frapper de loin d'un projectile ; chacune reste allumée 10 secondes et toutes doivent l'être en même temps."
+        },
+        {
+          "title": "Les dalles à minuterie",
+          "text": "Trois ou quatre dalles à allumer toutes en même temps. À plusieurs on se répartit, seul on court."
+        },
+        {
+          "title": "Les blocs",
+          "text": "Deux blocs à pousser, case par case, sur leurs dalles. Une pierre de rappel les remet en place."
+        },
+        {
+          "title": "La quête de Vargas",
+          "text": "Une petite porte de l'entrée descend à la cave : deux salles gardées, puis la geôle. La cellule de Vargas ne s'ouvre qu'avec la clef du donjon entière, dont les trois morceaux sont lâchés par les patrouilles de gardes de la carte."
+        },
+        {
+          "title": "L'escorte",
+          "text": "Vargas boite et les ennemis le prennent pour cible. S'il atteint la salle des adieux, il rejoint sa famille et chaque joueur reçoit 150 pièces d'or. S'il tombe, la quête échoue."
+        }
+      ]
+    },
+    {
+      "id": "village-de-survivants",
+      "name": "Village de survivants",
+      "status": "ready",
+      "icon": "village-de-survivants",
+      "group": "poi",
+      "x": 47.3,
+      "y": 43.9,
+      "summary": "Un campement de réfugiés autour d'un foyer, avec cinq villageois et trois entrées.",
+      "objective": "Protéger les villageois pendant trois vagues d'ennemis.",
+      "actions": [
+        "Parler au chef du village pour lancer la défense.",
+        "Tenir les trois entrées face aux vagues.",
+        "Frapper les assaillants pour les détourner des villageois.",
+        "Recevoir la récompense auprès du chef ou d'un survivant."
+      ],
+      "reward": "Une récompense remise par le chef, plus grande avec le nombre de survivants. Son contenu est encore à venir.",
+      "fail": "Tous les villageois meurent.",
+      "mobs": [
+        "troll-hachette",
+        "troll-fourche",
+        "troll-cailloux",
+        "goule-volante",
+        "lourd"
+      ],
+      "notes": [
+        "La composition des vagues dépend de la difficulté.",
+        "Les vagues ne comptent pas de tireurs à distance."
+      ]
+    },
+    {
+      "id": "groupe-de-brigands",
+      "name": "Groupe de brigands",
+      "status": "ready",
+      "icon": "groupe-de-brigands",
+      "group": "poi",
+      "x": 63.2,
+      "y": 66.3,
+      "summary": "Un camp autour d'un foyer à broche, avec abri, barricades, râtelier d'armes volées et tas de butin.",
+      "objective": "Vaincre la bande, puis ramasser son butin.",
+      "actions": [
+        "Approcher du camp pour réveiller ses occupants.",
+        "Vaincre tous les ennemis : le butin reste gardé tant qu'ils vivent.",
+        "Ouvrir le coffre."
+      ],
+      "reward": "Un coffre de butin. Son contenu (or, expérience, reliques) est encore à venir.",
+      "mobs": [
+        "troll-hachette",
+        "troll-fourche",
+        "goule-volante",
+        "mort-vivant-archer",
+        "lourd"
+      ],
+      "notes": [
+        "Les tireurs arrivent à partir de la difficulté 2, le lourd à la difficulté 3."
+      ]
+    },
+    {
+      "id": "charnier-hante",
+      "name": "Charnier hanté",
+      "status": "ready",
+      "icon": "charnier-hante",
+      "group": "poi",
+      "x": 30.6,
+      "y": 43.7,
+      "summary": "Une fosse commune entourée de trois bûchers, dans un cercle de pierres dressées près d'une chapelle en ruine.",
+      "objective": "Allumer les trois bûchers sous les assauts des esprits pour purifier la fosse.",
+      "actions": [
+        "Prendre la torche au brasier.",
+        "Repousser les esprits à coups de torche (sans dégâts).",
+        "Maintenir la touche Interagir 4 secondes pour allumer chaque bûcher.",
+        "Vaincre l'esprit élite s'il sort, puis ouvrir le coffre."
+      ],
+      "reward": "Un coffre de butin. Son contenu (or, expérience, reliques) est encore à venir.",
+      "mobs": [
+        "fantome",
+        "esprit-elite"
+      ],
+      "notes": [
+        "Un coup reçu pendant l'allumage fait lâcher la torche ; elle s'éteint 5 secondes plus tard si personne ne la ramasse.",
+        "La fosse embrasée brûle quiconque y entre.",
+        "L'esprit élite sort aux difficultés 1 et 2 seulement."
+      ]
+    },
+    {
+      "id": "tour-de-garde",
+      "name": "Tour de garde",
+      "status": "ready",
+      "icon": "tour-de-garde",
+      "group": "poi",
+      "x": 57.3,
+      "y": 53.1,
+      "summary": "Une tour carrée à hourd de bois, avec trois étages et un sommet.",
+      "objective": "Monter jusqu'au sommet et utiliser la longue-vue.",
+      "actions": [
+        "Entrer par la porte.",
+        "Nettoyer chaque étage pour ouvrir son escalier.",
+        "Utiliser la longue-vue au sommet."
+      ],
+      "reward": "Les lieux à moins de 60 m sont révélés sur la carte de tout le groupe.",
+      "mobs": [
+        "troll-hachette",
+        "troll-fourche",
+        "mort-vivant-archer",
+        "goule-volante",
+        "lourd"
+      ],
+      "notes": [
+        "C'est un lieu intérieur : on y entre et on en sort quand on veut, et aucun fantôme de la nuit n'y apparaît.",
+        "Il n'y a pas de coffre."
+      ]
+    },
+    {
+      "id": "repaire-d-apotre",
+      "name": "Repaire d'apôtre",
+      "status": "ready",
+      "icon": "repaire-d-apotre",
+      "group": "poi",
+      "x": 66.1,
+      "y": 81.9,
+      "summary": "Un autel entre des colonnes brisées, en plein air ou au fond d'un antre.",
+      "objective": "Vaincre l'apôtre sous ses deux formes.",
+      "actions": [
+        "Affronter les fidèles de l'apôtre.",
+        "Frapper l'apôtre sous sa forme humaine : tous ses fidèles accourent.",
+        "Vaincre sa vraie forme quand il se relève.",
+        "Ramasser le butin là où il tombe."
+      ],
+      "reward": "Un coffre de butin. Son contenu (or, expérience, reliques) est encore à venir. Ce repaire compte aussi comme un apôtre vaincu pour la suite de la partie.",
+      "mobs": [
+        "apotre-repaire",
+        "troll-hachette",
+        "troll-fourche",
+        "mort-vivant-archer",
+        "goule-volante"
+      ],
+      "notes": [
+        "Sa vraie forme est un élite massif avec toute sa vie.",
+        "À sa mort, les fidèles restants s'enfuient."
+      ]
+    },
+    {
+      "id": "convoi-attaque",
+      "name": "Convoi attaqué",
+      "status": "ready",
+      "icon": "convoi-attaque",
+      "group": "poi",
+      "x": 26.2,
+      "y": 83.3,
+      "summary": "Des charrettes bâchées tirées par des bœufs, sur une piste de terre.",
+      "objective": "Sauver au moins une charrette de l'embuscade.",
+      "actions": [
+        "Rejoindre le convoi et le regarder se mettre en route.",
+        "Repousser l'embuscade, puis les renforts.",
+        "Détourner les assaillants des charrettes.",
+        "Parler au marchand de tête pour la récompense."
+      ],
+      "reward": "Une récompense remise par le marchand de tête, plus grande avec le nombre de charrettes sauvées. Son contenu est encore à venir.",
+      "fail": "Toutes les charrettes sont détruites.",
+      "mobs": [
+        "troll-hachette",
+        "troll-fourche",
+        "mort-vivant-archer",
+        "goule-volante",
+        "lourd"
+      ],
+      "notes": [
+        "Chaque charrette a 400 points de vie."
+      ]
+    },
+    {
+      "id": "forgeron",
+      "name": "Forgeron",
+      "status": "ready",
+      "icon": "forgeron",
+      "group": "poi",
+      "x": 56.2,
+      "y": 34.5,
+      "summary": "Godo frappe l'enclume dans sa forge. Il n'est jamais attaqué.",
+      "objective": "Faire affiner son arme.",
+      "actions": [
+        "Rejoindre la forge.",
+        "Maintenir la touche Interagir pour affiner son arme.",
+        "Revenir avec plus d'or pour l'amélioration suivante."
+      ],
+      "reward": "+6 d'Attaque par affinage, pour le reste de la partie.",
+      "mobs": [],
+      "notes": [
+        "Six affinages : gratuit, puis 80, 200, 450, 1 000 et 2 500 pièces d'or.",
+        "Les améliorations suivent le joueur d'une forge à l'autre.",
+        "Les sources d'or sont encore peu nombreuses."
+      ]
+    },
+    {
+      "id": "marchand-itinerant",
+      "name": "Marchand itinérant",
+      "status": "wip",
+      "icon": "marchand-itinerant",
+      "group": "poi",
+      "x": 35.5,
+      "y": 74.6,
+      "summary": "Une carriole à bâche rouge, sa mule et son marchand, qui parcourent la carte sans fin.",
+      "objective": "Le trouver sur les chemins.",
+      "actions": [
+        "Repérer son icône sur la carte.",
+        "L'approcher pour qu'il s'arrête."
+      ],
+      "reward": "Des objets à acheter, à terme.",
+      "mobs": [],
+      "notes": [
+        "Il n'a encore rien à vendre.",
+        "Il n'est jamais attaqué et contourne les campements ennemis."
+      ]
+    },
+    {
+      "id": "bucher-des-heretiques",
+      "name": "Bûcher des hérétiques",
+      "status": "ready",
+      "icon": "bucher-des-heretiques",
+      "group": "poi",
+      "x": 66.4,
+      "y": 43.7,
+      "summary": "Trois accusés liés à leurs poteaux sur un grand bûcher, sous la garde de geôliers.",
+      "objective": "Vaincre les geôliers avant que le bûcher ne s'embrase.",
+      "actions": [
+        "Approcher : un geôlier court chercher une torche.",
+        "Frapper le porteur pour lui faire lâcher la torche.",
+        "Vaincre tous les geôliers.",
+        "Parler au premier accusé délivré."
+      ],
+      "reward": "Une récompense remise par les accusés. Son contenu est encore à venir.",
+      "fail": "Le feu prend en 10 secondes, montré par une jauge : les accusés périssent.",
+      "mobs": [
+        "troll-hachette",
+        "troll-fourche",
+        "mort-vivant-archer",
+        "lourd"
+      ],
+      "notes": [
+        "Le feu garde son avancée quand la torche tombe.",
+        "Les joueurs ne peuvent pas ramasser la torche.",
+        "D'après la conception, ce lieu appartient à un arc plus tardif : il est absent des parties générées du monde 1, mais présent sur la carte de test."
+      ]
+    },
+    {
+      "id": "elfes-captifs",
+      "name": "Elfes captifs",
+      "status": "ready",
+      "icon": "elfes-captifs",
+      "group": "poi",
+      "x": 54.3,
+      "y": 76,
+      "summary": "Des elfes enfermés, soit dans les cages d'un collectionneur, soit dans des pièges d'esprits.",
+      "objective": "Vaincre les gardiens et libérer tous les elfes.",
+      "actions": [
+        "Vaincre les gardiens.",
+        "Ouvrir chaque prison avec la touche Interagir."
+      ],
+      "reward": "La poudre de chaque elfe libéré rend 30 % de la vie à tous les héros proches.",
+      "mobs": [
+        "troll-hachette",
+        "troll-fourche",
+        "mort-vivant-archer",
+        "lourd",
+        "fantome",
+        "goule-volante"
+      ],
+      "notes": [
+        "Les elfes ne sont jamais en danger : pas d'échec."
+      ]
+    },
+    {
+      "id": "clairiere-aux-elfes",
+      "name": "Clairière aux elfes",
+      "status": "ready",
+      "icon": "clairiere-aux-elfes",
+      "group": "poi",
+      "x": 39.5,
+      "y": 33.3,
+      "summary": "Des elfes virevoltent au-dessus d'un cercle de champignons. Leur humeur est secrète.",
+      "objective": "Découvrir leur humeur et, s'ils sont hostiles, les chasser tous.",
+      "actions": [
+        "Approcher du cercle pour révéler leur humeur.",
+        "Hostiles : vaincre toute la nuée.",
+        "Bienveillants : rester à proximité pour recevoir leur bénédiction."
+      ],
+      "reward": "Elfes bienveillants : soin complet, puis Attaque et Puissance +20 % et vitesse +15 % pendant 60 secondes.",
+      "mobs": [
+        "elfe-hostile"
+      ],
+      "notes": [
+        "Une chance sur deux d'être hostiles.",
+        "Leurs éblouissements ralentissent et voilent l'écran ; une esquive ou un mur en protège.",
+        "Pas de coffre."
+      ]
+    },
+    {
+      "id": "rafle-du-comte",
+      "name": "Rafle du comte",
+      "status": "draft",
+      "icon": "rafle-du-comte",
+      "group": "poi",
+      "x": 86.7,
+      "y": 60,
+      "summary": "Un cortège de la garde du comte traverse la ville vers le château avec une charrette-cage de captifs.",
+      "objective": "Vaincre l'escorte avant que le cortège n'atteigne le château, puis ouvrir la cage.",
+      "actions": [
+        "Intercepter le cortège dans la ville.",
+        "Vaincre tous les gardes.",
+        "Ouvrir la cage."
+      ],
+      "reward": "La récompense remise par les captifs délivrés.",
+      "fail": "Le cortège atteint la porte du château : les captifs sont perdus.",
+      "mobs": [],
+      "notes": [
+        "Prévue, pas encore dans le jeu."
+      ]
+    }
+  ],
+  "sketch": {
+    "kind": "monde-1",
+    "width": 1200,
+    "height": 900,
+    "image": null
+  }
+}

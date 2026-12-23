@@ -1,0 +1,81 @@
+{
+  "id": "serpico",
+  "gameId": "Serpico",
+  "name": "Serpico",
+  "title": "Le bretteur au vent",
+  "status": "wip",
+  "role": "Duelliste mobile",
+  "era": "Post-Éclipse",
+  "tagline": "Une rapière précise, des pas vifs et, bientôt, la force du vent.",
+  "description": [
+    "Serpico combat à la rapière, en frappant d'estoc et en se replaçant sans cesse.",
+    "Son kit est provisoire : plusieurs compétences sont encore empruntées à [[hero:guts]] ou restent à concevoir. Un mode à l'épée de vent est prévu."
+  ],
+  "model": "serpico",
+  "models": [{ "id": "serpico", "label": "Serpico" }],
+  "predisposedStates": [],
+  "spells": [
+    {
+      "id": "passif", "slot": "Passif", "name": "À venir", "icon": "passif", "status": "draft", "sources": [],
+      "description": "Son passif n'est pas encore conçu.", "details": [], "states": []
+    },
+    {
+      "id": "coup-leger", "slot": "Coup léger", "name": "Estocs de rapière", "icon": "coup-leger", "status": "wip",
+      "sources": ["MeleeAttacks/Serpico_Light_1", "MeleeAttacks/Serpico_Light_2", "MeleeAttacks/Serpico_Light_3", "MeleeAttacks/Serpico_Light_4", "MeleeAttacks/Serpico_DashLight"],
+      "description": "Au clic : deux estocs puis une entaille en arc. En maintenant la touche, une fente remplace l'entaille : relâchée dans le vert, sweet spot, avec plus de dégâts et de portée.",
+      "details": [
+        "Les estocs touchent une bande étroite devant lui : la visée compte.",
+        "Esquive puis attaque légère : Estoc fuyant, une fente, un estoc et un recul. Il est vulnérable pendant le recul."
+      ],
+      "states": [],
+      "kana": { "text": "ソコダ", "meaning": "Là !" }
+    },
+    {
+      "id": "coup-lourd", "slot": "Coup lourd", "name": "Coup lourd et Feinte", "icon": "coup-lourd", "status": "wip",
+      "sources": ["MeleeAttacks/Guts_Heavy", "MeleeAttacks/Serpico_DashHeavy"],
+      "description": "Le coup lourd chargé est encore celui de Guts. Sa ruée lourde lui est propre : Feinte et contre-pied.",
+      "details": [
+        "Esquive puis coup lourd : élan vers l'ennemi le plus proche de la visée, temps marqué, passage invulnérable sur son flanc, puis estoc.",
+        "Le flanc suit le côté vers lequel vous vous déplacez ; sinon, la droite.",
+        "Sans cible, une simple fente droite, sans invulnérabilité."
+      ],
+      "states": []
+    },
+    {
+      "id": "sort-projectile", "slot": "Sort projectile", "name": "À venir", "icon": "sort-projectile", "status": "draft", "sources": [],
+      "description": "Pas encore conçu.", "details": [], "states": []
+    },
+    {
+      "id": "sort-de-controle", "slot": "Sort de contrôle", "name": "À venir", "icon": "sort-de-controle", "status": "draft", "sources": [],
+      "description": "Pas encore conçu.", "details": [], "states": []
+    },
+    {
+      "id": "sort-de-parade", "slot": "Sort de parade", "name": "Parade (empruntée)", "icon": "sort-de-parade", "status": "draft",
+      "sources": ["Parries/Guts_Parry"],
+      "description": "Pour l'instant la [[spell:guts.sort-de-parade|parade de Guts]] : bien timée, elle annule le coup et étourdit l'attaquant ou dévie son attaque.",
+      "details": [], "states": ["etourdissement"]
+    },
+    {
+      "id": "sort-d-esquive", "slot": "Sort d'esquive", "name": "Esquive (empruntée)", "icon": "sort-d-esquive", "status": "draft",
+      "sources": ["Dodges/Guts_Dodge"],
+      "description": "Pour l'instant l'[[spell:guts.sort-d-esquive|esquive de Guts]]. En fin d'esquive, les touches d'attaque lancent ses deux ruées.",
+      "details": [], "states": []
+    },
+    {
+      "id": "sort-soutien", "slot": "Sort soutien", "name": "À venir", "icon": "sort-soutien", "status": "draft", "sources": [],
+      "description": "Pas encore conçu.", "details": [], "states": []
+    },
+    {
+      "id": "sort-ultimate", "slot": "Sort ultimate", "name": "À venir", "icon": "sort-ultimate", "status": "draft", "sources": [],
+      "description": "Pas encore conçu.", "details": [], "states": []
+    }
+  ],
+  "gameplay": [
+    { "title": "Précision avant tout", "text": "Ses estocs et sa fente frappent en bande étroite : visez l'ennemi, ne balayez pas." },
+    { "title": "Fente au sweet spot", "text": "Maintenez la touche et relâchez dans le vert pour le coup le plus fort et le plus long." },
+    { "title": "Prenez le flanc", "text": "La Feinte passe à travers les personnages, invulnérable, et vous replace sur le côté de la cible." },
+    { "title": "Frappez et reculez", "text": "L'Estoc fuyant touche puis vous éloigne aussitôt." },
+    { "title": "Plus fragile, plus rapide", "text": "Il court plus vite que Guts mais encaisse moins, et n'a pas de jauge de rage." }
+  ],
+  "notes": ["État spécial prévu : Tornade.", "Le mode à l'épée de vent et ses charges de vent ne sont pas encore en jeu."]
+}

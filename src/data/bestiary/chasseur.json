@@ -1,0 +1,79 @@
+{
+  "id": "chasseur",
+  "gameId": "Enemy_Hunter",
+  "name": "Chasseur",
+  "status": "wip",
+  "rank": "normal",
+  "tier": 2,
+  "worlds": [
+    1
+  ],
+  "family": "Humains",
+  "tagline": "Un veneur sans meute, dont la mort libère le fauve.",
+  "description": [
+    "Manteau de veneur et peau de loup noire en capuche. Il frappe des griffes de près et lance ses bolas de loin.",
+    "Vaincu, il ne meurt pas : son ombre l'avale et le [[mob:fauve-corrompu]] en jaillit."
+  ],
+  "model": "chasseur",
+  "states": [
+    "ralentissement"
+  ],
+  "moves": [
+    {
+      "id": "premiere-griffe",
+      "name": "Première griffe",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_Hunter_Claw1"
+      ],
+      "description": "Le premier des deux coups, marqué au sol en gris. La parade le dévie.",
+      "states": []
+    },
+    {
+      "id": "seconde-griffe",
+      "name": "Seconde griffe",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Hunter_Claw2"
+      ],
+      "description": "Elle enchaîne sur la première. Il n'est étourdi que si les deux ont été parées.",
+      "states": []
+    },
+    {
+      "id": "bolas",
+      "name": "Bolas",
+      "kind": "ranged",
+      "parry": "deflect",
+      "sources": [
+        "MobSpells/Hunter_Bolas"
+      ],
+      "description": "Il les fait tournoyer puis les lance le long d'une ligne grise. Elles s'enroulent autour des jambes et ralentissent de moitié le déplacement pendant 2 secondes. Parées, elles tombent au sol.",
+      "states": [
+        "ralentissement"
+      ]
+    },
+    {
+      "id": "transformation",
+      "name": "L'ombre qui l'avale",
+      "kind": "passive",
+      "sources": [],
+      "description": "À sa mort, une flaque d'encre l'engloutit, des yeux pâles s'ouvrent, puis le fauve surgit.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Parez les deux griffes pour l'étourdir.",
+    "Parez, esquivez ou abritez-vous des bolas.",
+    "Gardez vos forces : sa mort n'est que la moitié du combat."
+  ],
+  "notes": [
+    "Rencontré dans la tour d'arène.",
+    "La récompense vient du fauve, pas du chasseur."
+  ],
+  "related": [
+    "mob:fauve-corrompu",
+    "mob:egorgeur"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "garde-lancier-porte",
+  "gameId": "Enemy_GuardLanceGate",
+  "name": "Lancier de la grande porte",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 3,
+  "worlds": [
+    1
+  ],
+  "family": "Gardes du comte",
+  "tagline": "La garde royale : un lancier plus grand, plus rapide et bien plus brutal.",
+  "description": [
+    "Deux de ces gardes royaux tiennent la grande porte de la ville du comte, de part et d'autre, face à l'escalier. Calmes, ils ne quittent pas leur poste ; après un combat, ils y reviennent.",
+    "C'est un [[mob:garde-lancier]] en bien pire : ses coups font deux fois plus mal, partent plus vite, couvrent une zone plus large, et il est plus grand que les autres gardes."
+  ],
+  "model": "garde-lancier",
+  "states": [],
+  "moves": [
+    {
+      "id": "estoc",
+      "name": "Estoc de la garde royale",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_GuardLanceGate_Thrust"
+      ],
+      "description": "Le même estoc à deux mains que le lancier, plus rapide, plus puissant et sur une bande plus longue et plus large.",
+      "states": []
+    },
+    {
+      "id": "motivation",
+      "name": "Motivation",
+      "kind": "support",
+      "sources": [
+        "GuardSpells/Motivation"
+      ],
+      "description": "Dès que lui ou un garde proche a un héros pour cible, il frappe le sol de sa lance et crie sans bouger. Tous les gardes à moins de 12 m, lui compris, frappent ensuite plus fort et encaissent mieux pendant 15 secondes. L'étourdir pendant son cri le lui fait perdre : il le retentera un peu plus tard.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Ne le traitez pas comme un lancier ordinaire : son estoc arrive plus tôt et porte plus loin.",
+    "La [[spell:guts.sort-de-parade|parade]] l'étourdit et donne le temps de riposter.",
+    "Ils sont deux : provoquer l'un près de l'autre les lance tous les deux."
+  ],
+  "notes": [
+    "Dans la tour d'arène, ses dégâts sont nettement réduits."
+  ],
+  "related": [
+    "mob:garde-lancier",
+    "mob:garde-epee",
+    "mob:garde-arbaletrier"
+  ],
+  "places": [
+    "monde-1.ville-du-comte"
+  ]
+}

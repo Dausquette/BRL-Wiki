@@ -1,0 +1,1229 @@
+[
+  {
+    "id": "u-rune",
+    "name": "Rune du Chaos",
+    "kind": "unique",
+    "family": "État spécial",
+    "status": "wip",
+    "effect": "Une rune tourne autour de Guts à 1,5 m, un tour toutes les 1,5 s. Chaque impact fait des dégâts et pose Chaos.",
+    "states": [
+      "chaos"
+    ],
+    "nameTbd": true,
+    "hero": "guts"
+  },
+  {
+    "id": "u-off",
+    "name": "Unique offensif de Guts",
+    "kind": "unique",
+    "family": "À trouver",
+    "status": "draft",
+    "hero": "guts"
+  },
+  {
+    "id": "u-def",
+    "name": "Unique défensif et utilitaire de Guts",
+    "kind": "unique",
+    "family": "À trouver",
+    "status": "draft",
+    "hero": "guts"
+  },
+  {
+    "id": "u-sch",
+    "name": "3 Uniques de Schierke",
+    "kind": "unique",
+    "family": "À trouver",
+    "status": "draft",
+    "effect": "Un qui pose Astral, un offensif, un défensif et utilitaire.",
+    "hero": "schierke"
+  },
+  {
+    "id": "u-ser",
+    "name": "3 Uniques de Serpico",
+    "kind": "unique",
+    "family": "À trouver",
+    "status": "draft",
+    "effect": "Un qui pose Tornade, un offensif, un défensif et utilitaire.",
+    "hero": "serpico"
+  },
+  {
+    "id": "m-courroux",
+    "name": "Malin du Courroux",
+    "kind": "malin",
+    "family": "Courroux",
+    "status": "wip",
+    "effect": "L'actif du Courroux s'applique 2 fois. Chance de critique +15 %.",
+    "malus": "Durée des états ÷ 2 ; CDR −5 % (ou un autre malus).",
+    "stats": [
+      "crit"
+    ],
+    "states": [
+      "courroux"
+    ]
+  },
+  {
+    "id": "m-or",
+    "name": "Malin de l'or",
+    "kind": "malin",
+    "family": "Or et destin",
+    "status": "wip",
+    "effect": "1 Dé du destin gratuit à chaque choix d'objet. Tous les Communs deviennent Rares.",
+    "malus": "Perd la moitié de l'or tout de suite, puis ne reçoit que 60 % de l'or.",
+    "stats": [
+      "dice",
+      "luck"
+    ]
+  },
+  {
+    "id": "m-vie",
+    "name": "Malin du vol de vie",
+    "kind": "malin",
+    "family": "Survie",
+    "status": "draft",
+    "effect": "Vol de vie quand la vie est basse.",
+    "malus": "Retire des PV max.",
+    "stats": [
+      "ls"
+    ]
+  },
+  {
+    "id": "m-reste",
+    "name": "3 Malins à trouver",
+    "kind": "malin",
+    "family": "À trouver",
+    "status": "draft",
+    "nameTbd": true
+  },
+  {
+    "id": "y-esquive",
+    "name": "Troisième esquive",
+    "kind": "mythique",
+    "family": "Sort d'esquive",
+    "status": "wip",
+    "effect": "Une 3e charge d'esquive.",
+    "quest": "Éviter X attaques qui auraient touché sans l'esquive.",
+    "stats": [
+      "dch"
+    ]
+  },
+  {
+    "id": "y-parade",
+    "name": "Maître de la parade",
+    "kind": "mythique",
+    "family": "Sort de parade",
+    "status": "wip",
+    "effect": "Belle CDR et étourdissement plus long d'1 s.",
+    "quest": "Réussir X parades.",
+    "stats": [
+      "cdr",
+      "pst"
+    ]
+  },
+  {
+    "id": "y-or",
+    "name": "Mythique de l'or",
+    "kind": "mythique",
+    "family": "Or et destin",
+    "status": "wip",
+    "effect": "Chance et or selon l'or dépensé. +1 de Chance tous les 500 or, 20 au plus, et pas d'or en plus, pour ne pas casser la limite du combo.",
+    "quest": "Dépenser de l'or depuis le début de la run.",
+    "stats": [
+      "luck",
+      "gold"
+    ]
+  },
+  {
+    "id": "y-legende",
+    "name": "Pacte du labeur",
+    "kind": "mythique",
+    "family": "Or et destin",
+    "status": "wip",
+    "effect": "Un bonus pour chaque objet Légendaire et chaque sort au niveau 5. +5 % d'Attaque et de Puissance chacun.",
+    "quest": "Dépenser 6 667 or.",
+    "stats": [
+      "att",
+      "pow"
+    ]
+  },
+  {
+    "id": "y-huit",
+    "name": "8e Mythique",
+    "kind": "mythique",
+    "family": "À trouver",
+    "status": "draft",
+    "quest": "À définir."
+  },
+  {
+    "id": "y-choix",
+    "name": "Objet à 4 choix",
+    "kind": "mythique",
+    "family": "Or et destin",
+    "status": "wip",
+    "effect": "1 carte de plus : 4 chez le PNJ, 6 chez le marchand.",
+    "quest": "À définir."
+  },
+  {
+    "id": "y-courroux",
+    "name": "Mythique du Courroux",
+    "kind": "mythique",
+    "family": "Courroux",
+    "status": "draft",
+    "effect": "Passif à écrire.",
+    "quest": "Déclencher 20 Courroux.",
+    "states": [
+      "courroux"
+    ]
+  },
+  {
+    "id": "y-reste",
+    "name": "Charge offtank",
+    "kind": "mythique",
+    "family": "Défense",
+    "status": "draft",
+    "effect": "Une charge qui traverse les murs. Armure ×1,5 pendant 2 s, sans cumul.",
+    "quest": "À définir.",
+    "stats": [
+      "armor"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "cape",
+    "name": "Cape solaire",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "wip",
+    "effect": "Brûlure sur qui nous frappe.",
+    "price": "300",
+    "states": [
+      "brulure"
+    ]
+  },
+  {
+    "id": "gel-esquive",
+    "name": "Objet de Gel du sort d'esquive",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "wip",
+    "effect": "À l'arrivée d'une esquive, Gel dans une zone de 2,5 m de diamètre autour du héros. Un peu de vitesse.",
+    "legendary": "La zone passe à 5 m de diamètre.",
+    "price": "300",
+    "stats": [
+      "ms"
+    ],
+    "states": [
+      "gel"
+    ],
+    "spells": [
+      "sort-d-esquive"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "trainee",
+    "name": "Traînée de flammes",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "L'esquive laisse des flammes 1,25 s (Brûlure).",
+    "legendary": "Le coup léger applique Brûlure et chaque coup fait exploser la brûlure.",
+    "states": [
+      "brulure"
+    ],
+    "spells": [
+      "sort-d-esquive"
+    ],
+    "later": true
+  },
+  {
+    "id": "plastron",
+    "name": "Plastron de torture",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "Saignement sur qui nous frappe, plus d'armure.",
+    "legendary": "Un ennemi qui saigne a 50 % de chances d'être touché en critique.",
+    "price": "300",
+    "stats": [
+      "armor",
+      "crit"
+    ],
+    "states": [
+      "saignement"
+    ]
+  },
+  {
+    "id": "crantee",
+    "name": "Lame crantée",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "Le sort projectile applique Saignement.",
+    "legendary": "+1 % de fatigue de plus par tic de Saignement.",
+    "price": "300",
+    "stats": [
+      "fat"
+    ],
+    "states": [
+      "saignement"
+    ],
+    "spells": [
+      "sort-projectile"
+    ]
+  },
+  {
+    "id": "brulure-c2",
+    "name": "Objet de Brûlure du sort de contrôle",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "Le sort de contrôle applique Brûlure.",
+    "legendary": "L'explosion d'un ennemi tué en brûlant est deux fois plus large.",
+    "price": "300",
+    "states": [
+      "brulure"
+    ],
+    "spells": [
+      "sort-de-controle"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "poison-cond",
+    "name": "Objet d'Empoisonnement",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "Un ennemi qui s'épuise est empoisonné.",
+    "legendary": "L'Empoisonnement dure tout l'épuisement.",
+    "price": "300",
+    "states": [
+      "empoisonnement"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "blizzard",
+    "name": "Blizzard",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "Quand ta vie passe sous 40 %, un glyphe de 3 m gèle la zone (recharge 20 s).",
+    "price": "300",
+    "states": [
+      "gel"
+    ]
+  },
+  {
+    "id": "gel-e",
+    "name": "Objet de Gel du sort projectile",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "Le sort projectile applique Gel. Les projectiles se rechargent plus vite.",
+    "legendary": "Le Gel éternel se cumule jusqu'à 5, pour 600 % de Puissance.",
+    "price": "350",
+    "stats": [
+      "echr"
+    ],
+    "states": [
+      "gel"
+    ],
+    "spells": [
+      "sort-projectile"
+    ],
+    "values": [
+      {
+        "stat": "echr",
+        "values": [
+          "−10 %",
+          "−20 %",
+          "−30 %",
+          "−45 %"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "coup-parfait",
+    "name": "Marque du coup parfait",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "Un sweet spot du coup lourd pose l'état choisi.",
+    "legendary": "Prolonge de 1 s tous les états de la cible.",
+    "price": "350",
+    "stats": [
+      "dur"
+    ],
+    "states": [
+      "vulnerable",
+      "effroi"
+    ],
+    "spells": [
+      "coup-lourd"
+    ]
+  },
+  {
+    "id": "fatigue",
+    "name": "Objet de fatigue",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "Quand la fatigue d'un ennemi passe 50 %, il devient Vulnérable. Plus de fatigue par coup.",
+    "legendary": "Aussi à 25 % et à 75 %.",
+    "price": "300",
+    "stats": [
+      "fat"
+    ],
+    "states": [
+      "vulnerable"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "parade-vuln",
+    "name": "Parade étourdissante",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "Une parade qui étourdit pose l'état choisi ; vitesse d'attaque.",
+    "legendary": "L'état choisi sur 5 m et prochain sort ×2 (hors coup léger).",
+    "price": "350",
+    "stats": [
+      "aspd"
+    ],
+    "states": [
+      "saignement",
+      "vulnerable"
+    ],
+    "spells": [
+      "sort-de-parade"
+    ]
+  },
+  {
+    "id": "mort-effroi",
+    "name": "Heaume du veilleur",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "Un ennemi tué effraie les autres à 4 m ; Attaque.",
+    "legendary": "À 6 m, et Effroi dure 2 s de plus.",
+    "price": "300",
+    "stats": [
+      "att"
+    ],
+    "states": [
+      "effroi"
+    ]
+  },
+  {
+    "id": "heaume",
+    "name": "Heaume du veilleur, version bouclier",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "Un coup absorbé par ton bouclier effraie l'attaquant.",
+    "states": [
+      "effroi"
+    ],
+    "later": true
+  },
+  {
+    "id": "carquois",
+    "name": "Carquois de vipère",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "Le sort de contrôle applique Empoisonnement.",
+    "legendary": "Un ennemi mort empoisonné laisse un nuage de 3 m pendant 3 s.",
+    "price": "300",
+    "states": [
+      "empoisonnement"
+    ],
+    "spells": [
+      "sort-de-controle"
+    ]
+  },
+  {
+    "id": "fiole",
+    "name": "Fiole brisée",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "L'esquive projette un nuage qui pose l'état choisi.",
+    "legendary": "+2 s de durée. Empoisonnement : les cibles ne se soignent plus.",
+    "states": [
+      "empoisonnement",
+      "effroi"
+    ],
+    "spells": [
+      "sort-d-esquive"
+    ],
+    "later": true
+  },
+  {
+    "id": "lourd-etats",
+    "name": "Coup lourd aux états",
+    "kind": "partage",
+    "family": "Courroux",
+    "status": "wip",
+    "effect": "Le coup lourd applique un état au hasard, absent de l'ennemi. Dégâts du coup lourd et de la ruée lourde.",
+    "legendary": "2 états au lieu d'un.",
+    "price": "350",
+    "stats": [
+      "heavy",
+      "dashh"
+    ],
+    "states": [
+      "courroux"
+    ]
+  },
+  {
+    "id": "sceau",
+    "name": "Sceau du Courroux",
+    "kind": "partage",
+    "family": "Courroux",
+    "status": "draft",
+    "effect": "Renforce les sweet spots sous Courroux.",
+    "legendary": "Bonus de +50 % à +100 %, 15 s au lieu de 10.",
+    "price": "300",
+    "stats": [
+      "ssm"
+    ],
+    "states": [
+      "courroux"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "tares",
+    "name": "Chasseur de tares",
+    "kind": "partage",
+    "family": "Dégâts des états",
+    "status": "draft",
+    "effect": "Augmente les dégâts des états.",
+    "legendary": "« Tous les états appliquent… ».",
+    "price": "300",
+    "stats": [
+      "dot"
+    ],
+    "values": [
+      {
+        "stat": "dot",
+        "values": [
+          "+5 %",
+          "+12 %",
+          "+28 %",
+          "+60 %"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degats-etats",
+    "name": "Dégâts de Gel, Brûlure, Saignement",
+    "kind": "partage",
+    "family": "Dégâts des états",
+    "status": "draft",
+    "effect": "Augmente leurs dégâts.",
+    "legendary": "Leur durée est doublée.",
+    "price": "350",
+    "stats": [
+      "dot",
+      "dur"
+    ],
+    "states": [
+      "gel",
+      "brulure",
+      "saignement"
+    ],
+    "values": [
+      {
+        "stat": "dot",
+        "values": [
+          "+50 %",
+          "+100 %",
+          "+150 %",
+          "+200 %"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "griffe",
+    "name": "Griffe du fauve",
+    "kind": "partage",
+    "family": "Dégâts des états",
+    "status": "draft",
+    "effect": "Renforce 2 états partagés, à choisir (jamais Chaos).",
+    "price": "300",
+    "stats": [
+      "dot"
+    ]
+  },
+  {
+    "id": "oeil",
+    "name": "Œil du chasseur",
+    "kind": "partage",
+    "family": "Sweet spot",
+    "status": "draft",
+    "effect": "Fenêtre du sweet spot plus longue.",
+    "price": "250",
+    "stats": [
+      "ssw"
+    ],
+    "values": [
+      {
+        "stat": "ssw",
+        "values": [
+          "+1 image",
+          "+1 image",
+          "+2 images",
+          "+3 images"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sweet-degats",
+    "name": "Objet de dégâts du sweet spot",
+    "kind": "partage",
+    "family": "Sweet spot",
+    "status": "draft",
+    "effect": "Dégâts du sweet spot en plus.",
+    "legendary": "Un coup relâché au sweet spot ne peut pas être interrompu.",
+    "price": "300",
+    "stats": [
+      "ssm"
+    ],
+    "values": [
+      {
+        "stat": "ssm",
+        "values": [
+          "+0,1",
+          "+0,2",
+          "+0,3",
+          "+0,4"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "rythme",
+    "name": "Rythme",
+    "kind": "partage",
+    "family": "Sweet spot",
+    "status": "draft",
+    "effect": "Un sweet spot réduit la recharge la plus longue.",
+    "legendary": "Tous les sorts à la fois.",
+    "price": "300",
+    "stats": [
+      "cdr"
+    ],
+    "values": [
+      {
+        "stat": "cdr",
+        "values": [
+          "−0,5 s",
+          "−1 s",
+          "−1,5 s",
+          "−2 s"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "precision",
+    "name": "Précision",
+    "kind": "partage",
+    "family": "Sweet spot",
+    "status": "draft",
+    "effect": "À partir du Rare, un sweet spot est toujours critique.",
+    "legendary": "+0,5 aux dégâts critiques des sweet spots.",
+    "price": "350",
+    "stats": [
+      "crit",
+      "critd"
+    ]
+  },
+  {
+    "id": "belier",
+    "name": "Élan de bélier",
+    "kind": "partage",
+    "family": "Coup léger",
+    "status": "draft",
+    "effect": "Dégâts de la ruée légère en plus.",
+    "legendary": "La ruée légère repousse de 2 m et inflige des dégâts de poussée.",
+    "price": "250",
+    "stats": [
+      "dashl",
+      "push"
+    ]
+  },
+  {
+    "id": "grandissante",
+    "name": "Lame grandissante",
+    "kind": "partage",
+    "family": "Coup léger",
+    "status": "draft",
+    "effect": "La zone du combo léger grandit de 10 % à chaque coup.",
+    "legendary": "Le 4e coup lance une onde.",
+    "price": "250",
+    "stats": [
+      "light",
+      "zone"
+    ]
+  },
+  {
+    "id": "poids",
+    "name": "Poids mort",
+    "kind": "partage",
+    "family": "Coup lourd",
+    "status": "draft",
+    "effect": "Plus de dégâts sur la ruée lourde.",
+    "legendary": "Onde au sol.",
+    "price": "250",
+    "stats": [
+      "dashh"
+    ]
+  },
+  {
+    "id": "bandouliere",
+    "name": "Bandoulière",
+    "kind": "partage",
+    "family": "Sort projectile",
+    "status": "wip",
+    "effect": "Charges en plus pour le sort à projectile.",
+    "price": "350",
+    "stats": [
+      "ech"
+    ],
+    "values": [
+      {
+        "stat": "ech",
+        "values": [
+          "+1",
+          "+2",
+          "+3",
+          "+4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "parade360",
+    "name": "Parade à 360°",
+    "kind": "partage",
+    "family": "Sort de parade",
+    "status": "wip",
+    "effect": "La parade couvre 360° dès le Commun.",
+    "legendary": "+6 images de fenêtre avant l'impact.",
+    "price": "300",
+    "stats": [
+      "pa",
+      "pw"
+    ]
+  },
+  {
+    "id": "soutien",
+    "name": "Objet de soutien",
+    "kind": "partage",
+    "family": "Défense",
+    "status": "wip",
+    "effect": "Armure, boucliers et soins, pour soi et les alliés.",
+    "legendary": "Bouclier gris-vert : 50 % des dégâts subis sur 8 s, puis soigne en 5 s 20 % de ce qu'il en reste.",
+    "price": "350",
+    "stats": [
+      "armor",
+      "shield",
+      "heal"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "serment",
+    "name": "Serment de protection / Bouclier du Faucon",
+    "kind": "partage",
+    "family": "Sort soutien",
+    "status": "draft",
+    "effect": "Renforce le sort soutien.",
+    "legendary": "Qui reçoit le bouclier, soi compris, est invincible 1 s.",
+    "price": "300",
+    "stats": [
+      "ally",
+      "shield"
+    ]
+  },
+  {
+    "id": "des",
+    "name": "Objet à dés",
+    "kind": "partage",
+    "family": "Or et destin",
+    "status": "wip",
+    "effect": "Dés du destin gratuits à chaque achat de cet objet, un peu de Chance.",
+    "legendary": "Les relances payées en or coûtent 2 fois moins cher.",
+    "price": "300",
+    "stats": [
+      "dice",
+      "luck"
+    ],
+    "values": [
+      {
+        "stat": "dice",
+        "values": [
+          "1",
+          "2",
+          "4",
+          null
+        ]
+      },
+      {
+        "stat": "luck",
+        "values": [
+          "+3",
+          "+6",
+          "+10",
+          "+15"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "prix",
+    "name": "Objet de prix",
+    "kind": "partage",
+    "family": "Or et destin",
+    "status": "wip",
+    "effect": "Baisse les prix du marchand, un peu de Chance.",
+    "legendary": "Chaque objet est achetable en 2 exemplaires (jamais les Épiques).",
+    "price": "250",
+    "stats": [
+      "price",
+      "luck"
+    ],
+    "values": [
+      {
+        "stat": "price",
+        "values": [
+          "−4 %",
+          "−7 %",
+          "−11 %",
+          "−15 %"
+        ]
+      },
+      {
+        "stat": "luck",
+        "values": [
+          "+3",
+          "+6",
+          "+10",
+          "+15"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "c-miroir",
+    "name": "Miroir du copiste",
+    "kind": "partage",
+    "family": "Or et destin",
+    "status": "wip",
+    "effect": "Sort comme les autres objets, sans rareté. À l'achat, tu choisis tout de suite l'objet qu'il copie : il en devient un exemplaire Commun. Si tu n'as aucun objet, il devient la Boule du néant.",
+    "price": "350",
+    "nameTbd": true,
+    "flat": true
+  },
+  {
+    "id": "boule-neant",
+    "name": "Boule du néant",
+    "kind": "partage",
+    "family": "Or et destin",
+    "status": "wip",
+    "effect": "Une planète miniature : +5 % dans toutes les stats. Se revend toujours 777 or, chez n'importe quel racheteur.",
+    "secret": true,
+    "flat": true
+  },
+  {
+    "id": "ampli-bene",
+    "name": "Objet des bénédictions",
+    "kind": "partage",
+    "family": "Bénédictions",
+    "status": "draft",
+    "effect": "Augmente les stats données par tes bénédictions.",
+    "legendary": "choisis un thème de bénédiction, ses stats montent de +40 % au lieu de +20 %.",
+    "price": "300",
+    "values": [
+      {
+        "label": "Stats des bénédictions",
+        "values": [
+          "+5 %",
+          "+9 %",
+          "+14 %",
+          "+20 %"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "armure-att",
+    "name": "Objet d'armure et d'Attaque",
+    "kind": "partage",
+    "family": "Défense",
+    "status": "wip",
+    "effect": "Donne de l'armure, et de l'Attaque selon ton armure.",
+    "price": "300",
+    "stats": [
+      "armor",
+      "att"
+    ],
+    "values": [
+      {
+        "stat": "armor",
+        "values": [
+          "+6",
+          "+12",
+          "+20",
+          "+35"
+        ]
+      },
+      {
+        "stat": "att",
+        "values": [
+          "10 % de l'armure",
+          "15 % de l'armure",
+          "20 % de l'armure",
+          "30 % de l'armure"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "vie-pow",
+    "name": "Objet de vie et de Puissance",
+    "kind": "partage",
+    "family": "Défense",
+    "status": "wip",
+    "effect": "Donne des points de vie, et de la Puissance selon tes PV max.",
+    "price": "300",
+    "stats": [
+      "hp",
+      "pow"
+    ],
+    "values": [
+      {
+        "stat": "hp",
+        "values": [
+          "+20",
+          "+35",
+          "+55",
+          "+80"
+        ]
+      },
+      {
+        "stat": "pow",
+        "values": [
+          "4 % des PV max",
+          "6 % des PV max",
+          "8 % des PV max",
+          "12 % des PV max"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "cdr-pow",
+    "name": "Objet de CDR et de Puissance",
+    "kind": "partage",
+    "family": "Recharges",
+    "status": "wip",
+    "effect": "Réduit la recharge des sorts, et donne de la Puissance selon ta CDR.",
+    "legendary": "Ton plafond de CDR passe de 40 à 60 %.",
+    "price": "300",
+    "stats": [
+      "cdr",
+      "pow"
+    ],
+    "values": [
+      {
+        "stat": "cdr",
+        "values": [
+          "+4 %",
+          "+7 %",
+          "+11 %",
+          "+15 %"
+        ]
+      },
+      {
+        "stat": "pow",
+        "values": [
+          "0,4 par % de CDR",
+          "0,6 par % de CDR",
+          "0,8 par % de CDR",
+          "1 par % de CDR"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "vie-lourd",
+    "name": "Objet de vie et de coup lourd",
+    "kind": "partage",
+    "family": "Coup lourd",
+    "status": "draft",
+    "effect": "Donne des points de vie. Le coup lourd fait des dégâts en plus, selon tes PV max.",
+    "price": "300",
+    "stats": [
+      "hp",
+      "heavy"
+    ],
+    "values": [
+      {
+        "stat": "hp",
+        "values": [
+          "+20",
+          "+35",
+          "+55",
+          "+80"
+        ]
+      },
+      {
+        "stat": "heavy",
+        "values": [
+          "+4 % des PV max",
+          "+6 % des PV max",
+          "+8 % des PV max",
+          "+12 % des PV max"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "vie-basse",
+    "name": "Dernier souffle",
+    "kind": "partage",
+    "family": "Dégâts",
+    "status": "wip",
+    "effect": "Sous 25 % de tes PV, tous tes dégâts sont multipliés. Le bonus est fixe et se calcule en dernier.",
+    "legendary": "une fois par étage, un coup mortel te laisse à 1 PV.",
+    "price": "300",
+    "values": [
+      {
+        "label": "Dégâts sous 25 % de PV",
+        "values": [
+          "+10 %",
+          "+15 %",
+          "+20 %",
+          "+25 %"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "anti-boss",
+    "name": "Fléau des apôtres",
+    "kind": "partage",
+    "family": "Dégâts",
+    "status": "draft",
+    "effect": "Plus de dégâts contre les élites, les apôtres et les boss, et moins de dégâts reçus de leur part.",
+    "legendary": "Trophées : chaque apôtre ou boss vaincu avec cet objet ajoute +2 % de dégâts contre eux, 12 % au plus.",
+    "price": "300",
+    "stats": [
+      "elite",
+      "dr"
+    ],
+    "values": [
+      {
+        "stat": "elite",
+        "values": [
+          "+6 %",
+          "+10 %",
+          "+15 %",
+          "+20 %"
+        ]
+      },
+      {
+        "stat": "dr",
+        "values": [
+          "−4 % (d'eux)",
+          "−6 % (d'eux)",
+          "−8 % (d'eux)",
+          "−12 % (d'eux)"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "coup-double",
+    "name": "Objet du coup en plus",
+    "kind": "partage",
+    "family": "Dégâts",
+    "status": "draft",
+    "effect": "Toutes les X secondes, ton prochain coup ou sort frappe une fois de plus : 100 % de l'Attaque + 100 % de la Puissance.",
+    "price": "300",
+    "stats": [
+      "att",
+      "pow"
+    ],
+    "values": [
+      {
+        "stat": "att",
+        "values": [
+          "100 %",
+          "100 %",
+          "100 %",
+          "100 %"
+        ]
+      },
+      {
+        "stat": "pow",
+        "values": [
+          "100 %",
+          "100 %",
+          "100 %",
+          "100 %"
+        ]
+      },
+      {
+        "label": "Recharge",
+        "values": [
+          "20 s",
+          "16 s",
+          "13 s",
+          "10 s"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "paires",
+    "name": "Objets à 2 états (3 paires)",
+    "kind": "partage",
+    "family": "Dégâts des états",
+    "status": "draft",
+    "effect": "Brûlure et Gel ; Saignement et Vulnérable ; Empoisonnement et Effroi.",
+    "later": true
+  },
+  {
+    "id": "c-de",
+    "name": "Dé du destin",
+    "kind": "consommable",
+    "family": "Consommable",
+    "status": "wip",
+    "effect": "Relance les cartes proposées.",
+    "stats": [
+      "dice"
+    ]
+  },
+  {
+    "id": "c-rune",
+    "name": "Rune du libre arbitre",
+    "kind": "consommable",
+    "family": "Consommable",
+    "status": "wip",
+    "effect": "Remet un sort à zéro et rend ses fragments.",
+    "price": "600",
+    "stats": [
+      "tree"
+    ]
+  },
+  {
+    "id": "c-charge",
+    "name": "Charge de bénédiction",
+    "kind": "consommable",
+    "family": "Consommable",
+    "status": "draft",
+    "effect": "Donne une bénédiction, si le niveau le permet.",
+    "price": "500",
+    "nameTbd": true
+  },
+  {
+    "id": "c-amelio",
+    "name": "Fragment divin",
+    "kind": "consommable",
+    "family": "Consommable",
+    "status": "wip",
+    "effect": "Fait monter un sort. Le niveau 1 en coûte 1, le niveau 5 en coûte 5.",
+    "price": "150",
+    "stats": [
+      "tree"
+    ]
+  },
+  {
+    "id": "c-panier",
+    "name": "Panier garni du compagnon",
+    "kind": "consommable",
+    "family": "Consommable",
+    "status": "wip",
+    "effect": "Monte le niveau du familier.",
+    "price": "500"
+  },
+  {
+    "id": "c-poudre",
+    "name": "Poudre elfique",
+    "kind": "consommable",
+    "family": "Consommable",
+    "status": "wip",
+    "effect": "Soigne. 60 % des PV en 4 s.",
+    "price": "220",
+    "stats": [
+      "heal"
+    ]
+  },
+  {
+    "id": "c-skull",
+    "name": "Intervention du Skull Knight",
+    "kind": "consommable",
+    "family": "Consommable",
+    "status": "wip",
+    "effect": "Rend une vie au groupe. Partagé par toute l'équipe.",
+    "price": "1000, 1500, 2000",
+    "stats": [
+      "lives"
+    ]
+  },
+  {
+    "id": "c-chatiment",
+    "name": "Châtiment de causalité",
+    "kind": "consommable",
+    "family": "Consommable",
+    "status": "draft",
+    "effect": "Mode aventure seulement.",
+    "later": true
+  },
+  {
+    "id": "poussiere-d-elfe",
+    "gameId": "ElfDust",
+    "name": "Poussière d'elfe",
+    "kind": "aventure",
+    "family": "Soin",
+    "status": "ready",
+    "effect": "Rend 50 % de la vie maximale en 2 secondes. Se ramasse sur place avec la touche Interagir ; un apôtre vaincu sous sa forme humaine en lâche une par joueur.",
+    "stats": [
+      "heal",
+      "hp"
+    ],
+    "model": "poussiere-d-elfe"
+  },
+  {
+    "id": "clef-du-donjon",
+    "name": "Clef du donjon",
+    "kind": "aventure",
+    "family": "Quête",
+    "status": "ready",
+    "effect": "Brisée en trois morceaux, un par patrouille de gardes du comte vaincue. Entière, elle ouvre la cellule de Vargas sous le [[poi:monde-1.chateau-du-comte|château du comte]].",
+    "model": "clef-du-donjon"
+  }
+]

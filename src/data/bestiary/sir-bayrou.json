@@ -1,0 +1,105 @@
+{
+  "id": "sir-bayrou",
+  "gameId": "Boss_SirBayrou",
+  "name": "Sir Bayrou",
+  "status": "ready",
+  "rank": "miniboss",
+  "worlds": [1],
+  "family": "Apôtres",
+  "tagline": "Seigneur des terres arides, chevalier déchu et père d'une harde de sangliers.",
+  "description": [
+    "Sir Bayrou règne sur le village de l'[[poi:monde-1.ile-de-bayrout|île de Bayrout]]. Quand un héros entre dans le cercle au centre du village, il sort de chez lui, appelle ses [[mob:sanglier|sangliers]] et la porte se scelle : personne ne sort avant la fin.",
+    "Tant que sa harde vit, il est très difficile à tuer. À sa mort, il se relève sous sa forme d'[[mob:sir-bayrou-apotre|apôtre]]."
+  ],
+  "lore": [
+    "Bayrou grandit choyé dans une famille noble d'une région marécageuse du Nord-Ouest. Son père l'entraîne depuis l'enfance pour en faire un chevalier. Fort mais lent, il apprend à force de coups.",
+    "À 14 ans, il prend enfin son père de vitesse, le désarme puis, emporté par l'orgueil et la revanche, lui assène un coup à la tête. Son père meurt sur le coup. Sa mère ne lui pardonne jamais ; quelques années plus tard, au cours d'une dispute, il la tue à son tour.",
+    "Jeté au cachot, il survit grâce aux restes qu'un paysan de sa famille lui fait passer, en ruminant sa vengeance. Il apprend que son château a été donné à d'autres et que sa lignée est déchue. Évadé, il tue le paysan qui l'a nourri et regagne le domaine.",
+    "Le nouveau seigneur doit épouser Bérénice de Bauge, que Bayrou aime depuis l'enfance. Après avoir massacré quelques occupants, il est transpercé et moqué pour son air de cochon. Mourant, ayant tout perdu, il voit son béhélit s'activer.",
+    "Il sacrifie tout son royaume, sauf sa bien-aimée. Il l'enlève, l'épouse de force et a d'elle un enfant, puis bâtit Bayrout sur une petite île cachée : un village où les sangliers ont plus de droits que les humains."
+  ],
+  "model": "sir-bayrou",
+  "states": ["etourdissement", "ralentissement"],
+  "moves": [
+    {
+      "id": "coup-leger",
+      "name": "Coup d'épée",
+      "kind": "melee",
+      "parry": "stun",
+      "phase": "Ses coups",
+      "sources": ["MeleeAttacks/SirBayrou_CoupLeger"],
+      "description": "Son coup ordinaire, à une main, avec une longue charge qui laisse lire le moment de parer. Une parade l'[[state:etourdissement|étourdit]].",
+      "states": []
+    },
+    {
+      "id": "coup-charge",
+      "name": "Coup chargé",
+      "kind": "zone",
+      "parry": "unparryable",
+      "phase": "Ses coups",
+      "sources": ["MeleeAttacks/SirBayrou_CoupCharge"],
+      "description": "Une marque en éventail montre la zone. Il frappe et lance une volée de pics qui la balaie en trois paliers, trop vite pour la fuir en courant. Un héros n'est touché qu'une fois.",
+      "states": []
+    },
+    {
+      "id": "saisie",
+      "name": "Saisie et coup de tête",
+      "kind": "melee",
+      "parry": "stun",
+      "phase": "Ses coups",
+      "sources": ["MeleeAttacks/SirBayrou_Saisie"],
+      "description": "Une ligne grise suit sa cible, puis il l'accroche avec les cornes de son épée et la tire à lui. Parer l'accroche libère le héros et l'étourdit brièvement. Saisi, le héros ne peut rien faire jusqu'à être lâché, juste avant le coup de tête : parer celui-ci étourdit Sir Bayrou. Sinon le héros est [[state:etourdissement|étourdi]] et un coup chargé suit.",
+      "states": ["etourdissement"]
+    },
+    {
+      "id": "tournoiement",
+      "name": "Tournoiement",
+      "kind": "zone",
+      "parry": "unparryable",
+      "phase": "La harde",
+      "sources": ["MeleeAttacks/SirBayrou_Tournoiement"],
+      "description": "Quand un sanglier meurt, il tournoie épée à deux mains en poursuivant le héros le plus proche. Chaque touche ralentit et repousse. Il finit essoufflé, à genoux.",
+      "states": ["ralentissement"]
+    },
+    {
+      "id": "appel-des-sangliers",
+      "name": "Appel des sangliers",
+      "kind": "summon",
+      "phase": "La harde",
+      "sources": [],
+      "description": "Il lève son épée et lance sa harde de cinq sangliers dans des vagues de charges. L'appel revient régulièrement, et après chaque essoufflement.",
+      "states": []
+    },
+    {
+      "id": "cornes",
+      "name": "Cornes jaillissantes",
+      "kind": "zone",
+      "parry": "unparryable",
+      "phase": "La harde",
+      "sources": [],
+      "description": "Dès qu'il manque un sanglier, il frappe le sol du pied : des rayons marqués en rouge partent de lui, puis des cornes en jaillissent. 8 rayons au premier sanglier mort, 4 de plus pour chacun des suivants. Il faut sortir de la marque ou esquiver.",
+      "states": []
+    },
+    {
+      "id": "protection-de-la-harde",
+      "name": "Lien de sang",
+      "kind": "passive",
+      "phase": "La harde",
+      "sources": [],
+      "description": "Tant qu'un sanglier vit, il a beaucoup d'armure et n'est pas ralenti. Sa vie bute sur un verrou à 85 %, puis 70, 55, 40 et 25 % selon les sangliers morts : sous ce verrou, les dégâts sont réduits de 90 %. Chaque sanglier mort soigne les autres de 70 % de leur vie manquante, et Sir Bayrou de 20 % de la sienne.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Tuez les sangliers un par un : chaque mort fait descendre son verrou de vie.",
+    "Son essoufflement après le tournoiement est votre meilleure fenêtre pour frapper.",
+    "Pendant le tournoiement, ne cherchez pas à parer : fuyez ou esquivez.",
+    "Saisi, attendez d'être lâché pour presser la parade : un appui trop tôt ne compte pas."
+  ],
+  "notes": [
+    "Son histoire évoque quatre sangliers, le combat en compte cinq.",
+    "La récompense en or n'est pas encore en jeu."
+  ],
+  "related": ["mob:sir-bayrou-apotre", "mob:sanglier"],
+  "places": ["monde-1.ile-de-bayrout"]
+}

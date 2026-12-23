@@ -1,0 +1,1105 @@
+{
+ "MeleeAttacks/Guts_Light_1": {
+  "damage": 12,
+  "ratio": 0.85,
+  "ratioStat": "Attack",
+  "windup": 0.18,
+  "recovery": 0.22,
+  "range": 260,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Guts_Light_2": {
+  "damage": 8,
+  "ratio": 0.7,
+  "ratioStat": "Attack",
+  "windup": 0.2625,
+  "recovery": 0.2875,
+  "range": 260,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Guts_Light_3": {
+  "damage": 8,
+  "ratio": 0.7,
+  "ratioStat": "Attack",
+  "windup": 0.3875,
+  "recovery": 0.2375,
+  "range": 260,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Guts_Light_4": {
+  "damage": 18,
+  "ratio": 1.5,
+  "ratioStat": "Attack",
+  "windup": 0.525,
+  "recovery": 0.564,
+  "range": 270,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Guts_Heavy": {
+  "damage": 25,
+  "ratio": 2,
+  "ratioStat": "Attack",
+  "maxCharge": 1.5,
+  "windup": 0.25,
+  "recovery": 0.5,
+  "range": 277,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Guts_DashLight": {
+  "damage": 22,
+  "ratio": 1.35,
+  "ratioStat": "Attack",
+  "windup": 0.2,
+  "recovery": 0.97,
+  "range": 260,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Guts_DashLight_PreSpin": {
+  "damage": 12,
+  "ratio": 0.85,
+  "ratioStat": "Attack",
+  "windup": 0.2,
+  "recovery": 0.97,
+  "range": 260,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Guts_DashLight_Spin": {
+  "damage": 18,
+  "ratio": 1.5,
+  "ratioStat": "Attack",
+  "maxCharge": 1.3,
+  "windup": 0.267,
+  "recovery": 0.317,
+  "range": 244,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Guts_DashHeavy": {
+  "damage": 20,
+  "ratio": 1.75,
+  "ratioStat": "Attack",
+  "windup": 0.22,
+  "recovery": 0.55,
+  "range": 290,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_TrollAxe_Strike": {
+  "damage": 11,
+  "windup": 0.705,
+  "recovery": 2,
+  "range": 161,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_TrollTrident_Thrust": {
+  "damage": 12,
+  "windup": 0.783,
+  "recovery": 2.333,
+  "range": 85,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_TrollRock_Punch": {
+  "damage": 6,
+  "windup": 0.467,
+  "recovery": 1.333,
+  "range": 171,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Basic_Attack": {
+  "damage": 8,
+  "windup": 0.45,
+  "recovery": 0.6,
+  "range": 190,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Shooter_Bash": {
+  "damage": 6,
+  "windup": 0.4,
+  "recovery": 0.6,
+  "range": 180,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Heavy_Shoulder": {
+  "damage": 15,
+  "windup": 0.4,
+  "recovery": 0.35,
+  "range": 240,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_Heavy_Smash": {
+  "damage": 35,
+  "windup": 2,
+  "recovery": 1,
+  "range": 400,
+  "parry": "Unparryable"
+ },
+ "MeleeAttacks/Enemy_Elf_Sting": {
+  "damage": 4,
+  "windup": 0.25,
+  "recovery": 0.35,
+  "range": 160,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Ghoul_ClawLeft": {
+  "damage": 6,
+  "windup": 1.167,
+  "recovery": 0.15,
+  "range": 159,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_Ghoul_ClawRight": {
+  "damage": 10,
+  "windup": 0.4,
+  "recovery": 1,
+  "range": 169,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Ghoul_Tongue": {
+  "damage": 20,
+  "windup": 1.95,
+  "recovery": 0.5,
+  "range": 100,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_GhoulHeal_Bite": {
+  "damage": 32,
+  "windup": 1.25,
+  "recovery": 1.2,
+  "range": 250,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Cobra_Bite": {
+  "damage": 3,
+  "windup": 0.86,
+  "recovery": 0.84,
+  "range": 120,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Necromancer_Staff1": {
+  "damage": 14,
+  "windup": 0.9,
+  "recovery": 0.938,
+  "range": 160,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_Necromancer_Staff2": {
+  "damage": 10,
+  "windup": 0.188,
+  "range": 160,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_Necromancer_Staff3": {
+  "damage": 10,
+  "windup": 0.188,
+  "recovery": 0.45,
+  "range": 160,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Ghost_Claw": {
+  "damage": 7,
+  "windup": 1.5,
+  "recovery": 2,
+  "range": 160,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_Ghost_Pass": {
+  "damage": 5,
+  "windup": 1.25,
+  "recovery": 1.5,
+  "range": 145,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_Boar_Charge": {
+  "damage": 15,
+  "windup": 2.5,
+  "recovery": 0.8,
+  "radius": 56,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Boar_Horn": {
+  "damage": 13,
+  "windup": 2,
+  "recovery": 1.6,
+  "range": 160,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Wolf_Bite": {
+  "damage": 9,
+  "windup": 0.9,
+  "recovery": 1,
+  "range": 160,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Wolf_Lunge": {
+  "damage": 9,
+  "windup": 0.6,
+  "recovery": 1,
+  "range": 160,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_SkeletonSword_Slash": {
+  "damage": 10,
+  "windup": 1.13,
+  "recovery": 0.5,
+  "range": 220,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Count_TentacleWhip": {
+  "damage": 15,
+  "windup": 1.1,
+  "recovery": 0.35,
+  "range": 460,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Count_TentacleWhip_Chain": {
+  "damage": 15,
+  "windup": 0.8,
+  "recovery": 0.35,
+  "range": 460,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Count_TentacleWhip_Final": {
+  "damage": 25,
+  "windup": 1,
+  "recovery": 0.7,
+  "range": 460,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Apostle_Combo_First": {
+  "damage": 18,
+  "windup": 0.7,
+  "recovery": 0.3,
+  "range": 510,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Apostle_Combo": {
+  "damage": 18,
+  "windup": 0.45,
+  "recovery": 0.3,
+  "range": 510,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Apostle_Combo_Unparryable": {
+  "damage": 40,
+  "windup": 1.1,
+  "recovery": 0.5,
+  "range": 620,
+  "parry": "Unparryable"
+ },
+ "MeleeAttacks/Apostle_Combo_Final": {
+  "damage": 28,
+  "windup": 0.5,
+  "recovery": 0.8,
+  "range": 510,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/SirBayrou_CoupLeger": {
+  "damage": 22,
+  "windup": 0.8,
+  "recovery": 0.933,
+  "range": 328,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/SirBayrou_CoupCharge": {
+  "damage": 42,
+  "windup": 2.333,
+  "recovery": 1.55,
+  "range": 1020,
+  "parry": "Unparryable"
+ },
+ "MeleeAttacks/SirBayrou_Tournoiement": {
+  "damage": 10,
+  "windup": 1,
+  "recovery": 0.6,
+  "radius": 300,
+  "parry": "Unparryable"
+ },
+ "MeleeAttacks/SirBayrou_Saisie": {
+  "damage": 20,
+  "windup": 1.5,
+  "recovery": 0.35,
+  "range": 675,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/SirBayrouApotre_Combo1": {
+  "damage": 25,
+  "windup": 0.75,
+  "recovery": 0.4,
+  "range": 420,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/SirBayrouApotre_Combo2": {
+  "damage": 25,
+  "windup": 1.6,
+  "recovery": 0.4,
+  "range": 420,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/SirBayrouApotre_Combo3": {
+  "damage": 25,
+  "windup": 0.5,
+  "recovery": 1.4,
+  "range": 420,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/SirBayrouApotre_Lourd": {
+  "damage": 42,
+  "windup": 2.333,
+  "recovery": 1.8,
+  "range": 500,
+  "parry": "Unparryable"
+ },
+ "MeleeAttacks/SirBayrouApotre_Charge": {
+  "damage": 35,
+  "windup": 2,
+  "recovery": 1,
+  "radius": 90,
+  "parry": "Unparryable"
+ },
+ "MeleeAttacks/SirBayrouApotre_Boutoir": {
+  "damage": 30,
+  "windup": 0.7,
+  "recovery": 0.8,
+  "range": 280,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/BaronSerpent_Horizontal1": {
+  "damage": 20,
+  "windup": 0.6,
+  "recovery": 0.3,
+  "range": 450,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/BaronSerpent_Horizontal2": {
+  "damage": 20,
+  "windup": 0.333,
+  "recovery": 1.367,
+  "range": 450,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/BaronSerpent_CoupVertical": {
+  "damage": 45,
+  "windup": 1.133,
+  "recovery": 0.967,
+  "range": 430,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/BaronSerpent_Ruade": {
+  "damage": 10,
+  "windup": 0.567,
+  "recovery": 1.167,
+  "range": -30,
+  "parry": "Unparryable"
+ },
+ "MeleeAttacks/BaronSerpent_Ruee1": {
+  "damage": 15,
+  "windup": 0.6,
+  "recovery": 0.3,
+  "range": 450,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/BaronSerpent_Ruee2": {
+  "damage": 15,
+  "windup": 0.333,
+  "recovery": 0.8,
+  "range": 420,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_GuardLance_Thrust": {
+  "damage": 16,
+  "windup": 0.667,
+  "recovery": 1.6,
+  "range": 94,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_GuardLanceGate_Thrust": {
+  "damage": 32,
+  "windup": 0.583,
+  "recovery": 1.333,
+  "range": 131,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_GuardSword_Slash": {
+  "damage": 16,
+  "windup": 0.95,
+  "recovery": 0.4,
+  "range": 194,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_GuardCrossbow_Bash": {
+  "damage": 12,
+  "windup": 0.4,
+  "recovery": 0.5,
+  "range": 150,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Serpico_Light_1": {
+  "damage": 6,
+  "ratio": 0.5,
+  "ratioStat": "Attack",
+  "windup": 0.2,
+  "recovery": 0.2,
+  "radius": 70,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Serpico_Light_2": {
+  "damage": 6,
+  "ratio": 0.5,
+  "ratioStat": "Attack",
+  "windup": 0.267,
+  "recovery": 0.2,
+  "radius": 70,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Serpico_Light_3": {
+  "damage": 8,
+  "ratio": 0.6,
+  "ratioStat": "Attack",
+  "windup": 0.333,
+  "recovery": 0.25,
+  "range": 190,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Serpico_Light_4": {
+  "damage": 13,
+  "ratio": 1.05,
+  "ratioStat": "Attack",
+  "windup": 0.2,
+  "recovery": 0.4,
+  "radius": 70,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Serpico_DashHeavy": {
+  "damage": 14,
+  "ratio": 1.15,
+  "ratioStat": "Attack",
+  "windup": 0.5,
+  "recovery": 0.333,
+  "radius": 70,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Serpico_DashLight": {
+  "damage": 12,
+  "ratio": 0.85,
+  "ratioStat": "Attack",
+  "windup": 0.2,
+  "recovery": 0.333,
+  "radius": 70,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_GuardAxe_Strike1": {
+  "damage": 10,
+  "windup": 0.64,
+  "recovery": 0.096,
+  "range": 220,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_GuardAxe_Strike2": {
+  "damage": 10,
+  "windup": 0.339,
+  "recovery": 0.64,
+  "range": 220,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_GuardAxe_Kick": {
+  "damage": 6,
+  "windup": 0.536,
+  "recovery": 0.584,
+  "range": 180,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_GuardAxe_Heavy": {
+  "damage": 16,
+  "windup": 0.63,
+  "recovery": 0.56,
+  "range": 230,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_GuardFootman_Slash": {
+  "damage": 9,
+  "windup": 0.845,
+  "recovery": 0.4,
+  "range": 220,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_BrigandChief_ComboR": {
+  "damage": 20,
+  "windup": 0.5,
+  "recovery": 0.07,
+  "range": 260,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_BrigandChief_ComboL": {
+  "damage": 20,
+  "windup": 0.267,
+  "recovery": 0.4,
+  "range": 260,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_BrigandChief_Leap": {
+  "damage": 30,
+  "windup": 1.15,
+  "recovery": 0.6,
+  "range": 290,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_BrigandChief_Ciseau": {
+  "damage": 27,
+  "windup": 1.35,
+  "recovery": 0.8,
+  "radius": 270,
+  "parry": "Unparryable"
+ },
+ "MeleeAttacks/ValiantPeasant_Slash": {
+  "damage": 8,
+  "windup": 0.429,
+  "recovery": 0.2,
+  "range": 224,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/ValiantPeasant_Kick": {
+  "damage": 5,
+  "windup": 0.333,
+  "recovery": 0.333,
+  "range": 170,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Cutthroat_Throat": {
+  "damage": 18,
+  "windup": 0.8,
+  "recovery": 1,
+  "range": 200,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Hunter_Claw1": {
+  "damage": 10,
+  "windup": 0.7,
+  "recovery": 0.05,
+  "range": 175,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_Hunter_Claw2": {
+  "damage": 13,
+  "windup": 0.6,
+  "recovery": 0.7,
+  "range": 175,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_CorruptedBeast_Claw": {
+  "damage": 20,
+  "windup": 0.7,
+  "recovery": 0.05,
+  "range": 260,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_CorruptedBeast_Tail": {
+  "damage": 24,
+  "windup": 0.8,
+  "recovery": 0.9,
+  "range": 320,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_CorruptedBeast_Bite": {
+  "damage": 30,
+  "windup": 0.6,
+  "recovery": 1,
+  "range": 225,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_GhoulPeasant_Sickle": {
+  "damage": 14,
+  "windup": 0.9,
+  "recovery": 1,
+  "range": 185,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_MantisApostle_Combo1": {
+  "damage": 12,
+  "windup": 0.5,
+  "recovery": 0.1,
+  "range": 300,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_MantisApostle_Combo2": {
+  "damage": 12,
+  "windup": 0.5,
+  "recovery": 0.1,
+  "range": 300,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_MantisApostle_Combo3": {
+  "damage": 12,
+  "windup": 0.5,
+  "recovery": 0.1,
+  "range": 300,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_MantisApostle_Combo4": {
+  "damage": 22,
+  "windup": 1,
+  "recovery": 0.9,
+  "range": 300,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_ForgottenMonk_Combo1": {
+  "damage": 26,
+  "windup": 1.5,
+  "recovery": 0.35,
+  "range": 430,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_ForgottenMonk_Combo2": {
+  "damage": 30,
+  "windup": 2,
+  "recovery": 0.4,
+  "range": 430,
+  "parry": "Deflect"
+ },
+ "MeleeAttacks/Enemy_ForgottenMonk_Combo3": {
+  "damage": 36,
+  "windup": 3,
+  "recovery": 1,
+  "range": 470,
+  "parry": "Stun"
+ },
+ "RangedAttacks/Enemy_Shooter_Shot": {
+  "damage": 6,
+  "windup": 2.2,
+  "recovery": 0.4,
+  "range": 2500
+ },
+ "RangedAttacks/Guts_Crossbow": {
+  "damage": 10,
+  "ratio": 0.5,
+  "ratioStat": "Attack",
+  "windup": 0.1,
+  "recovery": 0.15,
+  "cooldown": 3,
+  "range": 1500
+ },
+ "RangedAttacks/Enemy_TrollRock_Throw": {
+  "damage": 8,
+  "windup": 2.833,
+  "recovery": 0.7,
+  "cooldown": 11,
+  "range": 800
+ },
+ "RangedAttacks/Enemy_GuardCrossbow_Shot": {
+  "damage": 12,
+  "windup": 2.2,
+  "recovery": 0.35,
+  "range": 2500
+ },
+ "ConeAttacks/Guts_Cannon": {
+  "damage": 15,
+  "ratio": 0.8,
+  "ratioStat": "Power",
+  "maxCharge": 2,
+  "windup": 0.15,
+  "recovery": 0.5,
+  "cooldown": 12,
+  "range": 400,
+  "angle": 70
+ },
+ "ApostleMoves/Apostle_Slam": {
+  "damage": 32,
+  "windup": 0.6,
+  "recovery": 1,
+  "cooldown": 8,
+  "range": 2500,
+  "radius": 230
+ },
+ "ApostleMoves/Apostle_WallCharge": {
+  "damage": 40,
+  "windup": 1,
+  "recovery": 0.6,
+  "cooldown": 9,
+  "range": 2500,
+  "radius": 170,
+  "duration": 2
+ },
+ "ApostleMoves/Apostle_Spin": {
+  "damage": 30,
+  "windup": 0.8,
+  "recovery": 1,
+  "cooldown": 10,
+  "radius": 480,
+  "duration": 1.6
+ },
+ "MobSpells/ForgottenMonk_Spin": {
+  "damage": 18,
+  "secondDamage": 34,
+  "windup": 2,
+  "recovery": 3,
+  "cooldown": 14,
+  "range": 480,
+  "radius": 350,
+  "duration": 0.9
+ },
+ "MobSpells/ForgottenMonk_Waves": {
+  "damage": 28,
+  "windup": 2.2,
+  "recovery": 3,
+  "cooldown": 18,
+  "range": 1000,
+  "radius": 1600
+ },
+ "MobSpells/ForgottenMonk_Prayer": {
+  "windup": 1,
+  "recovery": 3,
+  "cooldown": 30,
+  "duration": 8
+ },
+ "MobSpells/ForgottenMonk_Behaviour": {},
+ "MobSpells/Cutthroat_Dashes": {
+  "damage": 15,
+  "windup": 1,
+  "recovery": 2,
+  "cooldown": 18,
+  "range": 1000,
+  "radius": 900
+ },
+ "MobSpells/Cutthroat_Throat": {
+  "damage": 18,
+  "secondDamage": 10,
+  "windup": 0.8,
+  "recovery": 1,
+  "cooldown": 8,
+  "range": 200,
+  "radius": 500,
+  "duration": 0.3
+ },
+ "MobSpells/Cutthroat_Smoke": {
+  "damage": 6,
+  "secondDamage": 3,
+  "windup": 1.25,
+  "recovery": 1.2,
+  "cooldown": 20,
+  "range": 1000,
+  "radius": 400,
+  "duration": 3
+ },
+ "MobSpells/Cutthroat_Behaviour": {
+  "range": 700,
+  "radius": 500
+ },
+ "MobSpells/GhoulPeasant_Behaviour": {},
+ "MobSpells/MantisApostle_ScytheLine": {
+  "damage": 20,
+  "windup": 1.5,
+  "recovery": 1,
+  "cooldown": 10,
+  "range": 1300,
+  "radius": 150
+ },
+ "MobSpells/MantisApostle_ScytheLeap": {
+  "damage": 18,
+  "secondDamage": 30,
+  "windup": 0.9,
+  "recovery": 1.2,
+  "cooldown": 14,
+  "range": 1200,
+  "radius": 220
+ },
+ "MobSpells/MantisApostle_Behaviour": {},
+ "MobSpells/Hunter_Bolas": {
+  "damage": 8,
+  "windup": 1.1,
+  "recovery": 0.9,
+  "cooldown": 9,
+  "range": 1200
+ },
+ "MobSpells/Hunter_Behaviour": {},
+ "MobSpells/CorruptedBeast_ShadowStalk": {
+  "damage": 30,
+  "windup": 0.5,
+  "recovery": 1,
+  "cooldown": 12,
+  "range": 1400,
+  "radius": 180,
+  "duration": 1.5
+ },
+ "MobSpells/CorruptedBeast_ShadowPack": {
+  "damage": 25,
+  "windup": 2,
+  "recovery": 1.2,
+  "cooldown": 16,
+  "range": 1500,
+  "radius": 900
+ },
+ "MobSpells/CorruptedBeast_Behaviour": {},
+ "NecromancerSpells/Volley": {
+  "damage": 8,
+  "windup": 4,
+  "recovery": 1.8,
+  "cooldown": 22.1,
+  "range": 1400,
+  "duration": 5.534,
+  "silence": 0.5
+ },
+ "NecromancerSpells/Laser": {
+  "damage": 25,
+  "windup": 2,
+  "recovery": 0.8,
+  "cooldown": 27,
+  "range": 1500,
+  "radius": 40,
+  "duration": 2.5
+ },
+ "NecromancerSpells/Cage": {
+  "damage": 10,
+  "explosionDamage": 30,
+  "windup": 1.75,
+  "recovery": 0.6,
+  "cooldown": 26,
+  "range": 1000,
+  "radius": 1500,
+  "duration": 2.5,
+  "stun": 4
+ },
+ "NecromancerSpells/Fury": {
+  "duration": 4
+ },
+ "NecromancerSpells/Summon": {
+  "windup": 1.5,
+  "recovery": 0.5,
+  "cooldown": 117,
+  "radius": 500
+ },
+ "NecromancerSpells/SummonGhost": {},
+ "NecromancerSpells/Teleport": {
+  "windup": 0.5,
+  "recovery": 0.5,
+  "cooldown": 12,
+  "range": 300,
+  "radius": 500,
+  "duration": 1
+ },
+ "NecromancerSpells/Dash": {
+  "damage": 12,
+  "windup": 0.5,
+  "recovery": 0.3,
+  "cooldown": 10,
+  "range": 1400,
+  "radius": 150,
+  "duration": 0.5
+ },
+ "NecromancerSpells/Behaviour": {
+  "cooldown": 2.5,
+  "range": 200
+ },
+ "NecromancerSpells/Surf": {
+  "range": 500
+ },
+ "NecromancerSpells/FuryStaff": {},
+ "NecromancerSpells/FuryVolley": {},
+ "NecromancerSpells/FuryLaser": {},
+ "NecromancerSpells/FuryCage": {},
+ "NecromancerSpells/FurySummon": {
+  "radius": 500
+ },
+ "AvortonSpells/Axe": {
+  "damage": 12,
+  "returnDamage": 8,
+  "windup": 2,
+  "recovery": 0.6,
+  "cooldown": 10,
+  "range": 800,
+  "radius": 90
+ },
+ "AvortonSpells/Zone": {
+  "damage": 4.9,
+  "windup": 2,
+  "recovery": 0.5,
+  "cooldown": 12,
+  "range": 1000,
+  "radius": 150,
+  "duration": 6
+ },
+ "AvortonSpells/Teleport": {
+  "windup": 0.4,
+  "recovery": 0.3,
+  "range": 1000,
+  "radius": 700
+ },
+ "AvortonSpells/Behaviour": {
+  "range": 800,
+  "radius": 600
+ },
+ "BaronSerpentSpells/Serie": {
+  "cooldown": 8
+ },
+ "BaronSerpentSpells/Ruade": {
+  "cooldown": 8
+ },
+ "BaronSerpentSpells/Hache": {
+  "damage": 30,
+  "windup": 1.5,
+  "recovery": 0.3,
+  "cooldown": 40,
+  "range": 1200
+ },
+ "BaronSerpentSpells/Ruees": {
+  "cooldown": 20,
+  "range": 800
+ },
+ "BaronSerpentSpells/Cobras": {
+  "cooldown": 45,
+  "firstDelay": 30,
+  "range": 300
+ },
+ "BayrouApostleSpells/FormeSanglier": {
+  "windup": 1.5,
+  "cooldown": 50,
+  "firstDelay": 30,
+  "duration": 40
+ },
+ "BayrouApostleSpells/Jauge": {},
+ "BayrouApostleSpells/Epuisement": {
+  "duration": 6
+ },
+ "BayrouApostleSpells/Parades": {
+  "duration": 3
+ },
+ "BayrouApostleSpells/Stomp": {
+  "damage": 28,
+  "windup": 2,
+  "duration": 2.5
+ },
+ "BayrouApostleSpells/Massue": {
+  "damage": 22,
+  "windup": 2,
+  "cooldown": 20,
+  "firstDelay": 10,
+  "duration": 1.5
+ },
+ "BayrouApostleSpells/Sprint": {},
+ "BayrouApostleSpells/Charge": {
+  "cooldown": 5,
+  "duration": 2.5
+ },
+ "BayrouApostleSpells/Phase2": {
+  "windup": 1.5
+ },
+ "BayrouApostleSpells/StompPhase2": {
+  "damage": 28,
+  "windup": 2,
+  "duration": 2.5
+ },
+ "BayrouApostleSpells/MassuePhase2": {
+  "damage": 22,
+  "windup": 2,
+  "cooldown": 20,
+  "firstDelay": 10,
+  "duration": 1.5
+ },
+ "CobraSpells/Crachat": {
+  "damage": 6,
+  "windup": 0.6,
+  "cooldown": 45,
+  "firstDelay": 8,
+  "range": 2000
+ },
+ "CobraSpells/Morsure": {
+  "cooldown": 10,
+  "poison": 2,
+  "poisonDuration": 4
+ },
+ "GhoulHealSpells/Vomit": {
+  "tickDamage": 3,
+  "windup": 1.4,
+  "recovery": 1.5,
+  "cooldown": 45,
+  "range": 1000,
+  "radius": 200,
+  "duration": 5,
+  "charges": 2
+ },
+ "GhoulHealSpells/Spray": {
+  "tickDamage": 5,
+  "windup": 1.7,
+  "recovery": 0.6,
+  "cooldown": 20,
+  "range": 700,
+  "duration": 2,
+  "charges": 1,
+  "poison": 7,
+  "poisonDuration": 5
+ },
+ "GhoulHealSpells/Support": {
+  "charges": 1
+ },
+ "GuardSpells/Motivation": {
+  "windup": 1.5,
+  "cooldown": 120,
+  "radius": 1200,
+  "duration": 15
+ },
+ "GuardSpells/Blindage": {
+  "cooldown": 16,
+  "duration": 6
+ },
+ "GuardSpells/PoisonedBolts": {
+  "cooldown": 30,
+  "poison": 3,
+  "poisonDuration": 4
+ },
+ "GuardSpells/WarCry": {
+  "windup": 2,
+  "radius": 1000,
+  "duration": 8
+ },
+ "GuardSpells/Post": {},
+ "SlimeDashes/Count_SlimeDash": {
+  "damage": 20,
+  "windup": 0.9,
+  "recovery": 0.8,
+  "cooldown": 4,
+  "range": 1500,
+  "distance": 1400
+ },
+ "SlimyKisses/Count_SlimyKiss": {
+  "drain": 12,
+  "windup": 0.8,
+  "recovery": 0.8,
+  "cooldown": 8,
+  "range": 400
+ },
+ "SpitBarrages/Count_SpitBarrage": {
+  "damage": 12,
+  "windup": 1.2,
+  "recovery": 1.2,
+  "cooldown": 20,
+  "range": 2500
+ },
+ "SpitBarrages/Apostle_SpitBarrage": {
+  "damage": 14,
+  "windup": 1.4,
+  "recovery": 1.5,
+  "cooldown": 24,
+  "range": 2500
+ },
+ "Dazzles/Enemy_Elf_Dazzle": {
+  "windup": 0.7,
+  "recovery": 0.4,
+  "cooldown": 6,
+  "range": 350,
+  "duration": 2
+ },
+ "Rages/Guts_Rage": {
+  "cooldown": 90,
+  "duration": 20
+ },
+ "Courages/Guts_Courage": {
+  "cooldown": 30,
+  "radius": 500
+ },
+ "Parries/Guts_Parry": {
+  "cooldown": 4,
+  "duration": 0.6,
+  "stun": 2
+ },
+ "Dodges/Guts_Dodge": {
+  "cooldown": 5,
+  "distance": 400,
+  "duration": 0.25
+ }
+}

@@ -1,0 +1,165 @@
+{
+  "id": "necromancienne",
+  "gameId": "Enemy_Necromancer",
+  "name": "Nécromancienne",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 4,
+  "worlds": [
+    1
+  ],
+  "family": "Nécromancie",
+  "tagline": "Une prêtresse noire et violette, rare, qui ne recule jamais.",
+  "description": [
+    "Une mage de haute taille armée d'un sceptre au croissant de lune. Elle fond sur ses cibles, marchant de près et surfant sur son sceptre de loin.",
+    "Un [[mob:fantome|fantôme]] tué peut, rarement, lâcher un sceau : le briser hors combat la fait sortir de terre. Elle est aussi prévue pour les petites salles de donjon."
+  ],
+  "model": "necromancienne",
+  "states": [
+    "silence",
+    "etourdissement",
+    "vulnerable"
+  ],
+  "moves": [
+    {
+      "id": "estoc-1",
+      "name": "Estoc astral",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_Necromancer_Staff1"
+      ],
+      "description": "Premier estoc vif : un sceptre spectral géant file en ligne droite loin devant elle, sous une marque grise.",
+      "states": [],
+      "phase": "Estoc astral"
+    },
+    {
+      "id": "estoc-2",
+      "name": "Deuxième estoc",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_Necromancer_Staff2"
+      ],
+      "description": "Après un temps d'arrêt, deux estocs s'enchaînent très vite ; celui-ci est dévié.",
+      "states": [],
+      "phase": "Estoc astral"
+    },
+    {
+      "id": "estoc-3",
+      "name": "Troisième estoc",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Necromancer_Staff3"
+      ],
+      "description": "Dernier estoc : il l'étourdit si toute la série a été parée. En fureur, la série est jouée deux fois.",
+      "states": [],
+      "phase": "Estoc astral"
+    },
+    {
+      "id": "vagues",
+      "name": "Vagues d'orbes",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": [
+        "NecromancerSpells/Volley"
+      ],
+      "description": "Après une longue préparation, plusieurs vagues de cinq orbes en éventail, plus nombreuses quand sa vie baisse. Ils courbent un peu vers vous. Le premier touché rend silencieux : plus de sorts pendant un court instant.",
+      "states": [
+        "silence"
+      ],
+      "phase": "Sorts"
+    },
+    {
+      "id": "laser",
+      "name": "Laser",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": [
+        "NecromancerSpells/Laser"
+      ],
+      "description": "Son sceptre s'envole et un rayon très long balaie un large arc, de sa gauche à sa droite. Une ligne rouge montre d'où il part.",
+      "states": [],
+      "phase": "Sorts"
+    },
+    {
+      "id": "cage",
+      "name": "Sceau de Baphomet",
+      "kind": "zone",
+      "parry": "unparryable",
+      "sources": [
+        "NecromancerSpells/Cage"
+      ],
+      "description": "Un immense sceau apparaît autour de sa cible, avec un petit cercle sûr. Un mur se resserre vers ce cercle : il étourdit et rend vulnérable ceux qu'il traverse, puis tout le sceau explose. Sortir du grand cercle coûte très cher.",
+      "states": [
+        "etourdissement",
+        "vulnerable"
+      ],
+      "phase": "Sorts"
+    },
+    {
+      "id": "invocation",
+      "name": "Invocation",
+      "kind": "summon",
+      "sources": [
+        "NecromancerSpells/Summon",
+        "NecromancerSpells/SummonGhost"
+      ],
+      "description": "Des cercles d'appel s'allument, puis sortent en tenaille autour de vous un [[mob:avorton|avorton]] et trois petits [[mob:fantome|fantômes]].",
+      "states": [],
+      "phase": "Sorts"
+    },
+    {
+      "id": "dash",
+      "name": "Giga dash",
+      "kind": "dash",
+      "parry": "unparryable",
+      "sources": [
+        "NecromancerSpells/Dash"
+      ],
+      "description": "Elle s'élance sur son sceptre en suivant sa cible et frappe à l'atterrissage tout ce qui est près d'elle.",
+      "states": [],
+      "phase": "Déplacements"
+    },
+    {
+      "id": "teleportation",
+      "name": "Téléportation",
+      "kind": "support",
+      "sources": [
+        "NecromancerSpells/Teleport"
+      ],
+      "description": "Après avoir beaucoup encaissé en peu de temps, elle s'enfonce dans le sol, intouchable ; seule son ombre glisse, puis elle ressort près d'un héros, souvent dans son dos.",
+      "states": [],
+      "phase": "Déplacements"
+    },
+    {
+      "id": "fureur",
+      "name": "Fureur",
+      "kind": "passive",
+      "sources": [
+        "NecromancerSpells/Fury",
+        "NecromancerSpells/FuryStaff",
+        "NecromancerSpells/FuryVolley",
+        "NecromancerSpells/FuryLaser",
+        "NecromancerSpells/FuryCage",
+        "NecromancerSpells/FurySummon"
+      ],
+      "description": "Quand sa vie tombe à 40 % ou moins, jusqu'à sa mort : plus d'armure et de vitesse, orbes tout autour d'elle, trois balayages de laser, trois sceaux à la suite, trois avortons invoqués. Après deux sorts renforcés, elle reste fatiguée 4 secondes.",
+      "states": [],
+      "phase": "Fureur"
+    }
+  ],
+  "tips": [
+    "Parez les trois estocs d'affilée pour l'étourdir avec la [[spell:guts.sort-de-parade|parade]].",
+    "Sous le sceau, courez au cercle sûr et n'en sortez plus, ou traversez le mur avec l'[[spell:guts.sort-d-esquive|esquive]].",
+    "Pendant sa fureur, guettez la fatigue : c'est la fenêtre pour frapper et étourdir.",
+    "Face aux orbes, éloignez-vous ou esquivez : ils ne sont pas acharnés."
+  ],
+  "related": [
+    "mob:avorton",
+    "mob:fantome",
+    "mob:goule-soigneuse"
+  ],
+  "places": []
+}

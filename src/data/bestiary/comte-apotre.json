@@ -1,0 +1,79 @@
+{
+  "id": "comte-apotre",
+  "gameId": "Boss_CountApostle",
+  "name": "Le comte, forme apôtre",
+  "status": "ready",
+  "rank": "boss",
+  "worlds": [1],
+  "family": "Apôtres",
+  "tagline": "Une limace géante à torse humain, quatre bras et des tentacules.",
+  "description": [
+    "À la mort de sa forme humaine, [[mob:comte|le comte]] tombe à genoux, convulse, se couvre de tentacules puis éclate. Sa vraie forme sort de son corps avec toute sa vie.",
+    "Avant qu'elle n'attaque, le comte humain laisse tomber une poussière d'elfe par joueur : de quoi se soigner avant la seconde phase."
+  ],
+  "model": "comte-apotre",
+  "states": ["ralentissement"],
+  "moves": [
+    {
+      "id": "trainee-de-bave",
+      "name": "Traînée de bave",
+      "kind": "passive",
+      "sources": [],
+      "description": "En rampant, il laisse sur tout son trajet une bave qui reste longtemps au sol et ralentit les héros.",
+      "states": ["ralentissement"]
+    },
+    {
+      "id": "enchainement",
+      "name": "Enchaînement",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": ["MeleeAttacks/Apostle_Combo_First", "MeleeAttacks/Apostle_Combo", "MeleeAttacks/Apostle_Combo_Unparryable", "MeleeAttacks/Apostle_Combo_Final"],
+      "description": "2 ou 3 coups parables, un coup imparable qui clignote, puis 2 ou 3 coups parables. Les coups parés sont déviés. Le dernier l'[[state:etourdissement|étourdit]] seulement si tous les coups parables ont été parés et l'imparable esquivé.",
+      "states": []
+    },
+    {
+      "id": "slam",
+      "name": "Slam des tentacules",
+      "kind": "zone",
+      "parry": "unparryable",
+      "sources": ["ApostleMoves/Apostle_Slam"],
+      "description": "4 énormes tentacules s'abattent l'un après l'autre sur les héros, chacun annoncé par un cercle au sol. Ils repoussent ceux qu'ils touchent.",
+      "states": []
+    },
+    {
+      "id": "ruee-dans-les-murs",
+      "name": "Ruée dans les murs",
+      "kind": "dash",
+      "parry": "unparryable",
+      "sources": ["ApostleMoves/Apostle_WallCharge"],
+      "description": "Une bande au sol montre sa course jusqu'au premier obstacle. Il fonce, écarte les héros traversés, puis reste sonné s'il percute un mur ou une colonne.",
+      "states": []
+    },
+    {
+      "id": "tourbillon",
+      "name": "Tourbillon",
+      "kind": "zone",
+      "parry": "unparryable",
+      "sources": ["ApostleMoves/Apostle_Spin"],
+      "description": "Il tournoie, tentacules déployés, dans un large cercle marqué au sol. Il repousse les héros et brise définitivement les colonnes à sa portée.",
+      "states": []
+    },
+    {
+      "id": "barrage-amplifie",
+      "name": "Barrage de crachats amplifié",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": ["SpitBarrages/Apostle_SpitBarrage"],
+      "description": "18 salves : 3 boules visées sur chaque héros qui n'est pas à l'abri, et une pluie sur toute la salle. Les flaques qu'elles laissent ralentissent.",
+      "states": ["ralentissement"]
+    }
+  ],
+  "tips": [
+    "Le barrage ne vise pas un héros abrité derrière une colonne ou un mur.",
+    "Les colonnes brisées ne reviennent pas : leurs fûts couchés bloquent le passage, et leur chute blesse qui se trouve dessous.",
+    "Placez une colonne ou un mur sur le trajet de sa ruée : il reste sonné à l'impact.",
+    "Ramassez la poussière d'elfe avant le second combat."
+  ],
+  "related": ["mob:comte"],
+  "places": ["monde-1.chateau-du-comte"]
+}

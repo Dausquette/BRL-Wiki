@@ -1,0 +1,248 @@
+[
+  {
+    "id": "coup-lourd",
+    "name": "Coup lourd",
+    "spell": "coup-lourd",
+    "status": "draft",
+    "levels": 5,
+    "paths": [
+      {
+        "id": "etat",
+        "name": "Voie du Chaos",
+        "state": "chaos",
+        "branches": 2
+      },
+      {
+        "id": "libre",
+        "name": "Voie sans état",
+        "branches": 2
+      }
+    ],
+    "upgrades": [
+      "Vortex de la faille : attire les ennemis (6 m, 1,5 s, moitié sur boss et élites)"
+    ],
+    "ideas": [
+      "voie sans état : coup lourd étourdissant",
+      "double onde",
+      "faille persistante",
+      "faille coop"
+    ],
+    "stats": [
+      "heavy",
+      "zone"
+    ]
+  },
+  {
+    "id": "sort-projectile",
+    "name": "Sort projectile",
+    "spell": "sort-projectile",
+    "status": "draft",
+    "levels": 5,
+    "paths": [
+      {
+        "id": "etat",
+        "name": "Voie de Saignement",
+        "state": "saignement",
+        "branches": 2
+      },
+      {
+        "id": "libre",
+        "name": "Voie sans état",
+        "branches": 2
+      }
+    ],
+    "upgrades": [
+      "Niveau 4, partagé avec le sort d'esquive : chaque esquive tire un carreau"
+    ],
+    "ideas": [
+      "carreau plus gros et perçant",
+      "coefficient de dégâts par rang",
+      "dégâts selon la distance, avec plus de charges",
+      "double tir"
+    ],
+    "stats": [
+      "ech",
+      "enb"
+    ]
+  },
+  {
+    "id": "sort-de-parade",
+    "name": "Sort de parade",
+    "spell": "sort-de-parade",
+    "status": "draft",
+    "levels": 5,
+    "paths": [
+      {
+        "id": "etat",
+        "name": "Voie de Saignement",
+        "state": "saignement",
+        "branches": 2
+      },
+      {
+        "id": "libre",
+        "name": "Voie sans état",
+        "branches": 2
+      }
+    ],
+    "upgrades": [],
+    "ideas": [
+      "riposte +10 % (déjà en jeu)"
+    ],
+    "stats": [
+      "rip"
+    ]
+  },
+  {
+    "id": "sort-de-controle",
+    "name": "Sort de contrôle",
+    "spell": "sort-de-controle",
+    "status": "draft",
+    "levels": 5,
+    "paths": [
+      {
+        "id": "etat",
+        "name": "Voie de Brûlure",
+        "state": "brulure",
+        "branches": 2
+      },
+      {
+        "id": "libre",
+        "name": "Voie sans état",
+        "branches": 2
+      }
+    ],
+    "upgrades": [],
+    "ideas": [
+      "ralentissement et fatigue",
+      "zone de feu 5 s",
+      "2 charges",
+      "angle et portée"
+    ],
+    "stats": [
+      "fat",
+      "czone",
+      "cch",
+      "range"
+    ]
+  },
+  {
+    "id": "sort-d-esquive",
+    "name": "Sort d'esquive",
+    "spell": "sort-d-esquive",
+    "status": "draft",
+    "levels": 5,
+    "paths": [
+      {
+        "id": "etat",
+        "name": "Voie de Brûlure",
+        "state": "brulure",
+        "branches": 2
+      },
+      {
+        "id": "libre",
+        "name": "Voie sans état",
+        "branches": 2
+      }
+    ],
+    "upgrades": [
+      "Voie Brûlure, assez loin : Trait de flamme, la ruée légère lance un trait de feu de 8 m (50 % Attaque et Brûlure)",
+      "Niveau 4, partagé avec le sort projectile : chaque esquive tire un carreau"
+    ],
+    "ideas": [
+      "2 charges (déjà en jeu)"
+    ],
+    "stats": [
+      "dch",
+      "dashl"
+    ]
+  },
+  {
+    "id": "passif",
+    "name": "Passif",
+    "spell": "passif",
+    "status": "draft",
+    "levels": 5,
+    "paths": [
+      {
+        "id": "etat",
+        "name": "Voie du Chaos",
+        "state": "chaos",
+        "branches": 0
+      },
+      {
+        "id": "libre",
+        "name": "Voie de Rage",
+        "branches": 0
+      }
+    ],
+    "upgrades": [
+      "Chaos : Marque de la Bête, le coup léger pose Chaos",
+      "Chaos : Coup parfait, un sweet spot pose 2 cumuls et +0,5 au critique",
+      "Rage : Courage furieux, le Courage garde la moitié de la jauge"
+    ],
+    "ideas": [
+      "Rage : jauge plus grande",
+      "Rage : passif qui exploite la rage"
+    ],
+    "stats": [
+      "critd",
+      "shield",
+      "rsize"
+    ]
+  },
+  {
+    "id": "sort-ultimate",
+    "name": "Sort ultimate",
+    "spell": "sort-ultimate",
+    "status": "draft",
+    "levels": 5,
+    "paths": [
+      {
+        "id": "etat",
+        "name": "Première voie",
+        "branches": 0
+      },
+      {
+        "id": "libre",
+        "name": "Seconde voie",
+        "branches": 0
+      }
+    ],
+    "upgrades": [],
+    "ideas": [
+      "refonte de sa mécanique à venir",
+      "seul sort débloqué à un niveau, avec son arbre"
+    ],
+    "stats": []
+  },
+  {
+    "id": "sort-soutien",
+    "name": "Sort soutien",
+    "spell": "sort-soutien",
+    "status": "draft",
+    "levels": 5,
+    "paths": [
+      {
+        "id": "etat",
+        "name": "Première voie",
+        "branches": 0
+      },
+      {
+        "id": "libre",
+        "name": "Seconde voie",
+        "branches": 0
+      }
+    ],
+    "upgrades": [],
+    "ideas": [
+      "zone de ralliement",
+      "bouclier et vitesse",
+      "bouclier qui grandit"
+    ],
+    "stats": [
+      "cour",
+      "ally",
+      "shield"
+    ]
+  }
+]

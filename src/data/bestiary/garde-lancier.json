@@ -1,0 +1,59 @@
+{
+  "id": "garde-lancier",
+  "gameId": "Enemy_GuardLance",
+  "name": "Garde lancier",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 3,
+  "worlds": [
+    1
+  ],
+  "family": "Gardes du comte",
+  "tagline": "Un homme d'armes à la longue lance, qui galvanise les gardes autour de lui.",
+  "description": [
+    "Chevalier du château du comte, casque fermé et lance tenue à deux mains. Il frappe d'estoc droit devant lui, sur une bande longue et étroite, en avançant pendant qu'il prépare son coup.",
+    "Les gardes sont paisibles tant qu'on ne les provoque pas. Une fois provoqués, ils poursuivent le héros mais ne s'éloignent jamais beaucoup de leur poste."
+  ],
+  "model": "garde-lancier",
+  "states": [],
+  "moves": [
+    {
+      "id": "estoc",
+      "name": "Estoc de lance",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_GuardLance_Thrust"
+      ],
+      "description": "Il pousse sa lance à deux mains droit devant lui, loin en avant. La préparation est courte, la récupération longue.",
+      "states": []
+    },
+    {
+      "id": "motivation",
+      "name": "Motivation",
+      "kind": "support",
+      "sources": [
+        "GuardSpells/Motivation"
+      ],
+      "description": "Dès que lui ou un garde proche a un héros pour cible, il frappe le sol de sa lance et crie sans bouger. Tous les gardes à moins de 12 m, lui compris, frappent ensuite plus fort et encaissent mieux pendant 15 secondes. L'étourdir pendant son cri le lui fait perdre : il le retentera un peu plus tard.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Sortez de sa ligne de côté plutôt qu'en reculant, puis frappez pendant sa longue récupération.",
+    "Étourdissez-le pendant son cri pour priver les autres gardes du bonus.",
+    "Il reste paisible tant qu'on ne le frappe pas et qu'on ne le serre pas de trop près : on peut souvent passer au large."
+  ],
+  "notes": [
+    "Dans la tour d'arène, ses dégâts et sa vitesse sont ajustés."
+  ],
+  "related": [
+    "mob:garde-lancier-porte",
+    "mob:garde-epee",
+    "mob:garde-arbaletrier"
+  ],
+  "places": [
+    "monde-1.ville-du-comte",
+    "monde-1.chateau-du-comte"
+  ]
+}

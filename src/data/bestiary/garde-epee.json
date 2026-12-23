@@ -1,0 +1,58 @@
+{
+  "id": "garde-epee",
+  "gameId": "Enemy_GuardSword",
+  "name": "Garde à l'épée",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 3,
+  "worlds": [
+    1
+  ],
+  "family": "Gardes du comte",
+  "tagline": "Un chevalier à l'épée et au grand écu, qu'il faut prendre à revers.",
+  "description": [
+    "Chevalier lourd du château, coiffé d'un bassinet cornu, avec une épée et un grand écu orné d'une limace.",
+    "Il frappe puis recule face à sa cible, avant de revenir dès que son coup est prêt. Au premier coup qu'il reçoit, il lève son écu."
+  ],
+  "model": "garde-epee",
+  "states": [],
+  "moves": [
+    {
+      "id": "coup-d-epee",
+      "name": "Coup d'épée",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_GuardSword_Slash"
+      ],
+      "description": "Un coup d'épée parable, sans marque au sol. Juste après, il recule de quelques mètres.",
+      "states": []
+    },
+    {
+      "id": "blindage",
+      "name": "Blindage",
+      "kind": "support",
+      "sources": [
+        "GuardSpells/Blindage"
+      ],
+      "description": "Au premier coup reçu, il lève son écu : plus rien ne passe devant ni sur ses côtés (un secteur d'or au sol), seul son dos reste ouvert (un secteur rouge). Il avance lentement, se tourne peu à peu vers sa cible et attaque d'un estoc sans baisser l'écu. Parer cet estoc lui fait perdre son blindage aussitôt.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Écu levé, contournez-le et frappez dans son dos.",
+    "Ou parez son estoc avec la [[spell:guts.sort-de-parade|parade]] : le blindage tombe.",
+    "Profitez du va-et-vient : il recule juste après avoir frappé, mais revient vite."
+  ],
+  "notes": [
+    "Dans la tour d'arène, ses dégâts sont réduits."
+  ],
+  "related": [
+    "mob:garde-lancier",
+    "mob:garde-arbaletrier"
+  ],
+  "places": [
+    "monde-1.ville-du-comte",
+    "monde-1.chateau-du-comte"
+  ]
+}

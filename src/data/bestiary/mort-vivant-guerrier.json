@@ -1,0 +1,41 @@
+{
+  "id": "mort-vivant-guerrier",
+  "gameId": "Enemy_SkeletonSword",
+  "name": "Mort-vivant guerrier",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 2,
+  "worlds": [
+    1
+  ],
+  "family": "Morts-vivants squelettiques",
+  "tagline": "Un squelette casqué qui frappe lourd puis se replie.",
+  "description": [
+    "Squelette en lambeaux armé d'une longue épée. On le croise en petits groupes errants avec des archers, dans les prairies, les forêts et les terres froides.",
+    "Après son coup, il recule face à vous le temps de recharger, puis revient à l'assaut."
+  ],
+  "model": "mort-vivant-guerrier",
+  "states": [],
+  "moves": [
+    {
+      "id": "coup-d-epee",
+      "name": "Coup d'épée",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_SkeletonSword_Slash"
+      ],
+      "description": "Il arme lentement puis frappe d'un coup sec devant lui. Sans marque au sol : seule l'icône de parade l'annonce. Une parade l'étourdit.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Attendez le geste sec qui suit la longue préparation pour parer : il est étourdi.",
+    "Il recule après avoir frappé : poursuivez-le ou profitez-en pour viser son archer.",
+    "Il suit mal votre déplacement pendant la préparation : passez sur son côté."
+  ],
+  "related": [
+    "mob:mort-vivant-archer"
+  ],
+  "places": []
+}

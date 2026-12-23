@@ -1,0 +1,73 @@
+{
+  "id": "goule-soigneuse",
+  "gameId": "Enemy_GhoulHeal",
+  "name": "Goule rampante soigneuse",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 3,
+  "worlds": [
+    1
+  ],
+  "family": "Goules",
+  "tagline": "Une énorme goule à quatre pattes qui soigne les siens et empoisonne les héros.",
+  "description": [
+    "Seconde forme de l'espèce des goules : massive, rampante, elle se tient derrière ses alliés et les soigne. On la rencontre rarement, et une seule à la fois en extérieur, dans les marécages.",
+    "Menacée, elle se défend avec sa morsure et son jet de vomi. Elle ne fuit jamais, et seuls un étourdissement ou la mort interrompent ses attaques."
+  ],
+  "model": "goule-soigneuse",
+  "states": [
+    "ralentissement",
+    "empoisonnement",
+    "vulnerable"
+  ],
+  "moves": [
+    {
+      "id": "crachat",
+      "name": "Crachat de vomi",
+      "kind": "zone",
+      "parry": "unparryable",
+      "sources": [
+        "GhoulHealSpells/Vomit"
+      ],
+      "description": "Elle crache en cloche vers ses alliés blessés (ou vers un héros sinon) ; un disque rouge marque le point de chute. La flaque soigne les ennemis et les ralentit fortement, et blesse et ralentit les héros qui s'y trouvent. Elle a deux charges et garde la dernière pour soigner.",
+      "states": [
+        "ralentissement"
+      ]
+    },
+    {
+      "id": "morsure",
+      "name": "Morsure bondissante",
+      "kind": "dash",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_GhoulHeal_Bite"
+      ],
+      "description": "Elle s'assied, se fige un instant, puis bondit gueule ouverte. Une fine ligne de mire grise montre où elle tombera. Une parade l'étourdit.",
+      "states": []
+    },
+    {
+      "id": "jet",
+      "name": "Jet de vomi",
+      "kind": "zone",
+      "parry": "unparryable",
+      "sources": [
+        "GhoulHealSpells/Spray"
+      ],
+      "description": "Un large cône marqué en rouge, puis un torrent qui balaie devant elle par à-coups successifs. Le premier contact empoisonne et rend vulnérable.",
+      "states": [
+        "empoisonnement",
+        "vulnerable"
+      ]
+    }
+  ],
+  "tips": [
+    "Sortez ses alliés de la flaque, ou tuez-la en priorité : elle leur rend de la vie.",
+    "Elle se fige avant de mordre : esquivez à ce moment, ou parez le bond.",
+    "Contournez le cône dès qu'il s'affiche : la visée se fige juste avant le jet.",
+    "[[state:vulnerable|Vulnérable]] après le premier contact, vous encaissez davantage, poison compris : sortez vite, ou esquivez."
+  ],
+  "related": [
+    "mob:goule-volante"
+  ],
+  "places": []
+}

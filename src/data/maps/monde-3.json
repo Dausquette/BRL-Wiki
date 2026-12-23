@@ -1,0 +1,31 @@
+{
+  "id": "monde-3",
+  "mode": "aventure",
+  "order": 3,
+  "name": "Albion",
+  "status": "soon",
+  "statusLabel": "À venir",
+  "tagline": "Les ruines d'un monastère et la tour de la Condamnation.",
+  "description": [
+    "Le troisième monde prévu après l'Éclipse : on traverse les ruines du monastère, puis la tour de la Condamnation salle par salle, en escortant des réfugiés. Mozgus attend au sommet."
+  ],
+  "facts": [
+    {
+      "label": "Format",
+      "value": "Ruines du monastère, puis tour salle par salle"
+    },
+    {
+      "label": "Objectifs",
+      "value": "Escorter des réfugiés, briser les instruments de torture, atteindre le sommet avant la nuit"
+    },
+    {
+      "label": "Boss intermédiaire",
+      "value": "Les disciples de Mozgus"
+    },
+    {
+      "label": "Boss",
+      "value": "Mozgus"
+    }
+  ],
+  "pois": []
+}

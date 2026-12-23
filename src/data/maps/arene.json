@@ -1,0 +1,156 @@
+{
+  "id": "arene",
+  "mode": "arene",
+  "order": 1,
+  "name": "La tour de l'arène",
+  "status": "wip",
+  "statusLabel": "En cours de création",
+  "tagline": "Vingt étages de combats en salle, seul ou à quatre, avec des vies partagées.",
+  "description": [
+    "Un mode de test à part : on gravit une tour étage par étage, trois vagues d'ennemis par salle, et l'on choisit des bonus entre deux combats. Ses règles ne changent rien à l'aventure.",
+    "Les bonus et les objets sont encore des emplacements vides, et les combats contre le baron Serpent et le comte ne sont pas encore en place."
+  ],
+  "rules": [
+    {
+      "title": "Lancer une partie",
+      "text": "Au menu, « Tour d'arène (test) », puis le héros, seul ou en coopération."
+    },
+    {
+      "title": "Vagues",
+      "text": "Trois vagues par étage. En solo, jamais plus de 3 ennemis en même temps jusqu'à l'étage 10, 4 ensuite (hors invocations). Un renfort peut surgir sans prévenir, et les élites sont fréquents."
+    },
+    {
+      "title": "Étage gagné",
+      "text": "La porte s'ouvre, les héros à terre se relèvent à 50 % de leur vie (même sans vie restante) et plus rien ne blesse. Chaque joueur reçoit une poussière de fée qui rend 30 % de sa vie."
+    },
+    {
+      "title": "Vies partagées",
+      "text": "4 vies pour le groupe. Un allié peut relever un héros à terre sans en dépenser. Sinon il revient seul au bout de 30 secondes, ou aussitôt par un double appui sur Esquive, pour une vie. Sans vie et tout le groupe à terre : retour à l'étage 1, tout est perdu."
+    },
+    {
+      "title": "Jauge d'or",
+      "text": "Une jauge part de 100 % à chaque vague et se vide plus ou moins vite selon la vie des ennemis. Plus la vague tombe vite, plus chaque joueur gagne d'or (la somme entière, sans partage). Pas de jauge contre un boss."
+    },
+    {
+      "title": "Bonus entre les salles",
+      "text": "Un personnage sort de la porte et propose à chacun trois passifs, puis trois compétences bonus, puis trois objets : on en prend un de chaque. Passer la porte sans choisir tire au hasard."
+    },
+    {
+      "title": "Marchand",
+      "text": "Après les étages 3, 6, 9, 12, 15 et 18, il propose 4 objets, les mêmes pour tous."
+    },
+    {
+      "title": "Élites et hordes",
+      "text": "Les élites sont bien plus grands, plus résistants, frappent plus fort et de plus loin. Les hordes ont moins de vie."
+    },
+    {
+      "title": "Montée en difficulté",
+      "text": "À chaque étage, les ennemis gagnent de la vie, des dégâts et un peu de vitesse, et récupèrent plus vite. Leur préparation ne raccourcit pas avec les étages : la fenêtre de parade reste la même."
+    },
+    {
+      "title": "Coopération",
+      "text": "Chaque joueur en plus ajoute des ennemis (et un élite à partir de trois), de la vie et des dégâts. Un boss reste seul, avec plus de vie, et agit plus souvent."
+    },
+    {
+      "title": "Fatigue et épuisement",
+      "text": "Les ennemis ont une jauge de fatigue, remplie surtout par les parades et un peu par les coups. Pleine, l'ennemi est épuisé 20 secondes : armure réduite de 80 %, vitesse réduite de 25 %, récupération et recharges plus longues."
+    },
+    {
+      "title": "Armure",
+      "text": "Les ennemis ont plus d'armure que dans l'aventure et la tour a sa propre courbe, qui vaut aussi pour les héros (50 % de dégâts retenus à 100, 75 % au plus)."
+    },
+    {
+      "title": "Parade lisible",
+      "text": "Les ennemis clignotent en rouge avant un coup parable et attendent leur tour pour que leurs impacts parables n'arrivent pas tous ensemble."
+    },
+    {
+      "title": "Héros",
+      "text": "Deux charges d'esquive avec leur propre recharge, dont une rendue par une parade réussie. La recharge après une parade ratée est plus courte, celle du coup lourd plus longue. Une parade parfaite, juste avant l'impact, rend 3 % de la vie."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Étages",
+      "value": "20, plus le palier d'entrée"
+    },
+    {
+      "label": "Joueurs",
+      "value": "1 à 4"
+    },
+    {
+      "label": "Vagues par étage",
+      "value": "3"
+    },
+    {
+      "label": "Vies du groupe",
+      "value": "4"
+    },
+    {
+      "label": "Boss",
+      "value": "Nécromancienne (5), Sir Bayrou apôtre (10) ; baron Serpent (15) et comte (20) à venir"
+    },
+    {
+      "label": "Décors",
+      "value": "Caverne, terres arides, neige, marécage, forêt, salles de pierre et étoile volcanique"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "godo",
+      "name": "Godo",
+      "role": "Accueille le groupe sur le palier ; peut aussi remettre les bonus."
+    },
+    {
+      "id": "kristof",
+      "name": "Kristof",
+      "role": "Présent sur certains paliers ; peut remettre les bonus."
+    },
+    {
+      "id": "vargas",
+      "name": "Vargas",
+      "role": "Présent sur certains paliers ; peut remettre les bonus."
+    },
+    {
+      "id": "jordius",
+      "name": "Jordius",
+      "role": "Présent sur certains paliers ; peut remettre les bonus."
+    },
+    {
+      "id": "rafuke",
+      "name": "Rafuké",
+      "role": "Présent sur un palier ; peut remettre les bonus."
+    },
+    {
+      "id": "marin",
+      "name": "Le marin",
+      "role": "Présent sur un palier ; peut remettre les bonus."
+    },
+    {
+      "id": "paysan",
+      "name": "Un paysan",
+      "role": "Présent sur certains paliers ; peut remettre les bonus."
+    },
+    {
+      "id": "fermier",
+      "name": "Un fermier",
+      "role": "Peut remettre les bonus."
+    },
+    {
+      "id": "marchand",
+      "name": "Le marchand",
+      "role": "Tient boutique avec sa carriole tous les trois étages."
+    }
+  ],
+  "floorNotes": {
+    "etage-05": "La [[mob:necromancienne]], seule dans une grande salle en étoile de roche volcanique.",
+    "etage-08": "Un [[mob:paysan-goule]] seul, qui devient l'[[mob:apotre-mante]].",
+    "etage-10": "[[mob:sir-bayrou-apotre]] seul, directement sous sa forme d'apôtre.",
+    "etage-14": "Un [[mob:chasseur]] seul, qui devient le [[mob:fauve-corrompu]].",
+    "etage-15": "[[mob:baron-serpent]] : combat à venir, l'étage est pour l'instant passé sans récompense.",
+    "etage-20": "[[mob:comte]] : combat à venir, l'étage est pour l'instant passé sans récompense."
+  },
+  "sketch": {
+    "kind": "tour",
+    "image": null
+  }
+}

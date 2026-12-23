@@ -1,0 +1,65 @@
+export type Status = 'ready' | 'wip' | 'draft' | 'soon';
+
+export type EntryType =
+  | 'hero' | 'spell' | 'state' | 'stat' | 'item' | 'bless' | 'node' | 'map' | 'poi' | 'floor' | 'mob' | 'move';
+
+export interface Move {
+  id: string; name: string; kind?: string; parry?: 'stun' | 'deflect' | 'unparryable';
+  sources: string[]; description: string; states: string[]; phase?: string;
+}
+export interface ModelRef { id: string; label: string }
+export interface Mob {
+  id: string; gameId?: string; name: string; status: Status; rank: string; tier?: number; worlds: number[]; family: string;
+  tagline: string; description: string[]; model?: string; models?: ModelRef[]; image?: string; states: string[]; moves: Move[];
+  tips?: string[]; notes?: string[]; related?: string[]; places?: string[]; lore?: string | string[];
+}
+export interface Spell {
+  id: string; slot: string; name: string; icon: string; status: Status; sources: string[]; description: string;
+  details: string[]; states: string[]; kana?: { text: string; meaning: string };
+}
+export interface Hero {
+  id: string; gameId?: string; name: string; title: string; status: Status; role: string; era: string; tagline: string;
+  description: string[]; model?: string; models?: ModelRef[]; image?: string; predisposedStates: string[]; spells: Spell[];
+  gameplay: { title: string; text: string }[]; notes?: string[];
+}
+export interface UpcomingHero { id: string; name: string; era: string; role: string; signature: string }
+export interface State {
+  id: string; name: string; kind: 'etat' | 'entrave'; status: Status; duration: string; summary: string; rules: string[]; color?: string;
+}
+export interface Stat { id: string; name: string; family: string; base: string; bounds: string; summary: string; formula: string[] }
+export interface Item {
+  id: string; name: string; kind: string; family: string; status: Status; effect?: string; legendary?: string; malus?: string;
+  quest?: string; price?: string; stats?: string[]; states?: string[]; spells?: string[];
+  values?: { stat: string; values: string[] }[]; nameTbd?: boolean; later?: boolean; secret?: boolean; flat?: boolean; hero?: string;
+  model?: string; image?: string;
+}
+export interface Blessing {
+  id: string; name: string; group: string; status: Status; maxRank: number; image?: string; summary?: string;
+  lines: { stat?: string; label: string; perRank: number; unit: string }[];
+}
+export interface TreeNode {
+  id: string; name: string; spell: string; status: Status; levels: number;
+  paths: { id: string; name: string; state?: string; branches: number; steps?: string[] }[];
+  upgrades: string[]; ideas: string[]; stats: string[];
+}
+export interface Poi {
+  id: string; name: string; status: Status; icon: string; group: 'lieu' | 'poi'; x: number; y: number; summary: string; objective: string;
+  actions: string[]; reward?: string; fail?: string; mobs: string[]; notes?: string[]; details?: { title: string; text: string }[];
+  plan?: string; image?: string;
+}
+export interface GameMap {
+  id: string; mode: 'aventure' | 'arene'; order: number; name: string; status: Status; statusLabel?: string; tagline: string;
+  description: string[]; facts?: { label: string; value: string }[]; regions?: { name: string; text: string }[]; cycle?: string;
+  pois?: Poi[]; rules?: { title: string; text: string }[]; npcs?: { id: string; name: string; role: string }[];
+  floorNotes?: Record<string, string>; sketch?: { kind?: string; image?: string | null; width?: number; height?: number };
+}
+export interface Floor {
+  id: string; number: number; title: string; waves: string[]; coop: string | null; boss: string | null; npc: string | null;
+  biome: string | null; room: string | null;
+}
+export type MoveRow = Record<string, number | string | undefined>;
+
+export interface Entry {
+  type: EntryType; id: string; name: string; subtitle: string; status?: Status; href: string; text: string;
+  icon: string; color?: string; image?: string;
+}

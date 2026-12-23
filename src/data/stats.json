@@ -706,5 +706,28 @@
     "bounds": "0 à 20",
     "summary": "Vies partagées par l'équipe.",
     "formula": []
+  },
+  {
+    "id": "pdmg",
+    "name": "Dégâts du sort projectile",
+    "family": "Sort projectile",
+    "base": "10 + 50 % Attaque par carreau",
+    "bounds": "",
+    "summary": "Force de chaque projectile.",
+    "formula": [
+      "Un ajout en % de la stat la plus haute (Attaque ou Puissance) se met sur la base du tir : ni charge ni sweet spot ne le multiplient."
+    ]
+  },
+  {
+    "id": "cdmg",
+    "name": "Dégâts du sort de contrôle",
+    "family": "Sort de contrôle",
+    "base": "15 + 80 % Puissance",
+    "bounds": "",
+    "summary": "Force de la décharge du canon.",
+    "formula": [
+      "Doublés à pleine charge.",
+      "Un ajout en % de la stat la plus haute (Attaque ou Puissance) se met en plus : ni charge ni sweet spot ne le multiplient."
+    ]
   }
 ]

@@ -267,7 +267,7 @@
     "family": "Applique un état",
     "status": "wip",
     "effect": "À l'arrivée d'une esquive, Gel dans une zone de 2,5 m de diamètre autour du héros. Un peu de vitesse.",
-    "legendary": "La zone passe à 5 m de diamètre.",
+    "legendary": "Une parade réussie pose un glyphe de 5 m autour de toi : tous les ennemis dedans reçoivent 1 cumul de Gel et des dégâts de 200 % de ta Puissance.",
     "price": "300",
     "stats": [
       "ms"
@@ -276,7 +276,8 @@
       "gel"
     ],
     "spells": [
-      "sort-d-esquive"
+      "sort-d-esquive",
+      "sort-de-parade"
     ],
     "nameTbd": true
   },
@@ -343,18 +344,6 @@
       "empoisonnement"
     ],
     "nameTbd": true
-  },
-  {
-    "id": "blizzard",
-    "name": "Blizzard",
-    "kind": "partage",
-    "family": "Applique un état",
-    "status": "draft",
-    "effect": "Quand ta vie passe sous 40 %, un glyphe de 3 m gèle la zone (recharge 20 s).",
-    "price": "300",
-    "states": [
-      "gel"
-    ]
   },
   {
     "id": "gel-e",
@@ -514,65 +503,24 @@
     "name": "Chasseur de tares",
     "kind": "partage",
     "family": "Dégâts des états",
-    "status": "draft",
-    "effect": "Augmente les dégâts des états.",
-    "legendary": "« Tous les états appliquent… ».",
+    "status": "wip",
+    "effect": "Augmente les dégâts de tous les états.",
+    "legendary": "Les états que tu poses durent 50 % de plus.",
     "price": "300",
-    "stats": [
-      "dot"
-    ],
-    "values": [
-      {
-        "stat": "dot",
-        "values": [
-          "+5 %",
-          "+12 %",
-          "+28 %",
-          "+60 %"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "degats-etats",
-    "name": "Dégâts de Gel, Brûlure, Saignement",
-    "kind": "partage",
-    "family": "Dégâts des états",
-    "status": "draft",
-    "effect": "Augmente leurs dégâts.",
-    "legendary": "Leur durée est doublée.",
-    "price": "350",
     "stats": [
       "dot",
       "dur"
     ],
-    "states": [
-      "gel",
-      "brulure",
-      "saignement"
-    ],
     "values": [
       {
         "stat": "dot",
         "values": [
-          "+50 %",
-          "+100 %",
-          "+150 %",
-          "+200 %"
+          "+10 %",
+          "+20 %",
+          "+35 %",
+          "+60 %"
         ]
       }
-    ]
-  },
-  {
-    "id": "griffe",
-    "name": "Griffe du fauve",
-    "kind": "partage",
-    "family": "Dégâts des états",
-    "status": "draft",
-    "effect": "Renforce 2 états partagés, à choisir (jamais l'état propre d'un héros).",
-    "price": "300",
-    "stats": [
-      "dot"
     ]
   },
   {
@@ -661,34 +609,6 @@
     "stats": [
       "crit",
       "critd"
-    ]
-  },
-  {
-    "id": "belier",
-    "name": "Élan de bélier",
-    "kind": "partage",
-    "family": "Coup léger",
-    "status": "draft",
-    "effect": "Dégâts de la ruée légère en plus.",
-    "legendary": "La ruée légère repousse de 2 m et inflige des dégâts de poussée.",
-    "price": "250",
-    "stats": [
-      "dashl",
-      "push"
-    ]
-  },
-  {
-    "id": "grandissante",
-    "name": "Lame grandissante",
-    "kind": "partage",
-    "family": "Coup léger",
-    "status": "draft",
-    "effect": "La zone du combo léger grandit de 10 % à chaque coup.",
-    "legendary": "Le 4e coup lance une onde.",
-    "price": "250",
-    "stats": [
-      "light",
-      "zone"
     ]
   },
   {
@@ -1645,6 +1565,56 @@
           "+2",
           "+4",
           "+4"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "deg-projectile",
+    "name": "Objet de dégâts du sort projectile",
+    "kind": "partage",
+    "family": "Sort projectile",
+    "status": "draft",
+    "effect": "Chaque projectile fait des dégâts en plus, selon ta stat la plus haute, Attaque ou Puissance.",
+    "legendary": "Le dernier projectile de ta réserve fait 2 fois plus de dégâts.",
+    "price": "300",
+    "stats": [
+      "pdmg"
+    ],
+    "values": [
+      {
+        "stat": "pdmg",
+        "values": [
+          "+40 % de la stat",
+          "+70 % de la stat",
+          "+110 % de la stat",
+          "+160 % de la stat"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "deg-controle",
+    "name": "Objet de dégâts du sort de contrôle",
+    "kind": "partage",
+    "family": "Sort de contrôle",
+    "status": "draft",
+    "effect": "Le sort de contrôle fait des dégâts en plus, selon ta stat la plus haute, Attaque ou Puissance.",
+    "legendary": "Au sweet spot, il repart une 2e fois 1 s plus tard, à 50 % des dégâts et sans poser d'état.",
+    "price": "300",
+    "stats": [
+      "cdmg"
+    ],
+    "values": [
+      {
+        "stat": "cdmg",
+        "values": [
+          "+60 % de la stat",
+          "+100 % de la stat",
+          "+150 % de la stat",
+          "+220 % de la stat"
         ]
       }
     ],

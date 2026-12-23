@@ -65,7 +65,8 @@
       "stats": [],
       "notes": [
         "Deux idées sont à revoir pour lui : éblouir une cible pour que le coup lourd de Guts soit un critique garanti, et laisser une traînée de poussière d'elfe qui soigne."
-      ]
+      ],
+      "state": "vulnerable"
     },
     {
       "id": "ivalera",
@@ -78,7 +79,7 @@
       ],
       "passive": "",
       "stats": [],
-      "state": "empoisonnement"
+      "state": "saignement"
     },
     {
       "id": "isma",
@@ -116,7 +117,8 @@
         "Le golem de Flora. Son rôle exact reste à définir."
       ],
       "passive": "",
-      "stats": []
+      "stats": [],
+      "state": "empoisonnement"
     }
   ]
 }

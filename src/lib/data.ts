@@ -61,7 +61,7 @@ export const KIND_LABEL: Record<string, string> = {
   unique: 'Unique', malin: 'Malin', mythique: 'Mythique', partage: 'Partagé', consommable: 'Consommable', aventure: 'Aventure',
 };
 export const RANK_LABEL: Record<string, string> = {
-  boss: 'Boss', miniboss: 'Mini-boss', apostle: 'Apôtre', elite: 'Élite', normal: 'Ennemi', animal: 'Animal',
+  boss: 'Boss', miniboss: 'Mini-boss', apostle: 'Apôtre', elite: 'Élite', summon: 'Invocation', normal: 'Ennemi', animal: 'Animal',
 };
 export const TYPE_LABEL: Record<EntryType, string> = {
   hero: 'Héros', spell: 'Sort', state: 'État', stat: 'Stat', item: 'Objet', bless: 'Bénédiction', node: "Nœud d'arbre",

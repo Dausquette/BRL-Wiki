@@ -55,5 +55,15 @@
   "places": [
     "monde-1.ville-du-comte",
     "monde-1.chateau-du-comte"
+  ],
+  "forms": [
+    {
+      "id": "garde-lancier",
+      "label": "Ordinaire"
+    },
+    {
+      "id": "garde-lancier-porte",
+      "label": "Élite"
+    }
   ]
 }

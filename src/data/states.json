@@ -133,7 +133,7 @@
     "duration": "bref",
     "summary": "Aveugle le héros un court instant.",
     "rules": [
-      "Infligé par l'[[mob:elfe-hostile]], sans signal : il doit surprendre."
+      "Infligé par les elfes hostiles, prévus au monde 2, sans signal : il doit surprendre."
     ],
     "color": "#f1e6b0"
   },

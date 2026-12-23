@@ -9,7 +9,7 @@ export interface Move {
 }
 export interface ModelRef { id: string; label: string }
 export interface Mob {
-  id: string; gameId?: string; name: string; status: Status; rank: string; tier?: number; worlds: number[]; family: string;
+  id: string; gameId?: string; name: string; status: Status; rank: string; summonedBy?: string[]; tier?: number; worlds: number[]; family: string;
   tagline: string; description: string[]; model?: string; models?: ModelRef[]; modelNote?: string; forms?: ModelRef[]; image?: string; states: string[]; moves: Move[];
   tips?: string[]; notes?: string[]; related?: string[]; places?: string[]; lore?: string | string[];
 }

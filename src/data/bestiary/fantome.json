@@ -3,7 +3,7 @@
   "gameId": "Enemy_Ghost",
   "name": "Fantôme",
   "status": "ready",
-  "rank": "normal",
+  "rank": "summon",
   "tier": 1,
   "worlds": [
     1
@@ -47,10 +47,13 @@
     "Un mur ne vous protège pas : il passe à travers, et ses coups aussi."
   ],
   "related": [
-    "mob:esprit-elite"
+    "mob:necromancienne"
   ],
   "places": [
     "monde-1.charnier-hante",
     "monde-1.elfes-captifs"
+  ],
+  "summonedBy": [
+    "mob:necromancienne"
   ]
 }

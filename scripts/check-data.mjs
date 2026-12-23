@@ -54,9 +54,9 @@ for (const [f, h] of heroes) {
 for (const [f, m] of mobs) {
   m.states.forEach(s => ref(f, 'state', s)); [m.model, ...(m.models ?? []).map(x => x.id)].forEach(x => model(f, x)); image(f, m.image);
   if (m.gameId && !gameStats[m.gameId]) warnings.push(`${f} : pas de stats du jeu pour « ${m.gameId} »`);
-  if (!['animal', 'normal', 'elite', 'apostle', 'miniboss', 'boss'].includes(m.rank)) errors.push(`${f} : rang inconnu « ${m.rank} »`);
+  if (!['animal', 'normal', 'summon', 'elite', 'apostle', 'miniboss', 'boss'].includes(m.rank)) errors.push(`${f} : rang inconnu « ${m.rank} »`);
   m.moves.forEach(v => { v.states.forEach(x => ref(f, 'state', x)); v.sources.forEach(x => source(f, x)); });
-  (m.places ?? []).forEach(p => ref(f, 'poi', p)); (m.related ?? []).forEach(r => { const [t, id] = r.split(/:(.*)/); ref(f, t, id); }); (m.forms ?? []).forEach(x => ref(f, 'mob', x.id));
+  (m.places ?? []).forEach(p => ref(f, 'poi', p)); (m.related ?? []).forEach(r => { const [t, id] = r.split(/:(.*)/); ref(f, t, id); }); (m.summonedBy ?? []).forEach(r => ref(f, 'mob', r.replace('mob:', ''))); (m.forms ?? []).forEach(x => ref(f, 'mob', x.id));
 }
 for (const [f, m] of maps) for (const p of m.pois ?? []) {
   p.mobs.forEach(x => ref(f, 'mob', x)); image(f, p.image);

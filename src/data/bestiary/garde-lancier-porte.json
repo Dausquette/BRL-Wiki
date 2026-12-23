@@ -3,16 +3,16 @@
   "gameId": "Enemy_GuardLanceGate",
   "name": "Lancier de la grande porte",
   "status": "ready",
-  "rank": "normal",
+  "rank": "elite",
   "tier": 3,
   "worlds": [
     1
   ],
   "family": "Gardes du comte",
-  "tagline": "La garde royale : un lancier plus grand, plus rapide et bien plus brutal.",
+  "tagline": "La garde royale : un lancier élite, plus grand, plus rapide et bien plus brutal.",
   "description": [
     "Deux de ces gardes royaux tiennent la grande porte de la ville du comte, de part et d'autre, face à l'escalier. Calmes, ils ne quittent pas leur poste ; après un combat, ils y reviennent.",
-    "C'est un [[mob:garde-lancier]] en bien pire : ses coups font deux fois plus mal, partent plus vite, couvrent une zone plus large, et il est plus grand que les autres gardes."
+    "C'est la version élite du [[mob:garde-lancier]] : deux fois plus de vie, des coups deux fois plus forts, plus rapides et sur une zone plus large. Il est aussi plus grand que les autres gardes."
   ],
   "model": "garde-lancier",
   "states": [],
@@ -54,5 +54,15 @@
   ],
   "places": [
     "monde-1.ville-du-comte"
+  ],
+  "forms": [
+    {
+      "id": "garde-lancier",
+      "label": "Ordinaire"
+    },
+    {
+      "id": "garde-lancier-porte",
+      "label": "Élite"
+    }
   ]
 }

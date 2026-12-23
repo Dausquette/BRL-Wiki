@@ -87,7 +87,7 @@
       "text": "Son petit coffre donne une poussière d'elfe à chaque joueur, mais attire une [[mob:goule-soigneuse]]."
     }
   ],
-  "cycle": "Un jour complet dure 12 minutes et la partie commence à 9 h ; la pluie tombe au hasard et un cadran solaire montre l'heure. La nuit, la Marque attire des groupes de [[mob:fantome|fantômes]] autour de chaque héros resté dehors, d'abord après 15 secondes puis toutes les 20 secondes, avec de temps en temps un [[mob:esprit-elite]]. Vaincre tout un groupe offre 90 secondes de répit. La zone sûre et les lieux intérieurs mettent à l'abri, et le jour brûle les fantômes restants.",
+  "cycle": "Un jour complet dure 12 minutes et la partie commence à 9 h ; la pluie tombe au hasard et un cadran solaire montre l'heure. La nuit, la Marque attire des groupes de [[mob:fantome|fantômes]] autour de chaque héros resté dehors, d'abord après 15 secondes puis toutes les 20 secondes. Vaincre tout un groupe offre 90 secondes de répit. La zone sûre et les lieux intérieurs mettent à l'abri, et le jour brûle les fantômes restants.",
   "pois": [
     {
       "id": "zone-sure",
@@ -276,7 +276,7 @@
         "garde-lancier",
         "garde-epee",
         "garde-arbaletrier",
-        "lourd",
+        "moine-oublie",
         "troll-hachette",
         "goule-volante"
       ],
@@ -296,7 +296,7 @@
         },
         {
           "title": "La porte du château",
-          "text": "Elle est tenue par un lourd élite et deux autres ennemis, en attendant un vrai gardien. Elle s'ouvre quand ils sont vaincus et que le groupe est réuni."
+          "text": "Elle est tenue par un [[mob:moine-oublie|moine oublié]] élite et deux autres ennemis, en attendant un vrai gardien. Elle s'ouvre quand ils sont vaincus et que le groupe est réuni."
         }
       ],
       "plan": "ville"
@@ -325,7 +325,7 @@
         "troll-cailloux",
         "mort-vivant-archer",
         "goule-volante",
-        "lourd",
+        "moine-oublie",
         "garde-epee",
         "garde-arbaletrier",
         "garde-lancier",
@@ -387,7 +387,7 @@
         "troll-fourche",
         "troll-cailloux",
         "goule-volante",
-        "lourd"
+        "moine-oublie"
       ],
       "notes": [
         "La composition des vagues dépend de la difficulté.",
@@ -415,10 +415,10 @@
         "troll-fourche",
         "goule-volante",
         "mort-vivant-archer",
-        "lourd"
+        "moine-oublie"
       ],
       "notes": [
-        "Les tireurs arrivent à partir de la difficulté 2, le lourd à la difficulté 3."
+        "Les tireurs arrivent à partir de la difficulté 2, le moine oublié à la difficulté 3."
       ]
     },
     {
@@ -435,17 +435,15 @@
         "Prendre la torche au brasier.",
         "Repousser les esprits à coups de torche (sans dégâts).",
         "Maintenir la touche Interagir 4 secondes pour allumer chaque bûcher.",
-        "Vaincre l'esprit élite s'il sort, puis ouvrir le coffre."
+        "Ouvrir le coffre."
       ],
       "reward": "Un coffre de butin. Son contenu (or, expérience, reliques) est encore à venir.",
       "mobs": [
-        "fantome",
-        "esprit-elite"
+        "fantome"
       ],
       "notes": [
         "Un coup reçu pendant l'allumage fait lâcher la torche ; elle s'éteint 5 secondes plus tard si personne ne la ramasse.",
-        "La fosse embrasée brûle quiconque y entre.",
-        "L'esprit élite sort aux difficultés 1 et 2 seulement."
+        "La fosse embrasée brûle quiconque y entre."
       ]
     },
     {
@@ -469,7 +467,7 @@
         "troll-fourche",
         "mort-vivant-archer",
         "goule-volante",
-        "lourd"
+        "moine-oublie"
       ],
       "notes": [
         "C'est un lieu intérieur : on y entre et on en sort quand on veut, et aucun fantôme de la nuit n'y apparaît.",
@@ -494,7 +492,6 @@
       ],
       "reward": "Un coffre de butin. Son contenu (or, expérience, reliques) est encore à venir. Ce repaire compte aussi comme un apôtre vaincu pour la suite de la partie.",
       "mobs": [
-        "apotre-repaire",
         "troll-hachette",
         "troll-fourche",
         "mort-vivant-archer",
@@ -502,7 +499,8 @@
       ],
       "notes": [
         "Sa vraie forme est un élite massif avec toute sa vie.",
-        "À sa mort, les fidèles restants s'enfuient."
+        "À sa mort, les fidèles restants s'enfuient.",
+        "L'apôtre du repaire rejoindra le monde 2 : ce lieu sera revu."
       ]
     },
     {
@@ -528,7 +526,7 @@
         "troll-fourche",
         "mort-vivant-archer",
         "goule-volante",
-        "lourd"
+        "moine-oublie"
       ],
       "notes": [
         "Chaque charrette a 400 points de vie."
@@ -600,7 +598,7 @@
         "troll-hachette",
         "troll-fourche",
         "mort-vivant-archer",
-        "lourd"
+        "moine-oublie"
       ],
       "notes": [
         "Le feu garde son avancée quand la torche tombe.",
@@ -627,7 +625,7 @@
         "troll-hachette",
         "troll-fourche",
         "mort-vivant-archer",
-        "lourd",
+        "moine-oublie",
         "fantome",
         "goule-volante"
       ],
@@ -651,13 +649,12 @@
         "Bienveillants : rester à proximité pour recevoir leur bénédiction."
       ],
       "reward": "Elfes bienveillants : soin complet, puis Attaque et Puissance +20 % et vitesse +15 % pendant 60 secondes.",
-      "mobs": [
-        "elfe-hostile"
-      ],
+      "mobs": [],
       "notes": [
         "Une chance sur deux d'être hostiles.",
         "Leurs éblouissements ralentissent et voilent l'écran ; une esquive ou un mur en protège.",
-        "Pas de coffre."
+        "Pas de coffre.",
+        "Les elfes hostiles rejoindront le monde 2 : ce lieu sera revu."
       ]
     },
     {

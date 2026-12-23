@@ -9,9 +9,10 @@ import { GAME_STATS } from '../lib/format';
 import { setQuery, useRoute } from '../lib/router';
 import type { Mob } from '../lib/types';
 
-const RANKS = [
+const RANKS: { id: string; label: string; ranks: string[]; note?: string }[] = [
   { id: 'boss', label: 'Boss et mini-boss', ranks: ['boss', 'miniboss'] }, { id: 'apotre', label: 'Apôtres', ranks: ['apostle'] },
-  { id: 'ennemi', label: 'Ennemis', ranks: ['normal', 'elite'] }, { id: 'animal', label: 'Animaux', ranks: ['animal'] },
+  { id: 'elite', label: 'Élites', ranks: ['elite'], note: "Des ennemis renforcés. Dans l'Arène, les élites sont déjà dans les vagues. En Aventure, ils auront une chance d'apparaître ou seront prévus dans certaines vagues : c'est à venir." },
+  { id: 'ennemi', label: 'Ennemis', ranks: ['normal'] }, { id: 'invocation', label: 'Invocations', ranks: ['summon'], note: "Appelés au combat par un boss ou un lanceur de sorts. Certains se croisent aussi seuls." }, { id: 'animal', label: 'Animaux', ranks: ['animal'] },
 ];
 
 export function Bestiary({ path }: { path: string[] }) {
@@ -40,6 +41,7 @@ function MobList() {
       {groups.length ? groups.map(g => (
         <section key={g.id} className="block">
           <h2>{g.label}</h2>
+          {g.note && <p className="aside">{g.note}</p>}
           <ul className="gallery">{g.list.map(m => <li key={m.id}><MobCard mob={m} /></li>)}</ul>
         </section>
       )) : <p className="aside">Aucune créature de cette famille à ce rang. <button type="button" className="linklike" onClick={() => { setQuery('famille', null); }}>Voir toutes les familles</button></p>}
@@ -76,6 +78,7 @@ function MobSheet({ mob, focus }: { mob: Mob; focus?: string }) {
           <h1>{mob.name}</h1>
           <p className="lead">{mob.tagline}</p>
           {mob.description.map((t, i) => <p key={i}><Rich text={t} /></p>)}
+          {mob.summonedBy && <p>Invoqué par : {mob.summonedBy.map((k, i) => <span key={k}>{i > 0 && ', '}<EntryLink to={k} /></span>)}.</p>}
           {mob.gameId && gameStats[mob.gameId] && <MobStats mob={mob} />}
           {mob.states.length > 0 && <><h2>États infligés</h2><StateChips ids={mob.states} /></>}
         </div>
@@ -118,8 +121,8 @@ function MobSheet({ mob, focus }: { mob: Mob; focus?: string }) {
 /** Stats du jeu, recalculées pour le nombre de joueurs et pour la version élite. */
 function MobStats({ mob }: { mob: Mob }) {
   const [players, setPlayers] = useState('1'), [elite, setElite] = useState(false);
-  const always = mob.rank === 'elite', canElite = mob.rank === 'normal';
-  const mult = always ? elites.Spirit : canElite && elite ? elites.Default : null;
+  const canElite = mob.rank === 'summon' || (mob.rank === 'normal' && !mob.forms);
+  const mult = canElite && elite ? elites.Default : null;
   const animal = mob.rank === 'animal';
   const value = (k: string, v: number) => k === 'MaxHealth' ? v * (mult?.HealthMultiplier ?? 1) * (animal ? 1 : coop[players].HealthMultiplier) : k === 'MaxWalkSpeed' ? v * (mult?.SpeedMultiplier ?? 1) : v;
   return <>

@@ -3,7 +3,7 @@
   "gameId": "Enemy_Boar",
   "name": "Sanglier",
   "status": "ready",
-  "rank": "normal",
+  "rank": "summon",
   "tier": 3,
   "worlds": [
     1
@@ -57,5 +57,8 @@
   ],
   "places": [
     "monde-1.ile-de-bayrout"
+  ],
+  "summonedBy": [
+    "mob:sir-bayrou"
   ]
 }

@@ -85,5 +85,15 @@
   "related": [
     "mob:apotre-mante",
     "mob:egorgeur"
+  ],
+  "places": [
+    "monde-1.ville-du-comte",
+    "monde-1.chateau-du-comte",
+    "monde-1.village-de-survivants",
+    "monde-1.groupe-de-brigands",
+    "monde-1.tour-de-garde",
+    "monde-1.convoi-attaque",
+    "monde-1.bucher-des-heretiques",
+    "monde-1.elfes-captifs"
   ]
 }

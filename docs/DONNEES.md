@@ -65,7 +65,7 @@ Les liens de retour (« Infligé par… ») sont calculés seuls.
 ```
 
 - `gameId` : ligne de `CombatStats.csv`. La vie, l'armure et la vitesse s'affichent seules : **ne jamais les recopier**. Sans ligne dans la table, on omet `gameId`.
-- `rank` : `animal`, `normal`, `elite`, `apostle`, `miniboss`, `boss`.
+- `rank` : `animal`, `normal`, `summon` (invocation, avec `summonedBy` : `["mob:sir-bayrou"]`), `elite` (déjà renforcé : ses stats du jeu sont affichées telles quelles), `apostle`, `miniboss`, `boss`.
 - `kind` : `melee`, `ranged`, `zone`, `dash`, `summon`, `support`, `passive`.
 - `parry` : `stun` (parade étourdissante), `deflect` (coup dévié), `unparryable`, ou absent si la question ne se pose pas.
 - `sources` : `<Table>/<Ligne>` des CSV du jeu. Dégâts, préparation, récupération, recharge et portée s'affichent seuls.

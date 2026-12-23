@@ -1,5 +1,6 @@
 // Recopie les chiffres des tables du jeu (CSV) dans src/data/generated/. Lecture seule côté jeu.
 // Usage : npm run sync -- "C:/chemin/vers/le/depot/du/jeu"   (ou variable BRL_GAME_DIR)
+// Un 2e argument change le dossier de sortie (pour comparer sans toucher au site).
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -71,7 +72,7 @@ const floors = Object.entries(table('ArenaTower')).map(([id, r], i) => ({
 }));
 const arena = { floors, tiers: Object.fromEntries(Object.entries(arenaEnemies).map(([id, r]) => [id, r.Tier])) };
 
-const out = join(root, 'src/data/generated'); mkdirSync(out, { recursive: true });
+const out = process.argv[3] ? resolve(process.argv[3]) : join(root, 'src/data/generated'); mkdirSync(out, { recursive: true });
 const save = (n, d) => { writeFileSync(join(out, n), JSON.stringify(d, null, 1) + '\n'); console.log(`${n} : ${Object.keys(d).length} entrées`); };
 save('game-stats.json', stats); save('hero-stats.json', heroStats); save('stat-caps.json', caps); save('game-moves.json', moves); save('arena-tower.json', arena);
 save('elites.json', table('Elites')); save('coop-scaling.json', table('PlayerScaling')); save('weapon-upgrades.json', table('WeaponUpgrades')); save('consumables.json', table('Consumables'));

@@ -3,7 +3,7 @@
     "id": "att",
     "name": "Attaque",
     "family": "Attaque et dégâts",
-    "base": "10",
+    "base": "8",
     "bounds": "−50 à 300 ; 400 avec tous les bonus",
     "summary": "Force des coups d'épée et de l'arbalète.",
     "formula": [
@@ -11,7 +11,7 @@
       "Dégâts d'un coup = base du coup + arrondi supérieur(Attaque effective × part du coup × charge × sweet spot).",
       "Puis le critique, puis l'armure de la cible.",
       "Parts : léger 0,85 / 0,7 / 0,7 / 1,5 ; lourd 2 ; ruée légère 1,35 ; tourbillon 1,5 ; ruée lourde 1,75 ; carreau 0,5.",
-      "Exemple : coup lourd au sweet spot, Attaque 10 : 25 + 10 × 2 × 1,5 × 1,5 = 70."
+      "Exemple : coup lourd au sweet spot, Attaque 8 : 25 + 8 × 2 × 1,5 × 1,5 = 61."
     ]
   },
   {
@@ -156,11 +156,11 @@
     "id": "hp",
     "name": "PV max",
     "family": "Vie et défense",
-    "base": "150",
+    "base": "110",
     "bounds": "1 à 5 000",
     "summary": "Vie maximale.",
     "formula": [
-      "PV = (150 + points fixes) × (1 + %).",
+      "PV = (vie du héros + points fixes) × (1 + %).",
       "Chaque tranche de 25 PV donne aussi 2,5 % de Résistance aux effets."
     ]
   },
@@ -168,7 +168,7 @@
     "id": "armor",
     "name": "Armure",
     "family": "Vie et défense",
-    "base": "10",
+    "base": "5",
     "bounds": "−100 à 400",
     "summary": "Réduit tous les dégâts reçus, sauf le Saignement.",
     "formula": [
@@ -522,7 +522,7 @@
     "id": "rip",
     "name": "Riposte",
     "family": "Sort de parade",
-    "base": "+10 % pendant 5 s",
+    "base": "0 %",
     "bounds": "0 à 50 %, 1 à 15 s",
     "summary": "Bonus d'Attaque et de Puissance après une parade.",
     "formula": [

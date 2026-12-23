@@ -79,7 +79,7 @@
       "sources": ["Parries/Guts_Parry"],
       "description": "Pressée juste avant, pendant ou juste après l'impact, elle annule le coup et [[state:etourdissement|étourdit]] l'attaquant ou dévie son attaque.",
       "details": [
-        "Réussie, elle rend Guts invulnérable un court instant et lui donne la [[stat:rip|riposte]] : +10 % d'[[stat:att|Attaque]] et de [[stat:pow|Puissance]]. À terme, ce sera un bonus de son arbre.",
+        "Réussie, elle rend Guts invulnérable un court instant. La [[stat:rip|riposte]] (+10 % d'[[stat:att|Attaque]] et de [[stat:pow|Puissance]]) sera un bonus de son arbre, pas encore en jeu.",
         "Ratée, elle le bloque un instant et passe en recharge. Réussie, elle n'a pas de recharge.",
         "Plusieurs coups parés d'une même série allongent l'étourdissement."
       ],
@@ -126,7 +126,7 @@
   "gameplay": [
     { "title": "Visez le sweet spot", "text": "Coup léger chargé, coup lourd, tourbillon et canon se relâchent dans le vert de la jauge : dégâts accrus et un peu de rage en plus." },
     { "title": "Annulez à tout moment", "text": "L'esquive et la parade coupent n'importe quelle attaque. Coupée avant l'impact, elle ne frappe pas, sauf le quatrième coup chargé relâché après la ligne jaune, qui part aussitôt." },
-    { "title": "Parez pour riposter", "text": "Une parade réussie ouvre la riposte et permet d'enchaîner les parades sans recharge." },
+    { "title": "Parez pour riposter", "text": "Une parade réussie laisse l'attaquant à découvert et permet d'enchaîner les parades sans recharge." },
     { "title": "Épée en main", "text": "L'épée sortie le ralentit de 13 %. Elle retourne seule dans son dos après 3 secondes sans servir." },
     { "title": "Blessé, mais dangereux", "text": "Son passif le renforce à mesure que sa vie baisse." },
     { "title": "Que faire de la rage", "text": "La dépenser en Courage pour protéger le groupe, ou la garder pleine pour la Frénésie." }

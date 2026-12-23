@@ -148,7 +148,7 @@
           "id": "ten",
           "name": "Ténacité",
           "summary": "Affaiblit la force des effets subis, comme un ralentissement.",
-          "guts": "5 %",
+          "guts": "0 %",
           "serpico": "0 %",
           "bounds": "50 % au plus",
           "formula": [
@@ -166,7 +166,7 @@
           "format": "pct",
           "formula": [
             "Durée subie = durée × (1 − résistance).",
-            "Le héros a 5 % de base, plus 2,5 % par tranche complète de 25 de vie (50 % au plus par la vie)."
+            "Guts a 10 % de base et Serpico 5 %, plus 2,5 % par tranche complète de 25 de vie (50 % au plus par la vie)."
           ]
         },
         {
@@ -353,7 +353,7 @@
           "serpico": "3 % de la vie max",
           "bounds": "0 à 20 %",
           "formula": [
-            "4,5 points de vie pour Guts, 3,6 pour Serpico."
+            "3,3 points de vie pour Guts, 3,6 pour Serpico."
           ]
         },
         {
@@ -390,7 +390,7 @@
           "formula": [
             "Dure 5 s. Une nouvelle parade relance le compte.",
             "S'ajoute aux autres % de l'Attaque et de la Puissance.",
-            "Ce sera le premier bonus d'une des deux voies principales de la parade, dans l'[[node:guts.sort-de-parade|arbre de compétences]]. Aujourd'hui, toute parade réussie la donne encore."
+            "Ce sera le premier bonus d'une des deux voies principales de la parade, dans l'[[node:guts.sort-de-parade|arbre de compétences]]. Guts ne l'a donc plus d'origine. Serpico l'a encore, en attendant."
           ],
           "status": "wip"
         },
@@ -573,7 +573,7 @@
           "guts": "0,2 % de la vie max par point de rage",
           "bounds": "20 % de la vie max au plus",
           "formula": [
-            "Avec 100 de rage : 30 points de bouclier pour Guts, pendant 5 s.",
+            "Avec 100 de rage : 22 points de bouclier pour Guts, pendant 5 s.",
             "L'armure réduit les dégâts avant le bouclier."
           ]
         },
@@ -720,7 +720,7 @@
         "text": "La cible retient une part des dégâts selon son armure."
       }
     ],
-    "example": "Coup lourd de Guts au sweet spot, avec 10 d'Attaque : 25 + 10 × 2 × 1,5 (charge) × 1,5 (sweet spot) = 70 dégâts. Contre 100 d'armure : 35."
+    "example": "Coup lourd de Guts au sweet spot, avec 8 d'Attaque : 25 + 8 × 2 × 1,5 (charge) × 1,5 (sweet spot) = 61 dégâts. Contre 100 d'armure : 31."
   },
   "timing": {
     "lead": "Le jeu compte en images : 60 images font une seconde, donc une image dure 1/60 s.",

@@ -1,10 +1,10 @@
 {
  "Guts": {
-  "MaxHealth": 150,
-  "Armor": 10,
+  "MaxHealth": 110,
+  "Armor": 5,
   "MaxWalkSpeed": 600,
-  "EffectResistance": 0.05,
-  "Attack": 10,
+  "EffectResistance": 0.1,
+  "Attack": 8,
   "Power": 3,
   "CritChance": 0.01,
   "CritDamage": 1.5,
@@ -14,7 +14,7 @@
   "SweetSpotWindowFrames": 5,
   "SweetSpotMultiplier": 1.5,
   "LowHealthDamageBonus": 0.5,
-  "RiposteBonus": 0.1
+  "RiposteBonus": 0
  },
  "TrainingDummy": {
   "MaxHealth": 500,

@@ -1,10 +1,14 @@
 // Charge toutes les données et construit le registre des entrées (recherche, liens croisés, liens de retour).
-import type { Blessing, CompanionInfo, Entry, EntryType, Floor, GameMap, Hero, Item, Mob, MoveRow, Stat, State, TreeNode, UpcomingHero } from './types';
+import type { Blessing, CompanionInfo, DataInfo, DataStat, Entry, EntryType, Floor, GameMap, Hero, Item, Mob, MoveRow, Stat, State, TreeNode, UpcomingHero } from './types';
 import itemsJson from '../data/items.json';
 import blessingsJson from '../data/blessings.json';
 import companionsJson from '../data/companions.json';
 import statesJson from '../data/states.json';
 import statsJson from '../data/stats.json';
+import dataJson from '../data/data.json';
+import heroStatsJson from '../data/generated/hero-stats.json';
+import capsJson from '../data/generated/stat-caps.json';
+import { num } from './format';
 import upcomingJson from '../data/heroes/a-venir.json';
 import moveLabels from '../data/move-labels.json';
 import gameStatsJson from '../data/generated/game-stats.json';
@@ -34,7 +38,28 @@ export const blessings = blessingsJson as unknown as Blessing[];
 export const companionInfo = companionsJson as unknown as CompanionInfo;
 export const companions = companionInfo.companions;
 export const states = statesJson as unknown as State[];
-export const stats = statsJson as unknown as Stat[];
+export const dataInfo = dataJson as unknown as DataInfo;
+
+// Onglet Data : les valeurs viennent des tables du jeu (key, cap), sauf celles écrites à la main dans data.json.
+const heroStats = heroStatsJson as unknown as Record<string, Record<string, number>>, caps = capsJson as unknown as Record<string, (number | null)[]>;
+/** Durée en images et en secondes : « 5 images (0,08 s) ». */
+export const frames = (v: number) => `${num(v)} images (${num(v / 60)} s)`;
+const FORMAT: Record<string, (v: number) => string> = {
+  num: v => num(v), pct: v => `${num(v * 100, 1)} %`, plus: v => `+${num(v * 100, 1)} %`, mult: v => `×${num(v)}`, frames, sec: v => `${num(v)} s`,
+  speed: v => `${num(v / 100, 1)} m/s`, metre: v => `${num(v / 100, 1)} m`, deg: v => `${num(v)}°`,
+};
+const UNIT: Record<string, (v: number) => string> = { frames: v => `${num(v)} images`, plus: v => FORMAT.pct(v) };
+const show = (s: DataStat, hero: string) => (s.key ? FORMAT[s.format!](heroStats[hero][s.key]) : '');
+const limits = (s: DataStat) => {
+  const f = UNIT[s.format!] ?? FORMAT[s.format!], [min, max] = caps[s.cap ?? ''] ?? [];
+  return min != null && max != null ? `${f(min).replace(/ (?:images|s|m|m\/s|%)$/, '')} à ${f(max)}`.replace('-', '−') : max != null ? `${f(max)} au plus` : '';
+};
+const known = new Map((statsJson as unknown as Stat[]).map(s => [s.id, s]));
+for (const f of dataInfo.families) for (const s of f.stats) known.set(s.id, {
+  id: s.id, name: s.name, family: f.name, summary: s.summary, formula: s.formula ?? known.get(s.id)?.formula ?? [], status: s.status,
+  base: s.guts ?? show(s, 'Guts'), serpico: f.only || f.shared ? undefined : s.serpico ?? show(s, 'Serpico'), bounds: s.bounds ?? (limits(s) || (known.get(s.id)?.bounds ?? '')),
+});
+export const stats = [...known.values()];
 export const trees: Record<string, TreeNode[]> = Object.fromEntries(
   Object.entries(treeFiles).map(([file, nodes]) => [file.split('/').pop()!.replace('.json', ''), nodes as TreeNode[]]),
 );
@@ -61,21 +86,21 @@ export const KIND_LABEL: Record<string, string> = {
   unique: 'Unique', malin: 'Malin', mythique: 'Mythique', partage: 'Partagé', consommable: 'Consommable', aventure: 'Aventure',
 };
 export const RANK_LABEL: Record<string, string> = {
-  boss: 'Boss', miniboss: 'Mini-boss', apostle: 'Apôtre', elite: 'Élite', summon: 'Invocation', normal: 'Ennemi', animal: 'Animal',
+  boss: 'Boss', miniboss: 'Mini-boss', apostle: 'Apôtre', summon: 'Invocation', normal: 'Ennemi', animal: 'Animal',
 };
 export const TYPE_LABEL: Record<EntryType, string> = {
   hero: 'Héros', spell: 'Sort', state: 'État', stat: 'Stat', item: 'Objet', bless: 'Bénédiction', node: "Nœud d'arbre",
-  map: 'Map', poi: "Point d'intérêt", floor: "Étage de l'arène", mob: 'Créature', move: 'Coup de créature', companion: 'Compagnon',
+  map: 'Map', poi: "Point d'intérêt", floor: "Étage de l'arène", mob: 'Créature', move: 'Coup de créature', companion: 'Compagnon', term: 'Glossaire',
 };
 export const STATUS_LABEL = { ready: 'Prêt', wip: 'En cours', draft: 'Brouillon', soon: 'À venir' } as const;
 
 const STAT_ICON: Record<string, string> = {
-  'Attaque et dégâts': 'epee', 'Survie': 'coeur', 'Déplacement et recharges': 'sort-d-esquive', 'Sweet spot': 'cible', 'Passif': 'passif',
+  'Attaque et dégâts': 'epee', 'Vie et défense': 'coeur', 'Déplacement et recharges': 'sort-d-esquive', 'Sweet spot': 'cible', 'Passif': 'passif',
   'Coup léger': 'coup-leger', 'Coup lourd': 'coup-lourd', 'Sort projectile': 'sort-projectile', 'Sort de contrôle': 'sort-de-controle',
   'Sort de parade': 'sort-de-parade', "Sort d'esquive": 'sort-d-esquive', 'Sort soutien': 'sort-soutien', 'Sort ultimate': 'sort-ultimate',
   'Fatigue des ennemis': 'epuisement', 'Or et tirage': 'or',
 };
-export const statIcon = (s: Stat) => STAT_ICON[s.family] ?? 'epee';
+export const statIcon = (s: Stat) => dataInfo.families.find(f => f.name === s.family)?.icon ?? STAT_ICON[s.family] ?? 'epee';
 export const itemIcon = (i: Item) => i.states?.[0] ?? i.spells?.[0] ?? i.kind;
 
 /** Retire les crochets d'un texte à liens croisés. */
@@ -87,6 +112,7 @@ const join = (...parts: (string | string[] | undefined)[]) => parts.flat().filte
 
 for (const s of states) add('state', s.id, { name: s.name, subtitle: s.kind === 'etat' ? 'État' : 'Entrave', status: s.status, href: `?voir=state:${s.id}`, text: join(s.summary, s.rules), icon: s.id, color: s.color });
 for (const s of stats) add('stat', s.id, { name: s.name, subtitle: `Stat, ${s.family.toLowerCase()}`, href: `?voir=stat:${s.id}`, text: join(s.summary, s.formula), icon: statIcon(s) });
+for (const [part, list] of [['glossaire', dataInfo.words], ['combat', dataInfo.timing.terms]] as const) for (const t of list) add('term', t.id, { name: t.name, subtitle: part === 'combat' ? 'Temps de combat' : 'Glossaire', href: `#/data/${part}/${t.id}`, text: t.text, icon: 'carte' });
 for (const h of heroes) {
   add('hero', h.id, { name: h.name, subtitle: h.title, status: h.status, href: `#/heros/${h.id}`, text: join(h.role, h.era, h.tagline, h.description), icon: 'heros', image: thumbOf(h) });
   for (const s of h.spells) add('spell', `${h.id}.${s.id}`, { name: s.name, subtitle: `${h.name}, ${s.slot.toLowerCase()}`, status: s.status, href: `#/heros/${h.id}/${s.id}`, text: join(s.slot, s.description, s.details, s.kana?.meaning), icon: s.icon });
@@ -102,7 +128,7 @@ for (const m of maps) {
 }
 for (const f of tower.floors) add('floor', `arene.${f.id}`, { name: f.number ? `Étage ${f.number} : ${f.title}` : f.title, subtitle: "La tour de l'arène", href: `#/maps/arene/${f.id}`, text: '', icon: 'tour' });
 for (const m of mobs) {
-  add('mob', m.id, { name: m.name, subtitle: `${RANK_LABEL[m.rank]}${m.tier ? `, tier ${m.tier}` : ''}`, status: m.status, href: `#/bestiaire/${m.id}`, text: join(m.family, m.tagline, m.description, m.tips), icon: 'crane', image: thumbOf(m) });
+  add('mob', m.id, { name: m.name, subtitle: `${RANK_LABEL[m.rank]}${m.eliteOf ? ', version élite' : ''}${m.tier ? `, tier ${m.tier}` : ''}`, status: m.status, href: `#/bestiaire/${m.id}`, text: join(m.family, m.tagline, m.description, m.tips), icon: 'crane', image: thumbOf(m) });
   for (const v of m.moves) add('move', `${m.id}.${v.id}`, { name: v.name, subtitle: `Coup de ${m.name}`, status: m.status, href: `#/bestiaire/${m.id}/${v.id}`, text: v.description, icon: `kind-${v.kind ?? 'melee'}` });
 }
 for (const e of registry.values()) e.text = plain(e.text);

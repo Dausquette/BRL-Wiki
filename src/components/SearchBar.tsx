@@ -7,7 +7,7 @@ import { Icon } from './Icon';
 import { StatusTag, Thumb } from './ui';
 
 const FILTERS: { label: string; types: EntryType[] }[] = [
-  { label: 'Héros', types: ['hero'] }, { label: 'Sorts', types: ['spell'] }, { label: 'Stats', types: ['stat'] }, { label: 'États', types: ['state'] },
+  { label: 'Héros', types: ['hero'] }, { label: 'Sorts', types: ['spell'] }, { label: 'Stats', types: ['stat'] }, { label: 'États', types: ['state'] }, { label: 'Glossaire', types: ['term'] },
   { label: 'Objets', types: ['item'] }, { label: 'Bénédictions', types: ['bless'] }, { label: 'Compagnons', types: ['companion'] }, { label: 'Arbre', types: ['node'] },
   { label: 'Maps et lieux', types: ['map', 'poi', 'floor'] }, { label: 'Créatures', types: ['mob', 'move'] },
 ];

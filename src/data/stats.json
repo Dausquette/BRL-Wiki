@@ -155,7 +155,7 @@
   {
     "id": "hp",
     "name": "PV max",
-    "family": "Survie",
+    "family": "Vie et défense",
     "base": "150",
     "bounds": "1 à 5 000",
     "summary": "Vie maximale.",
@@ -167,7 +167,7 @@
   {
     "id": "armor",
     "name": "Armure",
-    "family": "Survie",
+    "family": "Vie et défense",
     "base": "10",
     "bounds": "−100 à 400",
     "summary": "Réduit tous les dégâts reçus, sauf le Saignement.",
@@ -180,7 +180,7 @@
   {
     "id": "res",
     "name": "Résistance aux effets",
-    "family": "Survie",
+    "family": "Vie et défense",
     "base": "5 %",
     "bounds": "0 à 90 %",
     "summary": "Raccourcit les états et entraves subis.",
@@ -192,7 +192,7 @@
   {
     "id": "ten",
     "name": "Ténacité",
-    "family": "Survie",
+    "family": "Vie et défense",
     "base": "vient de l'armure",
     "bounds": "50 % au plus",
     "summary": "Affaiblit les états et ralentissements subis (la force, pas la durée).",
@@ -203,7 +203,7 @@
   {
     "id": "dr",
     "name": "Réduction des dégâts (hors armure)",
-    "family": "Survie",
+    "family": "Vie et défense",
     "base": "0 %",
     "bounds": "à fixer",
     "summary": "Réduction en plus de l'armure.",
@@ -214,7 +214,7 @@
   {
     "id": "ls",
     "name": "Vol de vie",
-    "family": "Survie",
+    "family": "Vie et défense",
     "base": "0 %",
     "bounds": "sous condition",
     "summary": "Rend une part des dégâts infligés.",
@@ -225,7 +225,7 @@
   {
     "id": "heal",
     "name": "Efficacité des soins",
-    "family": "Survie",
+    "family": "Vie et défense",
     "base": "×1",
     "bounds": "à fixer",
     "summary": "Renforce tous les soins reçus.",
@@ -236,7 +236,7 @@
   {
     "id": "shield",
     "name": "Puissance et durée des boucliers",
-    "family": "Survie",
+    "family": "Vie et défense",
     "base": "×1",
     "bounds": "à fixer",
     "summary": "Renforce les boucliers donnés et reçus.",
@@ -247,7 +247,7 @@
   {
     "id": "bufd",
     "name": "Durée des buffs",
-    "family": "Survie",
+    "family": "Vie et défense",
     "base": "×1",
     "bounds": "à fixer",
     "summary": "Allonge les bonus qu'on se donne ou qu'un allié nous donne : bouclier, stat…",
@@ -258,7 +258,7 @@
   {
     "id": "iframe",
     "name": "Invulnérabilité après un coup reçu",
-    "family": "Survie",
+    "family": "Vie et défense",
     "base": "10 images",
     "bounds": "0 à 60 images",
     "summary": "Court répit après un coup encaissé.",
@@ -269,7 +269,7 @@
   {
     "id": "dust",
     "name": "Soin de la poussière de fée",
-    "family": "Survie",
+    "family": "Vie et défense",
     "base": "30 % des PV",
     "bounds": "0 à 100 %",
     "summary": "Poussière gagnée à chaque étage.",

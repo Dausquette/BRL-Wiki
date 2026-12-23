@@ -36,6 +36,10 @@ const HERO = new Set(['Guts', 'Serpico', 'Casca', 'Schierke']);
 const stats = Object.fromEntries(Object.entries(table('CombatStats')).map(([id, r]) =>
   [id, Object.fromEntries((HERO.has(id) ? KEEP : KEEP.slice(0, 4)).filter(k => typeof r[k] === 'number').map(k => [k, r[k]]))]));
 
+// ---- Onglet Data : stats complètes des héros jouables et limites
+const heroStats = Object.fromEntries(Object.entries(table('CombatStats')).filter(([id]) => ['Guts', 'Serpico'].includes(id)).map(([id, r]) => [id, Object.fromEntries(Object.entries(r).filter(([, v]) => typeof v === 'number'))]));
+const caps = Object.fromEntries(Object.entries(table('StatCaps')).map(([id, r]) => [id, [r.Min, r.Max].map(v => (typeof v === 'number' ? v : null))]));
+
 // ---- Coups : un même jeu de champs, quelle que soit la table
 const TABLES = ['MeleeAttacks', 'RangedAttacks', 'ConeAttacks', 'ApostleMoves', 'MobSpells', 'NecromancerSpells', 'AvortonSpells', 'BaronSerpentSpells', 'BayrouApostleSpells', 'CobraSpells', 'GhoulHealSpells', 'GuardSpells', 'SlimeDashes', 'SlimyKisses', 'SpitBarrages', 'Dazzles', 'Rages', 'Courages', 'Parries', 'Dodges'];
 const FIELDS = {
@@ -43,7 +47,7 @@ const FIELDS = {
   StatRatio: 'ratio', DamageStat: 'ratioStat', MaxChargeMultiplier: 'maxCharge',
   WindupTime: 'windup', CastTime: 'windup', RecoveryTime: 'recovery', Cooldown: 'cooldown', FirstDelay: 'firstDelay',
   Range: 'range', TargetRange: 'range', GrabRange: 'range', Distance: 'distance', Radius: 'radius', Angle: 'angle', Duration: 'duration',
-  Charges: 'charges', ParryReaction: 'parry', PoisonDamagePerSecond: 'poison', PoisonDuration: 'poisonDuration', StunDuration: 'stun', SilenceDuration: 'silence',
+  Charges: 'charges', ParryReaction: 'parry', PoisonDamagePerSecond: 'poison', PoisonDuration: 'poisonDuration', StunDuration: 'stun', SilenceDuration: 'silence', TimeToImpactFrames: 'impactFrames',
 };
 const moves = {};
 for (const t of TABLES) for (const [id, r] of Object.entries(table(t))) {
@@ -69,5 +73,5 @@ const arena = { floors, tiers: Object.fromEntries(Object.entries(arenaEnemies).m
 
 const out = join(root, 'src/data/generated'); mkdirSync(out, { recursive: true });
 const save = (n, d) => { writeFileSync(join(out, n), JSON.stringify(d, null, 1) + '\n'); console.log(`${n} : ${Object.keys(d).length} entrées`); };
-save('game-stats.json', stats); save('game-moves.json', moves); save('arena-tower.json', arena);
+save('game-stats.json', stats); save('hero-stats.json', heroStats); save('stat-caps.json', caps); save('game-moves.json', moves); save('arena-tower.json', arena);
 save('elites.json', table('Elites')); save('coop-scaling.json', table('PlayerScaling')); save('weapon-upgrades.json', table('WeaponUpgrades')); save('consumables.json', table('Consumables'));

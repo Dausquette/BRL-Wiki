@@ -1,6 +1,6 @@
 # Wiki BRL
 
-Wiki statique du roguelite : héros, bonus et progression, maps, bestiaire, avec une recherche globale et des modèles 3D à faire tourner. React, Vite et three.js ; aucun serveur, prêt pour GitHub Pages (chemins relatifs, routes dans le `#`).
+Wiki statique du roguelite : héros, bonus et progression, maps, bestiaire, data (stats et glossaire), avec une recherche globale et des modèles 3D à faire tourner. React, Vite et three.js ; aucun serveur, prêt pour GitHub Pages (chemins relatifs, routes dans le `#`).
 
 Projet de fan non commercial, sans lien avec les ayants droit.
 

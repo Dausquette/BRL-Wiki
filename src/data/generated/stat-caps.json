@@ -1,0 +1,406 @@
+{
+ "Health": [
+  1,
+  5000
+ ],
+ "Attack": [
+  -50,
+  300
+ ],
+ "Power": [
+  -50,
+  400
+ ],
+ "EffectiveAttack": [
+  0,
+  400
+ ],
+ "EffectivePower": [
+  0,
+  400
+ ],
+ "Armor": [
+  -100,
+  400
+ ],
+ "ArmorReduction": [
+  null,
+  0.65
+ ],
+ "ArmorMalus": [
+  null,
+  1
+ ],
+ "ArmorEffect": [
+  null,
+  0.5
+ ],
+ "EffectResistance": [
+  0,
+  0.9
+ ],
+ "VulnerabilityArmorDrop": [
+  0,
+  100
+ ],
+ "VulnerabilityArmorDivisor": [
+  1,
+  5
+ ],
+ "VulnerabilityDuration": [
+  0,
+  5
+ ],
+ "AttackSpeed": [
+  0.75,
+  1.5
+ ],
+ "MoveSpeed": [
+  400,
+  1500
+ ],
+ "MoveSpeedMultiplier": [
+  null,
+  1.75
+ ],
+ "CritChance": [
+  0,
+  0.66
+ ],
+ "CritDamage": [
+  1.25,
+  3
+ ],
+ "Riposte": [
+  0,
+  0.5
+ ],
+ "RiposteDuration": [
+  1,
+  15
+ ],
+ "ParryStunDuration": [
+  0,
+  5
+ ],
+ "ParryWindowBeforeFrames": [
+  0,
+  15
+ ],
+ "ParryWindowAfterFrames": [
+  0,
+  15
+ ],
+ "DashComboWindowFrames": [
+  0,
+  30
+ ],
+ "SweetSpotWindowFrames": [
+  3,
+  7
+ ],
+ "SweetSpotMultiplier": [
+  1.25,
+  3
+ ],
+ "SweetSpotBonus": [
+  0,
+  1
+ ],
+ "SweetSpotBonusDuration": [
+  0,
+  30
+ ],
+ "SwordSize": [
+  1,
+  1.4
+ ],
+ "Range": [
+  0.66,
+  5
+ ],
+ "LowHealthDamageBonus": [
+  0,
+  1
+ ],
+ "CooldownReduction": [
+  0,
+  0.25
+ ],
+ "DodgeCooldown": [
+  0,
+  300
+ ],
+ "ParryCooldown": [
+  0,
+  300
+ ],
+ "Skill1Cooldown": [
+  0,
+  300
+ ],
+ "Skill2Cooldown": [
+  0,
+  300
+ ],
+ "UltimateCooldown": [
+  0,
+  300
+ ],
+ "CourageCooldown": [
+  0,
+  300
+ ],
+ "HeavyAttackCooldown": [
+  0,
+  300
+ ],
+ "CrossbowBolts": [
+  3,
+  10
+ ],
+ "CrossbowBoltReload": [
+  1,
+  60
+ ],
+ "Rage": [
+  0,
+  100
+ ],
+ "RageGain": [
+  0,
+  3
+ ],
+ "RageStrike": [
+  1.5,
+  3.5
+ ],
+ "RageDuration": [
+  3,
+  30
+ ],
+ "RageAttackBonus": [
+  0,
+  2
+ ],
+ "RageMoveSpeed": [
+  1,
+  1.75
+ ],
+ "RageAttackSpeed": [
+  1,
+  1.75
+ ],
+ "CourageMinRage": [
+  0,
+  100
+ ],
+ "CourageShieldPerRage": [
+  0,
+  0.01
+ ],
+ "CourageShieldMaxShare": [
+  0,
+  1
+ ],
+ "CourageShieldDuration": [
+  0.5,
+  15
+ ],
+ "CourageRadius": [
+  0,
+  1500
+ ],
+ "CourageSelfShare": [
+  0,
+  1
+ ],
+ "CourageAllyShare": [
+  0,
+  2
+ ],
+ "CourageAllyShieldDuration": [
+  0.5,
+  15
+ ],
+ "RageGainWhileRaging": [
+  0,
+  4
+ ],
+ "RageOnSweetSpot": [
+  0,
+  50
+ ],
+ "RageOnParry": [
+  0,
+  50
+ ],
+ "RageOnLightHitTaken": [
+  0,
+  50
+ ],
+ "RageOnHeavyHitTaken": [
+  0,
+  50
+ ],
+ "RageDecayDelay": [
+  0,
+  60
+ ],
+ "RageDecayAmount": [
+  0,
+  50
+ ],
+ "RageDecayInterval": [
+  0.05,
+  5
+ ],
+ "Gold": [
+  0,
+  1000000
+ ],
+ "MaxStamina": [
+  0,
+  500
+ ],
+ "StaminaRegenPerSecond": [
+  0,
+  200
+ ],
+ "StaminaRegenDelay": [
+  0,
+  10
+ ],
+ "FamiliarBond": [
+  0,
+  100
+ ],
+ "ParryAngle": [
+  0,
+  360
+ ],
+ "DodgeInvulnerableFrames": [
+  0,
+  60
+ ],
+ "HitInvulnerableFrames": [
+  0,
+  60
+ ],
+ "HitInvulnerableFromOrdinary": [
+  0,
+  1
+ ],
+ "HitInvulnerableFromElite": [
+  0,
+  1
+ ],
+ "HitInvulnerableFromMiniBoss": [
+  0,
+  1
+ ],
+ "HitInvulnerableFromApostle": [
+  0,
+  1
+ ],
+ "HitInvulnerableFromBoss": [
+  0,
+  1
+ ],
+ "HitInvulnerableFromUnparryable": [
+  0,
+  1
+ ],
+ "EffectResistanceFromHealth": [
+  0,
+  0.1
+ ],
+ "DodgeInvulnerableExtraFrames": [
+  0,
+  15
+ ],
+ "ChargedReleaseHostWaitFrames": [
+  0,
+  60
+ ],
+ "HealthEffectResistance": [
+  0,
+  0.5
+ ],
+ "InflictedSlow": [
+  0,
+  0.9
+ ],
+ "InflictedEffectDuration": [
+  0,
+  10
+ ],
+ "DashLightComboExtraFrames": [
+  0,
+  30
+ ],
+ "HitboxFramesWindow": [
+  1,
+  60
+ ],
+ "HitboxTickPerSecond": [
+  0,
+  30
+ ],
+ "TimeToImpactFrames": [
+  0,
+  120
+ ],
+ "FullChargeFrames": [
+  1,
+  300
+ ],
+ "ComboWindow": [
+  0,
+  0.5
+ ],
+ "ChargeMultiplier": [
+  1,
+  5
+ ],
+ "SkillRange": [
+  0,
+  3000
+ ],
+ "SkillRadius": [
+  0,
+  1000
+ ],
+ "ConeAngle": [
+  1,
+  180
+ ],
+ "ProjectileSpeed": [
+  100,
+  6000
+ ],
+ "DodgeDistance": [
+  0,
+  1500
+ ],
+ "DodgeAttackWindowShare": [
+  0.3,
+  1
+ ],
+ "HitboxScale": [
+  0.25,
+  4
+ ],
+ "MeleeConeAngle": [
+  1,
+  360
+ ],
+ "AttackMoveSpeed": [
+  0,
+  1
+ ],
+ "HitBand": [
+  0,
+  1000
+ ]
+}

@@ -78,7 +78,7 @@
     "id": "m-vie",
     "name": "Malin du vol de vie",
     "kind": "malin",
-    "family": "Survie",
+    "family": "Vie et défense",
     "status": "draft",
     "effect": "Vol de vie quand la vie est basse.",
     "malus": "Retire des PV max.",

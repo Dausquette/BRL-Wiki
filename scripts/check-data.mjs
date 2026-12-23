@@ -9,7 +9,7 @@ const read = f => { try { return JSON.parse(readFileSync(join(data, f), 'utf8'))
 const dir = d => readdirSync(join(data, d)).filter(f => f.endsWith('.json')).map(f => [`${d}/${f}`, read(`${d}/${f}`)]).filter(([, v]) => v);
 
 const heroes = dir('heroes').filter(([f]) => !f.endsWith('a-venir.json')), mobs = dir('bestiary'), maps = dir('maps'), trees = dir('skilltrees');
-const upcoming = read('heroes/a-venir.json').upcoming, items = read('items.json'), blessings = read('blessings.json'), companions = read('companions.json'), states = read('states.json'), stats = read('stats.json');
+const upcoming = read('heroes/a-venir.json').upcoming, items = read('items.json'), blessings = read('blessings.json'), companions = read('companions.json'), states = read('states.json'), stats = read('stats.json'), info = read('data.json'), heroStats = read('generated/hero-stats.json'), caps = read('generated/stat-caps.json');
 const moves = read('generated/game-moves.json'), gameStats = read('generated/game-stats.json'), tower = read('generated/arena-tower.json'), labels = read('move-labels.json');
 
 const ids = new Set(), STATUS = new Set(['ready', 'wip', 'draft', 'soon']);
@@ -24,6 +24,12 @@ const file = (where, id) => { if (`${where}` && !where.endsWith(`/${id}.json`)) 
 
 for (const s of states) add('states.json', 'state', s.id, s.status);
 for (const s of stats) add('stats.json', 'stat', s.id, null);
+for (const f of info.families) for (const s of f.stats) {
+  ids.has(`stat:${s.id}`) || add('data.json', 'stat', s.id, null);
+  if (s.key && ['Guts', 'Serpico'].some(h => typeof heroStats[h][s.key] !== 'number')) errors.push(`data.json : colonne inconnue « ${s.key} » pour ${s.id}`);
+  if (s.cap && !caps[s.cap]) errors.push(`data.json : limite inconnue « ${s.cap} » pour ${s.id}`);
+}
+for (const t of [...info.words, ...info.timing.terms]) add('data.json', 'term', t.id, null);
 for (const i of items) add('items.json', 'item', i.id, i.status);
 for (const b of blessings) add('blessings.json', 'bless', b.id, b.status);
 for (const c of companions.companions) add('companions.json', 'companion', c.id, c.status);
@@ -45,7 +51,8 @@ const image = (where, p) => { if (p && !existsSync(join(root, 'public', p))) err
 const source = (where, s) => { if (!moves[s]) errors.push(`${where} : ligne de table inconnue « ${s} » (npm run sync ?)`); };
 const inText = (where, v) => { for (const [, type, id] of JSON.stringify(v).matchAll(/\[\[([a-z]+):([^\]|]+)/g)) ref(where, type, id); };
 
-for (const [f, v] of [...heroes, ...mobs, ...maps, ...trees, ['items.json', items], ['states.json', states], ['stats.json', stats], ['blessings.json', blessings], ['companions.json', companions], ['heroes/a-venir.json', upcoming]]) inText(f, v);
+for (const [f, v] of [...heroes, ...mobs, ...maps, ...trees, ['items.json', items], ['states.json', states], ['stats.json', stats], ['data.json', info], ['blessings.json', blessings], ['companions.json', companions], ['heroes/a-venir.json', upcoming]]) inText(f, v);
+for (const m of Object.values(info.moves).flat()) source('data.json', m.source);
 for (const [f, h] of heroes) {
   h.predisposedStates.forEach(s => ref(f, 'state', s)); [h.model, ...(h.models ?? []).map(m => m.id)].forEach(m => model(f, m)); image(f, h.image);
   if (h.gameId && !gameStats[h.gameId]) errors.push(`${f} : gameId inconnu « ${h.gameId} »`);
@@ -54,7 +61,8 @@ for (const [f, h] of heroes) {
 for (const [f, m] of mobs) {
   m.states.forEach(s => ref(f, 'state', s)); [m.model, ...(m.models ?? []).map(x => x.id)].forEach(x => model(f, x)); image(f, m.image);
   if (m.gameId && !gameStats[m.gameId]) warnings.push(`${f} : pas de stats du jeu pour « ${m.gameId} »`);
-  if (!['animal', 'normal', 'summon', 'elite', 'apostle', 'miniboss', 'boss'].includes(m.rank)) errors.push(`${f} : rang inconnu « ${m.rank} »`);
+  if (!['animal', 'normal', 'summon', 'apostle', 'miniboss', 'boss'].includes(m.rank)) errors.push(`${f} : rang inconnu « ${m.rank} »`);
+  if (m.eliteOf) ref(f, 'mob', m.eliteOf);
   m.moves.forEach(v => { v.states.forEach(x => ref(f, 'state', x)); v.sources.forEach(x => source(f, x)); });
   (m.places ?? []).forEach(p => ref(f, 'poi', p)); (m.related ?? []).forEach(r => { const [t, id] = r.split(/:(.*)/); ref(f, t, id); }); (m.summonedBy ?? []).forEach(r => ref(f, 'mob', r.replace('mob:', ''))); (m.forms ?? []).forEach(x => ref(f, 'mob', x.id));
 }

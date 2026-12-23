@@ -47,8 +47,9 @@ function merge(name, incoming, prune = []) {
   console.log(`${name} : ${added} ajout(s), ${changed} mise(s) à jour${extra.length ? `, hors catalogue : ${extra.join(', ')}` : ''}`);
 }
 
+const FAMILY = f => (f === 'Survie' ? 'Vie et défense' : f);
 merge('stats.json', STATS.filter(s => s[1] !== 'États' || s[0] === 'dur').map(([id, family, name, base, bounds, summary, formula]) => ({
-  id, name, family: id === 'dur' ? 'Attaque et dégâts' : family, base: clean(base), bounds: clean(bounds), summary: clean(summary), formula: clean(formula).split('\n').map(x => x.trim()).filter(Boolean),
+  id, name, family: id === 'dur' ? 'Attaque et dégâts' : FAMILY(family), base: clean(base), bounds: clean(bounds), summary: clean(summary), formula: clean(formula).split('\n').map(x => x.trim()).filter(Boolean),
 })));
 
 merge('states.json', STATS.filter(s => s[1] === 'États' && STATE_NAMES.has(s[0])).map(([id, , name, duration, , summary, formula]) => ({
@@ -70,7 +71,7 @@ merge('items.json', ITEMS.filter(i => i.st !== 'X').map(i => {
     ...(i.free ? [{ label: i.free.t, values: i.free.v }] : []),
   ];
   const e = {
-    id: i.id, name: clean(i.name), kind: KIND[i.k], family: i.fam, status: status(i.st),
+    id: i.id, name: clean(i.name), kind: KIND[i.k], family: FAMILY(i.fam), status: status(i.st),
     effect: clean(i.eff), legendary: clean(i.leg), malus: clean(i.bad), quest: clean(i.quest), price: i.price ?? '',
     stats: (i.stats ?? []).filter(s => !STATE_NAMES.has(s)), states: [...new Set([...(i.stats ?? []).filter(s => STATE_NAMES.has(s)), ...(i.apply ?? []).map(a => a[1])])].map(slug),
     spells: [...new Set((i.apply ?? []).map(a => ACTION[a[0]]).filter(Boolean))], values,

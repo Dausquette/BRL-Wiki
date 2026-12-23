@@ -6,7 +6,8 @@
   "windup": 0.18,
   "recovery": 0.22,
   "range": 260,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 8
  },
  "MeleeAttacks/Guts_Light_2": {
   "damage": 8,
@@ -15,7 +16,8 @@
   "windup": 0.2625,
   "recovery": 0.2875,
   "range": 260,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 22
  },
  "MeleeAttacks/Guts_Light_3": {
   "damage": 8,
@@ -24,7 +26,8 @@
   "windup": 0.3875,
   "recovery": 0.2375,
   "range": 260,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 25
  },
  "MeleeAttacks/Guts_Light_4": {
   "damage": 18,
@@ -33,7 +36,8 @@
   "windup": 0.525,
   "recovery": 0.564,
   "range": 270,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 22
  },
  "MeleeAttacks/Guts_Heavy": {
   "damage": 25,
@@ -43,7 +47,8 @@
   "windup": 0.25,
   "recovery": 0.5,
   "range": 277,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 33
  },
  "MeleeAttacks/Guts_DashLight": {
   "damage": 22,
@@ -52,7 +57,8 @@
   "windup": 0.2,
   "recovery": 0.97,
   "range": 260,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 30
  },
  "MeleeAttacks/Guts_DashLight_PreSpin": {
   "damage": 12,
@@ -61,7 +67,8 @@
   "windup": 0.2,
   "recovery": 0.97,
   "range": 260,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 8
  },
  "MeleeAttacks/Guts_DashLight_Spin": {
   "damage": 18,
@@ -71,7 +78,8 @@
   "windup": 0.267,
   "recovery": 0.317,
   "range": 244,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 14
  },
  "MeleeAttacks/Guts_DashHeavy": {
   "damage": 20,
@@ -80,7 +88,8 @@
   "windup": 0.22,
   "recovery": 0.55,
   "range": 290,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 16
  },
  "MeleeAttacks/Enemy_TrollAxe_Strike": {
   "damage": 11,
@@ -438,7 +447,8 @@
   "windup": 0.2,
   "recovery": 0.2,
   "radius": 70,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 12
  },
  "MeleeAttacks/Serpico_Light_2": {
   "damage": 6,
@@ -447,7 +457,8 @@
   "windup": 0.267,
   "recovery": 0.2,
   "radius": 70,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 16
  },
  "MeleeAttacks/Serpico_Light_3": {
   "damage": 8,
@@ -456,7 +467,8 @@
   "windup": 0.333,
   "recovery": 0.25,
   "range": 190,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 20
  },
  "MeleeAttacks/Serpico_Light_4": {
   "damage": 13,
@@ -465,7 +477,8 @@
   "windup": 0.2,
   "recovery": 0.4,
   "radius": 70,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 12
  },
  "MeleeAttacks/Serpico_DashHeavy": {
   "damage": 14,
@@ -474,7 +487,8 @@
   "windup": 0.5,
   "recovery": 0.333,
   "radius": 70,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 30
  },
  "MeleeAttacks/Serpico_DashLight": {
   "damage": 12,
@@ -483,7 +497,8 @@
   "windup": 0.2,
   "recovery": 0.333,
   "radius": 70,
-  "parry": "Stun"
+  "parry": "Stun",
+  "impactFrames": 12
  },
  "MeleeAttacks/Enemy_GuardAxe_Strike1": {
   "damage": 10,
@@ -697,7 +712,8 @@
   "recovery": 0.5,
   "cooldown": 12,
   "range": 400,
-  "angle": 70
+  "angle": 70,
+  "impactFrames": 8
  },
  "ApostleMoves/Apostle_Slam": {
   "damage": 32,

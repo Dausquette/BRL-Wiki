@@ -1,0 +1,969 @@
+{
+  "lead": "Toutes les stats qui agissent vraiment en jeu : ce qu'elles font, leur valeur de départ, leurs limites et leur calcul.",
+  "note": "Valeurs du mode Arène. Le mode Aventure reprendra ces règles plus tard. Les valeurs de Serpico sont provisoires.",
+  "families": [
+    {
+      "name": "Attaque",
+      "icon": "epee",
+      "stats": [
+        {
+          "id": "att",
+          "name": "Attaque",
+          "summary": "Force des coups d'arme : l'épée et l'arbalète de Guts, la rapière de Serpico.",
+          "key": "Attack",
+          "format": "num",
+          "cap": "Attack",
+          "formula": [
+            "Attaque effective = (Attaque + points fixes) × (1 + somme des %), entre 0 et 400.",
+            "Chaque coup en prend une part, qui s'ajoute à ses dégâts de base.",
+            "Les points fixes viennent de la forge et des objets ; les % viennent de la riposte, de la Frénésie du fauve et du passif de vie basse."
+          ]
+        },
+        {
+          "id": "pow",
+          "name": "Puissance",
+          "summary": "Force des sorts. Chez Guts, seul le canon l'utilise.",
+          "key": "Power",
+          "format": "num",
+          "cap": "Power",
+          "formula": [
+            "Même calcul que l'Attaque, avec les mêmes %, sauf le passif de vie basse."
+          ]
+        },
+        {
+          "id": "aspd",
+          "name": "Vitesse d'attaque",
+          "summary": "Nombre de coups légers par seconde quand on enchaîne au plus vite. On parle aussi de cadence.",
+          "guts": "1,8 coup/s",
+          "serpico": "2,07 coups/s",
+          "bounds": "×0,75 à ×1,5 de la cadence du héros",
+          "formula": [
+            "Cadence = (cadence du héros + bonus en coups par seconde) × Frénésie du fauve.",
+            "Elle raccourcit la préparation et la récupération des attaques.",
+            "Elle ne change ni le maintien d'une charge, ni le sweet spot, ni les recharges, ni l'esquive, ni la parade."
+          ]
+        },
+        {
+          "id": "crit",
+          "name": "Chance de critique",
+          "summary": "Chance qu'un coup soit critique.",
+          "key": "CritChance",
+          "format": "pct",
+          "cap": "CritChance",
+          "formula": [
+            "Tirée pour chaque cible touchée, à l'épée, à l'arbalète comme au canon."
+          ]
+        },
+        {
+          "id": "critd",
+          "name": "Dégâts critiques",
+          "summary": "Ce que multiplie un coup critique.",
+          "key": "CritDamage",
+          "format": "mult",
+          "cap": "CritDamage",
+          "formula": [
+            "Multiplie tout le coup, dégâts de base compris, juste avant l'armure de la cible."
+          ]
+        },
+        {
+          "id": "low",
+          "name": "Passif de vie basse",
+          "summary": "Plus Guts est blessé, plus son Attaque monte.",
+          "guts": "jusqu'à +50 % d'Attaque",
+          "serpico": "",
+          "cap": "LowHealthDamageBonus",
+          "format": "pct",
+          "formula": [
+            "Bonus = 50 % × part de vie perdue. À la moitié de sa vie, Guts a +25 % d'Attaque.",
+            "S'ajoute aux autres % de l'Attaque, jamais à la Puissance."
+          ]
+        }
+      ],
+      "id": "attaque"
+    },
+    {
+      "name": "Sweet spot",
+      "icon": "cible",
+      "stats": [
+        {
+          "id": "ssw",
+          "name": "Fenêtre du sweet spot",
+          "summary": "Durée de la zone verte d'une jauge de charge. Relâcher dedans donne le meilleur coup.",
+          "key": "SweetSpotWindowFrames",
+          "format": "frames",
+          "cap": "SweetSpotWindowFrames",
+          "formula": [
+            "La même pour toutes les jauges du héros.",
+            "La zone verte commence toujours au même moment : seule sa fin bouge.",
+            "La vitesse d'attaque ne la change pas."
+          ]
+        },
+        {
+          "id": "ssm",
+          "name": "Dégâts du sweet spot",
+          "summary": "Bonus d'un coup relâché dans le vert.",
+          "key": "SweetSpotMultiplier",
+          "format": "mult",
+          "cap": "SweetSpotMultiplier",
+          "formula": [
+            "Multiplie la part de stat du coup, à pleine charge. Pas ses dégâts de base.",
+            "Concerne le 4e coup léger, le coup lourd, le tourbillon et le canon.",
+            "Un sweet spot réussi raccourcit aussi la récupération et rapporte de la rage à Guts."
+          ]
+        }
+      ],
+      "id": "sweet-spot"
+    },
+    {
+      "name": "Vie et défense",
+      "icon": "coeur",
+      "stats": [
+        {
+          "id": "hp",
+          "name": "Vie",
+          "summary": "Points de vie maximum. À 0, le héros tombe et attend d'être relevé.",
+          "key": "MaxHealth",
+          "format": "num",
+          "cap": "Health",
+          "formula": [
+            "Chaque tranche complète de 25 de vie donne aussi 2,5 % de résistance aux effets."
+          ]
+        },
+        {
+          "id": "armor",
+          "name": "Armure",
+          "summary": "Réduit les dégâts reçus et affaiblit les ralentissements subis.",
+          "key": "Armor",
+          "format": "num",
+          "cap": "Armor",
+          "formula": [
+            "Réduction = A ÷ (A + 316), où A = armure puissance 1,25. Au plus 75 %.",
+            "Négative, elle fait l'inverse : −10 d'armure donne +25 % de dégâts reçus, −30 donne +50 %."
+          ]
+        },
+        {
+          "id": "ten",
+          "name": "Ténacité",
+          "summary": "Affaiblit la force des effets subis, comme un ralentissement.",
+          "guts": "5 %",
+          "serpico": "0 %",
+          "bounds": "50 % au plus",
+          "formula": [
+            "Vient de l'armure : 5 % par tranche complète de 10 d'armure.",
+            "À 100 d'armure, un ralentissement de 50 % n'en fait plus que 25 %."
+          ]
+        },
+        {
+          "id": "res",
+          "name": "Résistance aux effets",
+          "summary": "Raccourcit la durée des effets subis : étourdissement, ralentissement, poison…",
+          "guts": "20 %",
+          "serpico": "15 %",
+          "cap": "EffectResistance",
+          "format": "pct",
+          "formula": [
+            "Durée subie = durée × (1 − résistance).",
+            "Le héros a 5 % de base, plus 2,5 % par tranche complète de 25 de vie (50 % au plus par la vie)."
+          ]
+        },
+        {
+          "id": "iframe",
+          "name": "Invulnérabilité après un coup reçu",
+          "summary": "Court répit après avoir encaissé un coup.",
+          "key": "HitInvulnerableFrames",
+          "format": "frames",
+          "cap": "HitInvulnerableFrames",
+          "formula": [
+            "Seulement après un coup d'élite, de mini-boss, d'apôtre ou de boss, ou après une attaque imparable.",
+            "Aucun répit contre un ennemi ordinaire."
+          ]
+        },
+        {
+          "id": "vuln",
+          "name": "Vulnérabilité",
+          "summary": "L'armure du héros chute : il prend plus de dégâts.",
+          "guts": "−15, puis ÷ 1,5",
+          "serpico": "",
+          "bounds": "",
+          "formula": [
+            "Armure vulnérable = (armure − 15) ÷ 1,5. La Ténacité réduit cette baisse.",
+            "Guts est vulnérable pendant toute sa Frénésie du fauve."
+          ]
+        },
+        {
+          "id": "dust",
+          "name": "Poussière de fée",
+          "summary": "Soin gagné à chaque étage de la tour.",
+          "guts": "30 % de la vie max",
+          "serpico": "30 % de la vie max",
+          "bounds": "",
+          "formula": [
+            "Une poussière par joueur après chaque étage gagné, à ramasser avant de partir."
+          ]
+        }
+      ],
+      "id": "vie-et-defense"
+    },
+    {
+      "name": "Déplacement et recharges",
+      "icon": "sort-d-esquive",
+      "stats": [
+        {
+          "id": "ms",
+          "name": "Vitesse de déplacement",
+          "summary": "Vitesse de course, arme rangée.",
+          "key": "MaxWalkSpeed",
+          "format": "speed",
+          "cap": "MoveSpeed",
+          "formula": [
+            "Tous les bonus de vitesse réunis ne dépassent pas ×1,75.",
+            "Vitesse réelle = vitesse × bonus × ralentissements."
+          ]
+        },
+        {
+          "id": "slowself",
+          "name": "Ralentissement des actions",
+          "summary": "Se battre ralentit le héros un court instant.",
+          "guts": "Arme en main : −13 %",
+          "serpico": "Arme en main : −20 %",
+          "bounds": "",
+          "formula": [
+            "Pendant un coup ou la garde de parade : immobile.",
+            "Après une attaque légère : −33 % pendant 0,55 s pour Guts, −20 % pendant 0,4 s pour Serpico.",
+            "Après une attaque chargée : −50 % pendant 0,45 s pour Guts, −33 % pendant 0,35 s pour Serpico.",
+            "L'esquive efface ces ralentissements. L'arme se range seule après 3 s."
+          ]
+        },
+        {
+          "id": "cdr",
+          "name": "Réduction de recharge",
+          "summary": "Raccourcit la recharge de tous les sorts.",
+          "guts": "0 %",
+          "serpico": "0 %",
+          "cap": "CooldownReduction",
+          "format": "pct",
+          "formula": [
+            "Recharge réelle = recharge du sort × (1 − réduction).",
+            "Plafond prévu avec les objets de l'arène : 40 %, ou 60 % avec un objet Légendaire.",
+            "N'agit pas sur le retour des carreaux."
+          ]
+        },
+        {
+          "id": "hcd",
+          "name": "Recharge du coup lourd",
+          "summary": "Temps avant de pouvoir relancer un coup lourd.",
+          "guts": "7 s",
+          "serpico": "7 s",
+          "bounds": "",
+          "formula": [
+            "Compte quand le héros est de nouveau libre de ses mouvements.",
+            "Divisée par 1,5 après un coup au sweet spot.",
+            "La ruée lourde consomme cette même recharge."
+          ]
+        }
+      ],
+      "id": "deplacement-et-recharges"
+    },
+    {
+      "name": "Esquive et ruées",
+      "icon": "sort-d-esquive",
+      "stats": [
+        {
+          "id": "dch",
+          "name": "Charges d'esquive",
+          "summary": "Nombre d'esquives en réserve.",
+          "guts": "2",
+          "serpico": "2",
+          "bounds": "1 à 5",
+          "formula": [
+            "Une parade réussie rend une charge."
+          ]
+        },
+        {
+          "id": "dcd",
+          "name": "Recharge de l'esquive",
+          "summary": "Temps pour regagner une charge.",
+          "guts": "4 s par charge",
+          "serpico": "4 s par charge",
+          "bounds": "0 à 10 s",
+          "formula": [
+            "Chaque charge a sa propre recharge.",
+            "La réduction de recharge s'y applique."
+          ]
+        },
+        {
+          "id": "dinv",
+          "name": "Distance et invincibilité de l'esquive",
+          "summary": "L'esquive est invincible du début à la fin.",
+          "guts": "4 m, 15 images (0,25 s)",
+          "serpico": "4 m, 15 images (0,25 s)",
+          "bounds": "",
+          "formula": [
+            "Aucun dégât ni effet pendant ce temps."
+          ]
+        },
+        {
+          "id": "dashw",
+          "name": "Enchaînement après une ruée",
+          "summary": "Temps pour reprendre l'attaque légère et enchaîner sur le combo.",
+          "key": "DashComboWindowFrames",
+          "format": "frames",
+          "cap": "DashComboWindowFrames",
+          "formula": [
+            "Ruée lourde : 24 images. Ruée légère : 10 images de plus, soit 34 (0,57 s)."
+          ]
+        }
+      ],
+      "id": "esquive-et-ruees"
+    },
+    {
+      "name": "Parade",
+      "icon": "sort-de-parade",
+      "stats": [
+        {
+          "id": "pw",
+          "name": "Fenêtre de parade",
+          "summary": "Temps autour de l'impact où la garde pare le coup.",
+          "guts": "6 images avant, 7 après (0,22 s)",
+          "serpico": "8 images avant, 6 après (0,23 s)",
+          "bounds": "0 à 15 images de chaque côté",
+          "formula": [
+            "Les images après l'impact pardonnent une parade un peu tardive."
+          ]
+        },
+        {
+          "id": "pperf",
+          "name": "Parade parfaite",
+          "summary": "Garde levée au tout dernier moment.",
+          "guts": "5 images (0,08 s)",
+          "serpico": "5 images (0,08 s)",
+          "bounds": "1 à 20 images",
+          "formula": [
+            "La garde doit se lever au plus 5 images avant l'impact, avec une image de tolérance après."
+          ]
+        },
+        {
+          "id": "php",
+          "name": "Vie rendue par une parade parfaite",
+          "summary": "Petit soin quand le moment est parfait.",
+          "guts": "3 % de la vie max",
+          "serpico": "3 % de la vie max",
+          "bounds": "0 à 20 %",
+          "formula": [
+            "4,5 points de vie pour Guts, 3,6 pour Serpico."
+          ]
+        },
+        {
+          "id": "pa",
+          "name": "Angle de parade",
+          "summary": "Ouverture devant le héros où un coup peut être paré.",
+          "key": "ParryAngle",
+          "format": "deg",
+          "cap": "ParryAngle",
+          "formula": [
+            "Un coup venu de dos ne se pare pas."
+          ]
+        },
+        {
+          "id": "pst",
+          "name": "Étourdissement de la parade",
+          "summary": "Durée pendant laquelle l'ennemi paré ne peut plus agir.",
+          "guts": "2 s",
+          "serpico": "2 s",
+          "cap": "ParryStunDuration",
+          "format": "sec",
+          "formula": [
+            "Réduit par la résistance aux effets de l'ennemi.",
+            "Certains coups sont seulement déviés, sans étourdir ; les coups imparables ne se parent pas."
+          ]
+        },
+        {
+          "id": "rip",
+          "name": "Riposte",
+          "summary": "Bonus d'Attaque et de Puissance après une parade réussie.",
+          "key": "RiposteBonus",
+          "format": "plus",
+          "cap": "Riposte",
+          "formula": [
+            "Dure 5 s. Une nouvelle parade relance le compte.",
+            "S'ajoute aux autres % de l'Attaque et de la Puissance."
+          ]
+        },
+        {
+          "id": "pcd",
+          "name": "Recharge après une parade ratée",
+          "summary": "Seule une parade ratée se recharge.",
+          "guts": "1,5 s",
+          "serpico": "1,5 s",
+          "bounds": "0 à 10 s",
+          "formula": [
+            "Aucune recharge après une parade réussie."
+          ]
+        }
+      ],
+      "id": "parade"
+    },
+    {
+      "name": "Arbalète et canon de Guts",
+      "icon": "sort-projectile",
+      "only": "guts",
+      "stats": [
+        {
+          "id": "ech",
+          "name": "Carreaux de l'arbalète",
+          "summary": "Nombre de tirs en réserve.",
+          "key": "MaxCrossbowBolts",
+          "format": "num",
+          "cap": "CrossbowBolts",
+          "formula": [
+            "À 0 carreau, l'arbalète est bloquée jusqu'au prochain retour."
+          ]
+        },
+        {
+          "id": "echr",
+          "name": "Retour d'un carreau",
+          "summary": "Temps pour qu'un carreau tiré revienne.",
+          "key": "CrossbowBoltReloadTime",
+          "format": "sec",
+          "cap": "CrossbowBoltReload",
+          "formula": [
+            "Chaque carreau revient de son côté, 45 s après son tir.",
+            "La réduction de recharge ne s'y applique pas."
+          ]
+        },
+        {
+          "id": "ecd",
+          "name": "Délai entre deux tirs d'arbalète",
+          "summary": "S'ajoute au retour des carreaux.",
+          "guts": "3 s",
+          "bounds": "",
+          "formula": [
+            "La réduction de recharge s'y applique."
+          ]
+        },
+        {
+          "id": "ccd",
+          "name": "Recharge du canon",
+          "summary": "Compte à partir du tir.",
+          "guts": "12 s",
+          "bounds": "",
+          "formula": [
+            "Une visée annulée ne consomme pas la recharge."
+          ]
+        },
+        {
+          "id": "slowhit",
+          "name": "Ralentissement infligé",
+          "summary": "L'arbalète et le canon ralentissent l'ennemi touché.",
+          "guts": "25 à 50 %",
+          "bounds": "90 % au plus",
+          "formula": [
+            "Arbalète : 25 % pendant 1,5 s.",
+            "Canon : 25 % sans charge, 50 % à pleine charge, pendant 3 s."
+          ]
+        }
+      ],
+      "id": "arbalete-et-canon-de-guts"
+    },
+    {
+      "name": "Rage et Frénésie du fauve",
+      "icon": "passif",
+      "only": "guts",
+      "stats": [
+        {
+          "id": "rsize",
+          "name": "Jauge de rage",
+          "summary": "Réserve de rage. Pleine, elle permet la Frénésie du fauve.",
+          "key": "MaxRage",
+          "format": "num",
+          "cap": "Rage",
+          "formula": [
+            "Elle alimente aussi le Courage."
+          ]
+        },
+        {
+          "id": "rgain",
+          "name": "Gain de rage",
+          "summary": "Multiplie toute la rage gagnée.",
+          "key": "RageGain",
+          "format": "mult",
+          "cap": "RageGain",
+          "formula": [
+            "Par coup touché : léger 5, 3, 3 puis 8 ; coup lourd 13 ; ruée légère 8 ; tourbillon 7 ; ruée lourde 12 ; arbalète 5 ; canon 6, ou 8 au sweet spot.",
+            "En plus : sweet spot 5, parade réussie 10.",
+            "En encaissant : 4 pour un coup de 20 dégâts ou moins, 15 au-delà.",
+            "Une attaque compte une seule fois, même si elle touche plusieurs ennemis."
+          ]
+        },
+        {
+          "id": "rdecay",
+          "name": "Baisse de la rage",
+          "summary": "La jauge se vide quand on ne se bat plus.",
+          "guts": "12 par seconde",
+          "bounds": "",
+          "formula": [
+            "Commence après 8 s sans infliger de dégâts ni gagner de rage.",
+            "Elle ne baisse pas pendant la Frénésie du fauve."
+          ]
+        },
+        {
+          "id": "ult",
+          "name": "Durée de la Frénésie du fauve",
+          "summary": "Le sort ultimate de Guts : il devient Enragé.",
+          "guts": "20 s, recharge 90 s",
+          "cap": "RageDuration",
+          "format": "sec",
+          "formula": [
+            "La durée compte après la transformation, la recharge après la fin de la Frénésie.",
+            "Demande une jauge de rage pleine, et la vide."
+          ]
+        },
+        {
+          "id": "ensbonus",
+          "name": "Bonus de la Frénésie du fauve",
+          "summary": "Ce que Guts gagne tant qu'il est Enragé.",
+          "guts": "+50 % Attaque et Puissance",
+          "bounds": "",
+          "formula": [
+            "Vitesse de déplacement ×1,2 et vitesse d'attaque ×1,25.",
+            "Gains de rage doublés.",
+            "En échange, Guts est [[stat:vuln|vulnérable]]."
+          ]
+        },
+        {
+          "id": "rst",
+          "name": "Coup de rage",
+          "summary": "Vide la jauge pour renforcer les prochains coups, pendant la Frénésie seulement.",
+          "guts": "×1,5 à ×2,5",
+          "bounds": "jusqu'à ×3,5",
+          "formula": [
+            "Demande au moins 10 de rage. Plus la jauge est pleine, plus le bonus est fort.",
+            "Renforce 3 attaques, pendant 10 s au plus.",
+            "Multiplie tout le coup. Un coup renforcé ne rapporte pas de rage."
+          ]
+        }
+      ],
+      "id": "rage-et-frenesie-du-fauve"
+    },
+    {
+      "name": "Courage de Guts",
+      "icon": "sort-soutien",
+      "only": "guts",
+      "stats": [
+        {
+          "id": "cmin",
+          "name": "Rage nécessaire au Courage",
+          "summary": "Le cri vide toute la jauge de rage.",
+          "guts": "20",
+          "cap": "CourageMinRage",
+          "format": "num",
+          "formula": [
+            "Utilisable hors de la Frénésie du fauve."
+          ]
+        },
+        {
+          "id": "cshield",
+          "name": "Bouclier du Courage",
+          "summary": "Absorbe les dégâts avant la vie.",
+          "guts": "0,2 % de la vie max par point de rage",
+          "bounds": "20 % de la vie max au plus",
+          "formula": [
+            "Avec 100 de rage : 30 points de bouclier pour Guts, pendant 5 s.",
+            "L'armure réduit les dégâts avant le bouclier."
+          ]
+        },
+        {
+          "id": "cour",
+          "name": "Rayon du Courage",
+          "summary": "Distance à laquelle les alliés reçoivent une part du bouclier.",
+          "guts": "5 m",
+          "cap": "CourageRadius",
+          "format": "metre",
+          "formula": [
+            "Chaque allié reçoit 50 % du bouclier, pendant 3,5 s.",
+            "Guts en garde alors 70 %, au lieu de tout."
+          ]
+        },
+        {
+          "id": "coud",
+          "name": "Recharge du Courage",
+          "summary": "Compte à partir de la fin du bouclier.",
+          "guts": "30 s",
+          "bounds": "",
+          "formula": [
+            "Le bouclier finit après 5 s, ou dès qu'il est épuisé."
+          ]
+        }
+      ],
+      "id": "courage-de-guts"
+    },
+    {
+      "name": "Fatigue des ennemis",
+      "icon": "epuisement",
+      "shared": true,
+      "stats": [
+        {
+          "id": "fat",
+          "name": "Fatigue infligée",
+          "summary": "Les coups et les parades fatiguent l'ennemi. À 100 %, il est épuisé.",
+          "guts": "1 à 10 % par coup, 40 % par parade",
+          "bounds": "",
+          "formula": [
+            "Plus le coup fait mal, plus il fatigue : 10 % à partir de 25 dégâts.",
+            "Elle redescend de 5 % par seconde après 10 s sans coup."
+          ]
+        },
+        {
+          "id": "fatd",
+          "name": "Durée de l'épuisement",
+          "summary": "Le temps pendant lequel un ennemi épuisé est à ta merci.",
+          "guts": "20 s",
+          "bounds": "0 à 60 s",
+          "formula": [
+            "Il perd 80 % de son armure et 25 % de sa vitesse.",
+            "Il met 40 % de temps en plus à récupérer entre ses attaques."
+          ]
+        }
+      ],
+      "id": "fatigue-des-ennemis"
+    },
+    {
+      "name": "Or et tirage",
+      "icon": "or",
+      "shared": true,
+      "stats": [
+        {
+          "id": "gold",
+          "name": "Or gagné",
+          "summary": "Or reçu à la fin de chaque vague. Chaque joueur touche la somme entière.",
+          "guts": "(50 × vague + 5 × étage) × jauge",
+          "bounds": "",
+          "formula": [
+            "Exemple : vague 3 de l'étage 10, jauge à 80 % : (150 + 50) × 0,8 = 160 or.",
+            "La jauge part de 100 % et se vide pendant la vague : finir vite paie plus.",
+            "Elle se vide en 10 s, plus 1 s par tranche de 15 points de vie à abattre, divisée par le nombre de joueurs.",
+            "Pas de jauge contre un boss : 150 or par joueur."
+          ]
+        },
+        {
+          "id": "lives",
+          "name": "Vies du groupe",
+          "summary": "Vies partagées par toute l'équipe.",
+          "guts": "4",
+          "bounds": "0 à 20",
+          "formula": [
+            "À terre, un héros que personne ne relève revient seul après 30 s, pour une vie.",
+            "Deux appuis rapides sur Esquive le font revenir tout de suite, pour une vie aussi.",
+            "Il revient avec la moitié de sa vie."
+          ]
+        },
+        {
+          "id": "price",
+          "name": "Prix des objets",
+          "summary": "Prix chez le marchand, tous les 3 étages.",
+          "guts": "Commun : 250 à 350 or",
+          "status": "draft"
+        },
+        {
+          "id": "luck",
+          "name": "Chance",
+          "summary": "Tire les objets vers les raretés hautes.",
+          "guts": "0, et +10 chez le marchand",
+          "status": "draft"
+        },
+        {
+          "id": "own",
+          "name": "Objet déjà possédé proposé",
+          "summary": "Aide à retrouver un objet qu'on a déjà, pour le fusionner.",
+          "guts": "0 %",
+          "status": "draft"
+        },
+        {
+          "id": "dice",
+          "name": "Dés du destin",
+          "summary": "Relancent les cartes proposées.",
+          "guts": "0",
+          "status": "draft"
+        },
+        {
+          "id": "tree",
+          "name": "Fragments divins",
+          "summary": "Points de l'arbre de compétences.",
+          "guts": "0 au départ, 150 or pièce",
+          "status": "draft"
+        }
+      ],
+      "id": "or-et-tirage"
+    }
+  ],
+  "damage": {
+    "steps": [
+      {
+        "title": "Ta stat",
+        "text": "On prend l'Attaque ou la Puissance, on ajoute les points fixes, puis on multiplie par 1 + la somme des bonus en %."
+      },
+      {
+        "title": "Le coup",
+        "text": "Dégâts de base du coup, plus sa part de ta stat. La charge et le sweet spot multiplient cette part, arrondie au supérieur."
+      },
+      {
+        "title": "Les multiplicateurs",
+        "text": "Le critique et le coup de rage multiplient tout le coup."
+      },
+      {
+        "title": "L'armure",
+        "text": "La cible retient une part des dégâts selon son armure."
+      }
+    ],
+    "example": "Coup lourd de Guts au sweet spot, avec 10 d'Attaque : 25 + 10 × 2 × 1,5 (charge) × 1,5 (sweet spot) = 70 dégâts. Contre 100 d'armure : 35."
+  },
+  "timing": {
+    "lead": "Le jeu compte en images : 60 images font une seconde, donc une image dure 1/60 s.",
+    "terms": [
+      {
+        "name": "Impact",
+        "text": "Le moment où le coup touche.",
+        "id": "impact"
+      },
+      {
+        "name": "Temps jusqu'à l'impact",
+        "text": "Du bouton au coup qui touche, préparation comprise. Au moins 6 images (0,1 s), sauf pour l'arbalète, qui tire aussitôt.",
+        "id": "temps-jusqu-a-l-impact"
+      },
+      {
+        "name": "Préparation",
+        "text": "Le geste d'armement, du départ du coup à l'impact. La vitesse d'attaque la raccourcit.",
+        "id": "preparation"
+      },
+      {
+        "name": "Récupération",
+        "text": "La fin du geste après l'impact, avant de pouvoir enchaîner. La vitesse d'attaque la raccourcit. L'esquive et la parade l'annulent.",
+        "id": "recuperation"
+      },
+      {
+        "name": "Maintien",
+        "text": "Le temps où l'on garde le bouton pour charger ou viser. Il commence après 18 images (0,3 s) et n'est jamais accéléré.",
+        "id": "maintien"
+      },
+      {
+        "name": "Pleine charge",
+        "text": "Coup lourd : 90 images (1,5 s). Canon : 74 images (1,23 s). La zone verte arrive juste après.",
+        "id": "pleine-charge"
+      },
+      {
+        "name": "Zone active",
+        "text": "Les images pendant lesquelles le coup peut toucher : 3 à 5 (0,05 à 0,08 s) pour les coups d'arme, 35 (0,58 s) pour le canon. Chaque ennemi n'est touché qu'une fois.",
+        "id": "zone-active"
+      },
+      {
+        "name": "Retour en garde",
+        "text": "Le délai avant de réattaquer après un combo : 40 images (0,67 s) si Guts s'arrête au 3e coup, 30 (0,5 s) si le combo retombe avant.",
+        "id": "retour-en-garde"
+      },
+      {
+        "name": "Fenêtre d'enchaînement",
+        "text": "Le temps pour lancer le coup léger suivant : 9 images (0,15 s).",
+        "id": "fenetre-d-enchainement"
+      },
+      {
+        "name": "Recharge",
+        "text": "Le temps avant de pouvoir relancer un sort. Elle dépend de la réduction de recharge, jamais de la vitesse d'attaque.",
+        "id": "recharge"
+      }
+    ],
+    "note": "Temps à la cadence de base du héros."
+  },
+  "moves": {
+    "guts": [
+      {
+        "name": "Coup léger 1",
+        "source": "MeleeAttacks/Guts_Light_1",
+        "recovery": 13
+      },
+      {
+        "name": "Coup léger 2",
+        "source": "MeleeAttacks/Guts_Light_2",
+        "recovery": 17
+      },
+      {
+        "name": "Coup léger 3",
+        "source": "MeleeAttacks/Guts_Light_3",
+        "recovery": 14
+      },
+      {
+        "name": "Coup léger 4 (maintenu)",
+        "source": "MeleeAttacks/Guts_Light_4",
+        "recovery": 34
+      },
+      {
+        "name": "Coup lourd",
+        "source": "MeleeAttacks/Guts_Heavy",
+        "recovery": 30,
+        "note": "au clic, 15 après une charge"
+      },
+      {
+        "name": "Ruée légère",
+        "source": "MeleeAttacks/Guts_DashLight",
+        "recovery": 10,
+        "note": "8 si on maintient"
+      },
+      {
+        "name": "Tourbillon",
+        "source": "MeleeAttacks/Guts_DashLight_Spin",
+        "recovery": 19,
+        "note": "après le relâchement"
+      },
+      {
+        "name": "Ruée lourde",
+        "source": "MeleeAttacks/Guts_DashHeavy",
+        "recovery": 33
+      },
+      {
+        "name": "Arbalète",
+        "source": "RangedAttacks/Guts_Crossbow",
+        "recovery": 12
+      },
+      {
+        "name": "Canon",
+        "source": "ConeAttacks/Guts_Cannon",
+        "recovery": 30,
+        "note": "après le relâchement"
+      }
+    ],
+    "serpico": [
+      {
+        "name": "Estoc 1",
+        "source": "MeleeAttacks/Serpico_Light_1",
+        "recovery": 12
+      },
+      {
+        "name": "Estoc 2",
+        "source": "MeleeAttacks/Serpico_Light_2",
+        "recovery": 12
+      },
+      {
+        "name": "Entaille",
+        "source": "MeleeAttacks/Serpico_Light_3",
+        "recovery": 15
+      },
+      {
+        "name": "Fente (maintenue)",
+        "source": "MeleeAttacks/Serpico_Light_4",
+        "recovery": 24,
+        "note": "après le relâchement"
+      },
+      {
+        "name": "Ruée légère : estoc fuyant",
+        "source": "MeleeAttacks/Serpico_DashLight",
+        "recovery": 20
+      },
+      {
+        "name": "Ruée lourde : feinte",
+        "source": "MeleeAttacks/Serpico_DashHeavy",
+        "recovery": 20
+      }
+    ]
+  },
+  "words": [
+    {
+      "id": "attaque-imparable",
+      "name": "Attaque imparable",
+      "text": "Un coup que la parade n'arrête pas. Il se reconnaît à sa marque rouge au sol : il faut l'esquiver."
+    },
+    {
+      "id": "benediction",
+      "name": "Bénédiction",
+      "text": "Un bonus divin à monter en rang. Toutes sont dans l'onglet Bonus et progression."
+    },
+    {
+      "id": "cadence",
+      "name": "Cadence",
+      "text": "L'autre nom de la [[stat:aspd|vitesse d'attaque]] : le nombre de coups légers par seconde."
+    },
+    {
+      "id": "carreau",
+      "name": "Carreau",
+      "text": "Le projectile de l'arbalète de Guts. Chaque [[stat:ech|carreau]] revient de son côté."
+    },
+    {
+      "id": "coup-de-rage",
+      "name": "Coup de rage",
+      "text": "Pendant la Frénésie du fauve, Guts vide sa jauge pour renforcer ses trois prochaines attaques. Voir la stat [[stat:rst|Coup de rage]]."
+    },
+    {
+      "id": "coup-devie",
+      "name": "Coup dévié",
+      "text": "Un coup paré qui ne fait pas de dégâts, sans étourdir l'ennemi."
+    },
+    {
+      "id": "degats-de-base",
+      "name": "Dégâts de base",
+      "text": "La part fixe d'un coup. Elle ne dépend d'aucune stat, à la différence de sa part d'Attaque ou de Puissance."
+    },
+    {
+      "id": "elite",
+      "name": "Élite",
+      "text": "Une version renforcée d'un ennemi, pas une espèce à part : plus de vie, des coups plus forts. Le [[mob:garde-lancier-porte|lancier de la porte]] est la version élite du [[mob:garde-lancier|lancier]]."
+    },
+    {
+      "id": "entrave",
+      "name": "Entrave",
+      "text": "Un effet qui gêne sa cible (étourdissement, ralentissement, silence…) sans compter comme un état."
+    },
+    {
+      "id": "etat",
+      "name": "État",
+      "text": "Un effet posé par les objets et l'arbre de compétences. Quatre états différents en même temps déclenchent le [[state:courroux]]."
+    },
+    {
+      "id": "frenesie-du-fauve",
+      "name": "Frénésie du fauve",
+      "text": "Le sort ultimate de Guts. Tant qu'elle dure, il est Enragé. Voir ses [[stat:ensbonus|bonus]] et sa [[stat:ult|durée]]."
+    },
+    {
+      "id": "jauge-d-or",
+      "name": "Jauge d'or",
+      "text": "La jauge en haut de l'écran pendant une vague. Plus il en reste à la fin, plus la vague rapporte d'[[stat:gold|or]]."
+    },
+    {
+      "id": "parade-parfaite",
+      "name": "Parade parfaite",
+      "text": "Une garde levée juste avant l'impact. Elle [[stat:php|rend un peu de vie]]."
+    },
+    {
+      "id": "parade-ratee",
+      "name": "Parade ratée",
+      "text": "Une garde qui n'a rien paré, ou un coup reçu malgré elle. Seule la parade ratée a une [[stat:pcd|recharge]]."
+    },
+    {
+      "id": "part-de-stat",
+      "name": "Part de stat",
+      "text": "Ce qu'un coup prend de l'Attaque ou de la Puissance. « 200 % Attaque » ajoute deux fois l'Attaque aux dégâts de base."
+    },
+    {
+      "id": "point-fixe-et-bonus-en",
+      "name": "Point fixe et bonus en %",
+      "text": "Un point fixe s'ajoute à la stat, un bonus en % la multiplie. Les % s'additionnent entre eux avant de multiplier."
+    },
+    {
+      "id": "poussiere-de-fee",
+      "name": "Poussière de fée",
+      "text": "Le soin laissé à chaque joueur quand un étage est gagné. Voir [[stat:dust|son effet]]."
+    },
+    {
+      "id": "ruee",
+      "name": "Ruée",
+      "text": "Une attaque lancée pendant une esquive : légère, lourde, ou tourbillon si on maintient l'attaque légère."
+    },
+    {
+      "id": "sweet-spot",
+      "name": "Sweet spot",
+      "text": "Le moment idéal d'une attaque chargée, dans la zone verte de la jauge. Voir sa [[stat:ssw|fenêtre]] et ses [[stat:ssm|dégâts]]."
+    },
+    {
+      "id": "vague",
+      "name": "Vague",
+      "text": "Un groupe d'ennemis à vaincre. Une salle de l'arène en compte trois, sauf contre un boss."
+    }
+  ]
+}

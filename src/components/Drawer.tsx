@@ -1,6 +1,6 @@
 // Panneau d'une petite fiche (état, stat, objet), ouvert par ?voir=type:id par-dessus la page courante.
 import { useEffect, useRef } from 'react';
-import { heroes, items, itemIcon, KIND_LABEL, registry, stats, states, statIcon, TYPE_LABEL, imageOf } from '../lib/data';
+import { dataInfo, heroes, items, itemIcon, KIND_LABEL, registry, stats, states, statIcon, TYPE_LABEL, imageOf } from '../lib/data';
 import { go, useRoute, withPanel } from '../lib/router';
 import type { Item, Stat, State } from '../lib/types';
 import { Icon } from './Icon';
@@ -54,9 +54,9 @@ function StateSheet({ s }: { s: State }) {
 
 function StatSheet({ s }: { s: Stat }) {
   return <>
-    <Head icon={statIcon(s)} kind={`Stat, ${s.family.toLowerCase()}`} name={s.name} />
+    <Head icon={statIcon(s)} kind={`Stat, ${s.family.toLowerCase()}`} name={s.name} status={s.status} />
     <p className="lead"><Rich text={s.summary} /></p>
-    <dl className="figures">{s.base && <div><dt>Départ (Guts)</dt><dd>{s.base}</dd></div>}{s.bounds && <div><dt>Limites</dt><dd>{s.bounds}</dd></div>}</dl>
+    <dl className="figures">{s.base && <div><dt>{dataInfo.families.find(f => f.name === s.family)?.shared ? 'Valeur' : 'Guts'}</dt><dd>{s.base}</dd></div>}{s.serpico && <div><dt>Serpico</dt><dd>{s.serpico}</dd></div>}{s.bounds && <div><dt>Limites</dt><dd>{s.bounds}</dd></div>}</dl>
     {s.formula.length > 0 && <><h3>Calcul</h3><Bullets items={s.formula} /></>}
   </>;
 }

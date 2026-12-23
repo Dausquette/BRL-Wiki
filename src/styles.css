@@ -333,7 +333,34 @@ main:focus { outline: none; }
 .ties dt { color: var(--mute); }
 .ties dd { display: flex; flex-wrap: wrap; gap: .4rem; }
 
-/* Lexique */
+/* Data */
+.data-head { display: grid; gap: .75rem; margin-bottom: 1.75rem; }
+.data { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 0 3rem; align-items: start; }
+.data-nav { position: sticky; top: calc(var(--top) + 1.25rem); display: grid; gap: .75rem; }
+.data-nav input { width: 100%; background: var(--ink-3); border: 1px solid var(--line-2); min-height: 44px; padding: 0 .75rem; }
+.data-nav button { background: none; border: 0; border-left: 3px solid var(--line); padding: .35rem .85rem; text-align: left; font-weight: 500; line-height: 1.25; color: var(--mute); width: 100%; }
+.data-nav button:hover { color: var(--bone); border-color: var(--blood); }
+.data-family { scroll-margin-top: calc(var(--top) + 16px); }
+.data-family + .data-family { margin-top: 3rem; }
+.data-family h2 { display: flex; align-items: center; gap: .75rem; margin-bottom: .75rem; }
+.stat-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 270px); gap: .5rem 2.5rem; padding: 1rem 0; border-top: 1px solid var(--line); }
+.stat-row h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .75rem; }
+.stat-row h3 a { text-decoration: none; } .stat-row h3 a:hover { text-decoration: underline; }
+.stat-row ul { margin-top: .4rem; }
+.stat-row .bullets li { color: var(--mute); font-size: 1rem; line-height: 1.45; }
+.stat-values { align-self: start; }
+.stat-values > div { display: grid; grid-template-columns: 68px 1fr; gap: .75rem; padding: .15rem 0; align-items: baseline; }
+.stat-values dt { color: var(--mute); font-size: .9375rem; }
+.stat-values dd { font-weight: 700; font-variant-numeric: tabular-nums lining-nums; }
+.stat-values .limit dd { font-weight: 500; color: var(--mute); }
+.calc { counter-reset: step; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1.25rem 2rem; margin: 1rem 0 1.25rem; }
+.calc li { counter-increment: step; border-top: 3px solid var(--blood); padding-top: .6rem; }
+.calc h3::before { content: counter(step) '. '; }
+.calc p { color: var(--mute); }
+.terms { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 0 2.5rem; margin-top: 1rem; }
+.terms > div { padding: .75rem 0; border-top: 1px solid var(--line); }
+.terms dt { font-weight: 800; } .terms dd { color: var(--mute); }
+.moves small { display: block; color: var(--mute); font-size: .9375rem; }
 .lex { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 0 2.5rem; margin: 1rem 0 2.5rem; }
 .lex-link { display: grid; grid-template-columns: auto auto 1fr; gap: 0 .85rem; align-items: center; padding: .75rem 0; border-top: 1px solid var(--line); text-decoration: none; height: 100%; }
 .lex-link > span { grid-column: 2 / -1; color: var(--mute); }
@@ -342,11 +369,6 @@ main:focus { outline: none; }
 .block > div > h2 { margin: 2.5rem 0 .5rem; }
 .lex-link .icon { grid-row: 1 / 3; }
 .lex-link:hover strong { text-decoration: underline; }
-.lex-family { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: .25rem 2rem; padding: .9rem 0; border-top: 1px solid var(--line); }
-.lex-family h3 { display: flex; gap: .6rem; align-items: center; align-self: start; }
-.lex-family ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: .15rem 2rem; }
-.lex-family li span { color: var(--mute); margin-left: .6rem; }
-.block > h2 + .lex-family { border-top: 0; }
 
 @media (min-width: 961px) {
   .move { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: .7rem 3rem; }
@@ -386,7 +408,8 @@ main:focus { outline: none; }
   .backlinks-row { grid-template-columns: 1fr; }
   .fork-paths { gap: .75rem; }
   .fork-paths section { padding: .75rem; }
-  .lex-family { grid-template-columns: 1fr; }
+  .data { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; } .data-nav { position: static; } .data-nav ul { display: flex; overflow-x: auto; scrollbar-width: thin; } .data-nav button { border-left: 0; border-bottom: 3px solid var(--line); white-space: nowrap; min-height: 44px; }
+  .stat-row { grid-template-columns: 1fr; }
   .modes { gap: 1rem; } .modes a { min-width: 0; flex: 1 1 auto; }
   .sketch { margin: 0 -1rem; } .sketch .aside { padding: 0 1rem; }
   .sketch-scroll { overflow-x: auto; } .sketch-scroll svg { width: 820px; }

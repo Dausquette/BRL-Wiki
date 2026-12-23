@@ -11,7 +11,8 @@ Tout le contenu est dans `src/data/`. Aucun texte de jeu n'est écrit dans le co
 | `items.json`, `blessings.json` | objets, bénédictions |
 | `companions.json` | compagnons : règles, niveaux, une entrée par compagnon |
 | `heroes/a-venir.json` | héros annoncés : kit décidé, synergies, compagnon |
-| `states.json`, `stats.json` | états, stats (le lexique) |
+| `states.json`, `stats.json` | états ; stats citées par les objets et l'arbre |
+| `data.json` | l'onglet Data : stats actives en jeu, calcul des dégâts, temps de combat, glossaire |
 | `move-labels.json` | nom affiché de chaque ligne de coup, quand une fiche en regroupe plusieurs |
 | `generated/*.json` | **ne pas modifier à la main** : chiffres recopiés des tables du jeu par `npm run sync`, liste des modèles par `npm run models:optimize` |
 
@@ -27,7 +28,7 @@ Ajouter un fichier dans `heroes/`, `bestiary/` ou `maps/` suffit : le site le tr
 ## Liens croisés dans un texte
 
 `[[type:id]]` affiche le nom de l'entrée et y mène ; `[[type:id|texte]]` change le texte affiché.
-Types : `hero`, `spell` (`guts.coup-lourd`), `state`, `stat`, `item`, `bless`, `node` (`guts.coup-lourd`), `map`, `poi` (`monde-1.ville-du-comte`), `floor` (`arene.etage-05`), `mob`, `move` (`goule-volante.langue`), `companion`.
+Types : `hero`, `spell` (`guts.coup-lourd`), `state`, `stat`, `item`, `bless`, `node` (`guts.coup-lourd`), `map`, `poi` (`monde-1.ville-du-comte`), `floor` (`arene.etage-05`), `mob`, `move` (`goule-volante.langue`), `companion`, `term` (mot du glossaire).
 Les liens de retour (« Infligé par… ») sont calculés seuls.
 
 ## Une créature
@@ -65,7 +66,8 @@ Les liens de retour (« Infligé par… ») sont calculés seuls.
 ```
 
 - `gameId` : ligne de `CombatStats.csv`. La vie, l'armure et la vitesse s'affichent seules : **ne jamais les recopier**. Sans ligne dans la table, on omet `gameId`.
-- `rank` : `animal`, `normal`, `summon` (invocation, avec `summonedBy` : `["mob:sir-bayrou"]`), `elite` (déjà renforcé : ses stats du jeu sont affichées telles quelles), `apostle`, `miniboss`, `boss`.
+- `rank` : `animal`, `normal`, `summon` (invocation, avec `summonedBy` : `["mob:sir-bayrou"]`), `apostle`, `miniboss`, `boss`.
+- `eliteOf` : élite n'est pas un rang, c'est une version renforcée d'un ennemi. Une fiche à part n'existe que si cette version a son propre modèle ; on y met l'identifiant de l'ennemi d'origine. Pour les autres, la case « Version élite » de la fiche suffit.
 - `kind` : `melee`, `ranged`, `zone`, `dash`, `summon`, `support`, `passive`.
 - `parry` : `stun` (parade étourdissante), `deflect` (coup dévié), `unparryable`, ou absent si la question ne se pose pas.
 - `sources` : `<Table>/<Ligne>` des CSV du jeu. Dégâts, préparation, récupération, recharge et portée s'affichent seuls.
@@ -93,6 +95,14 @@ Les liens de retour (« Infligé par… ») sont calculés seuls.
 `x` et `y` sont en pourcentage du croquis. Pour remplacer le croquis dessiné par une image : la poser dans `public/images/maps/` et mettre `"sketch": { "image": "images/maps/monde-1.webp" }`.
 
 `"plan": "ville"` sur un point d'intérêt affiche en plus le plan de la ville du comte dans sa fiche.
+
+## L'onglet Data (`data.json`)
+
+- N'y mettre que des stats qui agissent en jeu, aux valeurs du mode Arène. Une stat seulement prévue reste dans `stats.json` : elle s'ouvre depuis les objets, sans paraître dans l'onglet.
+- `key` : colonne de `CombatStats.csv`, et `cap` : ligne de `StatCaps.csv`. Valeurs et limites s'affichent alors seules après `npm run sync`. `format` : `num`, `pct`, `plus`, `mult`, `frames`, `sec`, `speed`, `metre`, `deg`.
+- `guts`, `serpico` et `bounds` remplacent ces valeurs par un texte, pour ce qui vient des règles de l'arène.
+- Une entrée de même `id` que dans `stats.json` la remplace partout sur le site.
+- Une durée se donne en images et en secondes (60 images par seconde).
 
 ## Images et modèles 3D
 

@@ -3,7 +3,8 @@
   "gameId": "Enemy_GuardLanceGate",
   "name": "Lancier de la grande porte",
   "status": "ready",
-  "rank": "elite",
+  "rank": "normal",
+  "eliteOf": "garde-lancier",
   "tier": 3,
   "worlds": [
     1

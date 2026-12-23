@@ -1,7 +1,7 @@
 export type Status = 'ready' | 'wip' | 'draft' | 'soon';
 
 export type EntryType =
-  | 'hero' | 'spell' | 'state' | 'stat' | 'item' | 'bless' | 'node' | 'map' | 'poi' | 'floor' | 'mob' | 'move' | 'companion';
+  | 'hero' | 'spell' | 'state' | 'stat' | 'item' | 'bless' | 'node' | 'map' | 'poi' | 'floor' | 'mob' | 'move' | 'companion' | 'term';
 
 export interface Move {
   id: string; name: string; kind?: string; parry?: 'stun' | 'deflect' | 'unparryable';
@@ -9,7 +9,7 @@ export interface Move {
 }
 export interface ModelRef { id: string; label: string }
 export interface Mob {
-  id: string; gameId?: string; name: string; status: Status; rank: string; summonedBy?: string[]; tier?: number; worlds: number[]; family: string;
+  id: string; gameId?: string; name: string; status: Status; rank: string; eliteOf?: string; summonedBy?: string[]; tier?: number; worlds: number[]; family: string;
   tagline: string; description: string[]; model?: string; models?: ModelRef[]; modelNote?: string; forms?: ModelRef[]; image?: string; states: string[]; moves: Move[];
   tips?: string[]; notes?: string[]; related?: string[]; places?: string[]; lore?: string | string[];
 }
@@ -36,7 +36,16 @@ export interface CompanionInfo {
 export interface State {
   id: string; name: string; kind: 'etat' | 'entrave'; status: Status; duration: string; summary: string; rules: string[]; color?: string;
 }
-export interface Stat { id: string; name: string; family: string; base: string; bounds: string; summary: string; formula: string[] }
+export interface Stat { id: string; name: string; family: string; base: string; bounds: string; summary: string; formula: string[]; serpico?: string; status?: Status }
+export interface DataStat { id: string; name: string; summary: string; formula?: string[]; key?: string; cap?: string; format?: string; guts?: string; serpico?: string; bounds?: string; status?: Status }
+export interface DataFamily { id: string; name: string; icon: string; only?: string; shared?: boolean; stats: DataStat[] }
+export interface Term { id: string; name: string; text: string }
+export interface DataInfo {
+  lead: string; note: string; families: DataFamily[]; words: Term[];
+  damage: { steps: { title: string; text: string }[]; example: string };
+  timing: { lead: string; terms: Term[]; note: string };
+  moves: Record<string, { name: string; source: string; recovery: number; note?: string }[]>;
+}
 export interface Item {
   id: string; name: string; kind: string; family: string; status: Status; effect?: string; legendary?: string; malus?: string;
   quest?: string; price?: string; stats?: string[]; states?: string[]; spells?: string[];

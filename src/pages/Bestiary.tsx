@@ -11,7 +11,6 @@ import type { Mob } from '../lib/types';
 
 const RANKS: { id: string; label: string; ranks: string[]; note?: string }[] = [
   { id: 'boss', label: 'Boss et mini-boss', ranks: ['boss', 'miniboss'] }, { id: 'apotre', label: 'Apôtres', ranks: ['apostle'] },
-  { id: 'elite', label: 'Élites', ranks: ['elite'], note: "Des ennemis renforcés. Dans l'Arène, les élites sont déjà dans les vagues. En Aventure, ils auront une chance d'apparaître ou seront prévus dans certaines vagues : c'est à venir." },
   { id: 'ennemi', label: 'Ennemis', ranks: ['normal'] }, { id: 'invocation', label: 'Invocations', ranks: ['summon'], note: "Appelés au combat par un boss ou un lanceur de sorts. Certains se croisent aussi seuls." }, { id: 'animal', label: 'Animaux', ranks: ['animal'] },
 ];
 
@@ -54,7 +53,7 @@ function MobCard({ mob }: { mob: Mob }) {
   return (
     <a className={`card rank-${mob.rank}`} href={`#/bestiaire/${mob.id}`}>
       <span className="card-art">{img ? <img src={img} alt="" loading="lazy" width={320} height={400} /> : <Icon name="crane" size={64} />}</span>
-      <span className="card-text"><strong>{mob.name}</strong><small>{mob.tier ? `Tier ${mob.tier}` : RANK_LABEL[mob.rank]}{mob.status !== 'ready' && <StatusTag status={mob.status} />}</small></span>
+      <span className="card-text"><strong>{mob.name}</strong><small>{mob.tier ? `Tier ${mob.tier}` : RANK_LABEL[mob.rank]}{mob.eliteOf && <span>Version élite</span>}{mob.status !== 'ready' && <StatusTag status={mob.status} />}</small></span>
     </a>
   );
 }
@@ -74,7 +73,7 @@ function MobSheet({ mob, focus }: { mob: Mob; focus?: string }) {
       <div className="sheet">
         <ModelStage name={mob.name} model={mob.model} models={mob.models} note={mob.modelNote} image={imageOf(mob)} icon="crane" />
         <div className="sheet-text">
-          <p className="kind">{RANK_LABEL[mob.rank]}{mob.tier ? `, tier ${mob.tier}` : ''}, {mob.family.toLowerCase()} <StatusTag status={mob.status} /></p>
+          <p className="kind">{RANK_LABEL[mob.rank]}{mob.eliteOf ? ', version élite' : ''}{mob.tier ? `, tier ${mob.tier}` : ''}, {mob.family.toLowerCase()} <StatusTag status={mob.status} /></p>
           <h1>{mob.name}</h1>
           <p className="lead">{mob.tagline}</p>
           {mob.description.map((t, i) => <p key={i}><Rich text={t} /></p>)}
@@ -121,7 +120,7 @@ function MobSheet({ mob, focus }: { mob: Mob; focus?: string }) {
 /** Stats du jeu, recalculées pour le nombre de joueurs et pour la version élite. */
 function MobStats({ mob }: { mob: Mob }) {
   const [players, setPlayers] = useState('1'), [elite, setElite] = useState(false);
-  const canElite = mob.rank === 'summon' || (mob.rank === 'normal' && !mob.forms);
+  const canElite = !mob.eliteOf && (mob.rank === 'summon' || (mob.rank === 'normal' && !mob.forms));
   const mult = canElite && elite ? elites.Default : null;
   const animal = mob.rank === 'animal';
   const value = (k: string, v: number) => k === 'MaxHealth' ? v * (mult?.HealthMultiplier ?? 1) * (animal ? 1 : coop[players].HealthMultiplier) : k === 'MaxWalkSpeed' ? v * (mult?.SpeedMultiplier ?? 1) : v;

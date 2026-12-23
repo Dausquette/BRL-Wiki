@@ -444,3 +444,11 @@ main:focus { outline: none; }
 .compare thead th { font-size: 1.0625rem; }
 .common-title { margin-top: 1.75rem; }
 .common-title + .ledger { margin-top: .5rem; }
+
+.own-states { list-style: none; padding: 0; margin: 1rem 0 2.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1rem; }
+.own-states > li { background: var(--ink-2); border-top: 3px solid var(--tint); padding: 1rem 1.1rem 1.1rem; display: grid; gap: .55rem; align-content: start; }
+.own-states p { margin: 0; }
+.own-link { display: flex; align-items: center; gap: .7rem; text-decoration: none; font-size: 1.25rem; } .own-link:hover strong { text-decoration: underline; }
+.wrath { display: grid; grid-template-columns: auto 1fr; gap: 1.5rem; align-items: center; margin: 3.5rem 0 4rem; padding: 1.5rem; border: 1px solid var(--tint); max-width: 860px; }
+.wrath h2 { margin: 0 0 .4rem; } .wrath p { margin: .4rem 0 0; }
+@media (max-width: 640px) { .wrath { grid-template-columns: 1fr; gap: .75rem; } }

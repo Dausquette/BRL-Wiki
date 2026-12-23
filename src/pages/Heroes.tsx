@@ -81,7 +81,8 @@ function Upcoming({ focus }: { focus?: string }) {
       {upcomingHeroes.map(h => (
         <section key={h.id} className="block coming" data-anchor={h.id}>
           <div><h2>{h.name}</h2><p className="kind">{h.role}, {h.era} <StatusTag status="soon" /></p><p className="lead">{h.signature}</p>
-            {h.companion && <p>Son compagnon : <EntryLink to={`companion:${h.companion}`} />.</p>}</div>
+            {h.companion && <p>Son compagnon : <EntryLink to={`companion:${h.companion}`} />.</p>}
+            {h.predisposedStates && <><h3>États prédisposés</h3><StateChips ids={h.predisposedStates} /></>}</div>
           <div>
             {h.kit.length ? <><h3>{h.kitTitle}</h3><dl className="advice">{h.kit.map(k => <div key={k.title}><dt>{k.title}</dt><dd><Rich text={k.text} /></dd></div>)}</dl></> : <p className="aside">Ses sorts restent à concevoir.</p>}
             {h.synergies.length > 0 && <><h3>Synergies prévues à plusieurs</h3><Bullets items={h.synergies.map(s => `${s.name} : ${s.text}`)} /></>}

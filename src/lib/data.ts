@@ -49,11 +49,20 @@ const FORMAT: Record<string, (v: number) => string> = {
   speed: v => `${num(v / 100, 1)} m/s`, metre: v => `${num(v / 100, 1)} m`, deg: v => `${num(v)}°`,
 };
 const UNIT: Record<string, (v: number) => string> = { frames: v => `${num(v)} images`, plus: v => FORMAT.pct(v) };
-const show = (s: DataStat, hero: string) => (s.key ? FORMAT[s.format!](heroStats[hero][s.key]) : '');
+const show = (s: DataStat, hero: string): string => COMPUTED[s.id] ? COMPUTED[s.id](hero) : (s.key ? FORMAT[s.format!](heroStats[hero][s.key]) : '');
 const limits = (s: DataStat) => {
   const f = UNIT[s.format!] ?? FORMAT[s.format!], [min, max] = caps[s.cap ?? ''] ?? [];
   return min != null && max != null ? `${f(min).replace(/ (?:images|s|m|m\/s|%)$/, '')} à ${f(max)}`.replace('-', '−') : max != null ? `${f(max)} au plus` : '';
 };
+/** Combo au clic de chaque héros : cadence et DPS théorique, calculés sur les coups des tables du jeu. */
+const CLICK_COMBO: Record<string, string[]> = { Guts: ['Guts_Light_1', 'Guts_Light_2', 'Guts_Light_3'], Serpico: ['Serpico_Light_1', 'Serpico_Light_2', 'Serpico_Light_3'] };
+const combo = (hero: string) => {
+  const s = heroStats[hero], hits = CLICK_COMBO[hero].map(id => (gameMovesJson as unknown as Record<string, Record<string, number>>)[`MeleeAttacks/${id}`]);
+  const time = hits.reduce((t, m) => t + (m.impactFrames ? m.impactFrames / 60 : m.windup) + m.recovery, 0);
+  const damage = hits.reduce((t, m) => t + m.damage + Math.ceil(s.Attack * (m.ratio ?? 0) - 1e-6), 0);
+  return { cadence: hits.length / time, dps: (damage / time) * (1 + s.CritChance * (s.CritDamage - 1)) };
+};
+const COMPUTED: Record<string, (hero: string) => string> = { aspd: h => `${num(combo(h).cadence, 2)} coups/s`, dps: h => `${num(combo(h).dps, 0)} dégâts/s` };
 const known = new Map((statsJson as unknown as Stat[]).map(s => [s.id, s]));
 for (const f of dataInfo.families) for (const s of f.stats) known.set(s.id, {
   id: s.id, name: s.name, family: f.name, summary: s.summary, formula: s.formula ?? known.get(s.id)?.formula ?? [], status: s.status,

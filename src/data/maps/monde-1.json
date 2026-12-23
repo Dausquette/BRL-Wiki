@@ -652,7 +652,7 @@
       "mobs": [],
       "notes": [
         "Une chance sur deux d'être hostiles.",
-        "Leurs éblouissements ralentissent et voilent l'écran ; une esquive ou un mur en protège.",
+        "Ils [[state:eblouissement|aveuglent]] et ralentissent ; une esquive ou un mur en protège.",
         "Pas de coffre.",
         "Les elfes hostiles rejoindront le monde 2 : ce lieu sera revu."
       ]

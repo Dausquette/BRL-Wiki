@@ -7,7 +7,8 @@
     "duration": "2,5 s",
     "summary": "Dégâts rapides ; un ennemi tué en brûlant explose.",
     "rules": [
-      "4 + 5 % Attaque toutes les 0,5 s. Explosion : 10 dégâts, 3 m, applique Brûlure."
+      "4 + 4 % Attaque + 4 % Puissance toutes les 0,5 s.",
+      "Explosion : 75 % de l'Attaque ou 50 % de la Puissance, selon la plus haute stat du héros. Zone de 3 m de diamètre, qui applique Brûlure."
     ],
     "color": "#e8772e"
   },
@@ -17,11 +18,11 @@
     "kind": "etat",
     "status": "draft",
     "duration": "4 s",
-    "summary": "Dégâts bruts qui ignorent armure et boucliers.",
+    "summary": "Dégâts bruts, et une plaie qui s'ouvre quand l'ennemi attaque.",
     "rules": [
-      "2 par tiers de seconde, soit 24 en 4 s. +1 % de fatigue par tic, soit 12 %.",
-      "Un ennemi étourdi pendant qu'il saigne reste étourdi 1 s de plus.",
-      "Pas de baisse des soins : le Chaos le fait déjà (−30 %)."
+      "2 + 5 % Attaque par tiers de seconde, sans compter l'armure ni les boucliers.",
+      "Plaie ouverte : un ennemi qui attaque en saignant subit des dégâts bruts en plus. Montant à définir.",
+      "Un ennemi étourdi pendant qu'il saigne le reste 1 s de plus, quelle que soit sa résistance."
     ],
     "color": "#a3202a"
   },
@@ -43,25 +44,13 @@
     "kind": "etat",
     "status": "draft",
     "duration": "4,5 s",
-    "summary": "Se cumule ; ralentit de 15 % par cumul.",
+    "summary": "Défensif : il ralentit les pas et les attaques de l'ennemi.",
     "rules": [
+      "Vitesse de déplacement : −8 % par cumul, −24 % à 3 cumuls.",
+      "Vitesse d'attaque : −10 %.",
       "3 + 8 % Puissance toutes les 1,5 s, par cumul. 3 cumuls : Gel éternel 3 s, puis 25 + 150 % Puissance, 10 s de recharge."
     ],
     "color": "#7fc4e8"
-  },
-  {
-    "id": "effroi",
-    "name": "Effroi",
-    "kind": "etat",
-    "status": "draft",
-    "duration": "6 s",
-    "summary": "État propre à Farnese, comme Chaos pour Guts. L'ennemi fait moins mal et frappe moins vite.",
-    "rules": [
-      "−25 % de dégâts infligés, −10 % de cadence.",
-      "Aucun objet partagé, familier ou autre héros ne le pose."
-    ],
-    "color": "#a7a9ad",
-    "hero": "farnese"
   },
   {
     "id": "empoisonnement",
@@ -69,9 +58,10 @@
     "kind": "etat",
     "status": "draft",
     "duration": "8 s",
-    "summary": "Longs dégâts ; allonge les recharges ennemies.",
+    "summary": "Défensif : longs dégâts, et des attaques ennemies plus espacées.",
     "rules": [
-      "1,5 + PV max ÷ 600 par seconde ; recharges +1 s."
+      "2 + 10 % Puissance par seconde, pendant 8 s.",
+      "L'ennemi met 1 s de plus à récupérer entre toutes ses attaques."
     ],
     "color": "#a9b93a"
   },
@@ -102,6 +92,21 @@
     ],
     "color": "#5fc9a6",
     "hero": "serpico"
+  },
+  {
+    "id": "effroi",
+    "name": "Effroi",
+    "kind": "etat",
+    "status": "draft",
+    "duration": "6 s",
+    "summary": "État propre à Farnese. L'ennemi fait moins mal et se fatigue plus vite.",
+    "rules": [
+      "−20 % de dégâts infligés.",
+      "Sa [[stat:fat|fatigue]] monte 25 % plus vite.",
+      "Aucun objet partagé, familier ou autre héros ne le pose."
+    ],
+    "color": "#a7a9ad",
+    "hero": "farnese"
   },
   {
     "id": "astral",
@@ -159,14 +164,27 @@
     "color": "#6f9fb8"
   },
   {
+    "id": "amorphe",
+    "name": "Amorphe",
+    "kind": "entrave",
+    "status": "soon",
+    "duration": "à définir",
+    "summary": "La cible attaque moins vite.",
+    "rules": [
+      "Baisse la [[stat:aspd|vitesse d'attaque]]. Des ennemis pourront l'infliger.",
+      "Force et durée : à définir."
+    ],
+    "color": "#a08fb0"
+  },
+  {
     "id": "eblouissement",
-    "name": "Éblouissement",
+    "name": "Aveuglé",
     "kind": "entrave",
     "status": "ready",
     "duration": "bref",
-    "summary": "Aveugle le héros un court instant.",
+    "summary": "Voile la vue un court instant.",
     "rules": [
-      "Infligé par les elfes hostiles, prévus au monde 2, sans signal : il doit surprendre."
+      "Seuls les ennemis l'infligent, jamais un héros. Ce sera le cas des elfes hostiles, prévus au monde 2, sans signal : il doit surprendre."
     ],
     "color": "#f1e6b0"
   },

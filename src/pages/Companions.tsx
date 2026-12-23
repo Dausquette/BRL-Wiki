@@ -33,6 +33,7 @@ export function Companions({ focus }: { focus?: string }) {
                 {c.description.map((t, i) => <p key={i}><Rich text={t} /></p>)}
                 <dl className="ledger">
                   <div><dt>Passif</dt><dd>{c.passive ? <Rich text={c.passive} /> : 'À définir'}</dd></div>
+                  <div><dt>État posé au niveau 4</dt><dd>{c.state ? <EntryLink to={`state:${c.state}`} /> : 'À définir'}</dd></div>
                   <div><dt>Stats augmentées</dt><dd>{c.stats.length ? c.stats.map((s, i) => <span key={s}>{i > 0 && ', '}<EntryLink to={`stat:${s}`} /></span>) : 'À définir'}</dd></div>
                 </dl>
                 <Bullets items={c.notes} />

@@ -34,13 +34,22 @@
           "id": "aspd",
           "name": "Vitesse d'attaque",
           "summary": "Nombre de coups légers par seconde quand on enchaîne au plus vite. On parle aussi de cadence.",
-          "guts": "1,8 coup/s",
-          "serpico": "2,07 coups/s",
           "bounds": "×0,75 à ×1,5 de la cadence du héros",
           "formula": [
             "Cadence = (cadence du héros + bonus en coups par seconde) × Frénésie du fauve.",
             "Elle raccourcit la préparation et la récupération des attaques.",
             "Elle ne change ni le maintien d'une charge, ni le sweet spot, ni les recharges, ni l'esquive, ni la parade."
+          ]
+        },
+        {
+          "id": "dps",
+          "name": "DPS théorique",
+          "summary": "Dégâts par seconde en enchaînant les coups légers au clic, sans jamais s'arrêter.",
+          "bounds": "",
+          "formula": [
+            "DPS = dégâts du combo au clic ÷ sa durée × (1 + chance de critique × (dégâts critiques − 1)).",
+            "Compté avec les stats de départ, tous les coups touchant une seule cible sans armure.",
+            "Les coups chargés, les sweet spots, les ruées et les sorts n'y sont pas : en jeu, un bon joueur fait plus."
           ]
         },
         {
@@ -161,7 +170,7 @@
           "name": "Résistance aux effets",
           "summary": "Raccourcit la durée des effets subis : étourdissement, ralentissement, poison…",
           "guts": "20 %",
-          "serpico": "15 %",
+          "serpico": "12,5 %",
           "cap": "EffectResistance",
           "format": "pct",
           "formula": [
@@ -983,6 +992,8 @@
     "armor",
     "att",
     "pow",
+    "aspd",
+    "dps",
     "crit",
     "res",
     "projectile",

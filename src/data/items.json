@@ -93,8 +93,28 @@
     ]
   },
   {
+    "id": "m-offensif",
+    "name": "Malin offensif",
+    "kind": "malin",
+    "family": "Attaque et dégâts",
+    "status": "draft",
+    "effect": "+15 % (×1,15) sur l'Attaque, la vitesse d'attaque, la Puissance, la chance de critique, les dégâts critiques et les dégâts du sweet spot.",
+    "malus": "−10 % sur la vie, l'armure et la vitesse de déplacement.",
+    "stats": [
+      "att",
+      "aspd",
+      "pow",
+      "crit",
+      "critd",
+      "ssm",
+      "hp",
+      "armor",
+      "ms"
+    ]
+  },
+  {
     "id": "m-reste",
-    "name": "3 Malins à trouver",
+    "name": "2 Malins à trouver",
     "kind": "malin",
     "family": "À trouver",
     "status": "draft",
@@ -265,7 +285,7 @@
     "family": "Applique un état",
     "status": "draft",
     "effect": "Le sort projectile applique Saignement.",
-    "legendary": "+1 % de fatigue de plus par tic de Saignement.",
+    "legendary": "À définir.",
     "price": "300",
     "stats": [
       "fat"

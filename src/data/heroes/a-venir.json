@@ -1,42 +1,103 @@
 {
   "upcoming": [
     {
-      "id": "schierke", "name": "Schierke", "era": "Post-Éclipse", "role": "Magie de zone",
+      "id": "schierke",
+      "name": "Schierke",
+      "era": "Post-Éclipse",
+      "role": "Magie de zone",
       "signature": "Sorts élémentaires et contrôle des foules. Difficile à prendre en main, mais très interactive.",
       "kitTitle": "Kit décidé, à construire",
       "kit": [
-        { "title": "Sweet spot", "text": "Tous ses coups en ont un, qui augmente les dégâts." },
-        { "title": "Sort à accélération", "text": "Il part lentement, puis accélère fortement à mi-parcours." },
-        { "title": "Sort de rétractation", "text": "Une zone en longueur qui se resserre à l'horizontale. Une seconde activation refait des dégâts." },
-        { "title": "Objet magique", "text": "Deux sorts jouent avec un objet posé au sol, qu'elle pousse ou attire vers elle." },
-        { "title": "Parade", "text": "Un bouclier invincible, qui arrête même les coups imparables. Dans ce cas, la recharge de la parade n'est pas réinitialisée." },
-        { "title": "Sort ultimate", "text": "Elle invoque une déesse contactée dans le monde astral." },
-        { "title": "État spécial", "text": "[[state:astral]] : il réduira la recharge de tous ses sorts." },
-        { "title": "À l'étude : portail", "text": "Un portail qui téléporte son équipe pendant 20 secondes, avec une longue recharge. Les ennemis ne peuvent pas l'emprunter." }
+        {
+          "title": "Sweet spot",
+          "text": "Tous ses coups en ont un, qui augmente les dégâts."
+        },
+        {
+          "title": "Sort à accélération",
+          "text": "Il part lentement, puis accélère fortement à mi-parcours."
+        },
+        {
+          "title": "Sort de rétractation",
+          "text": "Une zone en longueur qui se resserre à l'horizontale. Une seconde activation refait des dégâts."
+        },
+        {
+          "title": "Objet magique",
+          "text": "Deux sorts jouent avec un objet posé au sol, qu'elle pousse ou attire vers elle."
+        },
+        {
+          "title": "Parade",
+          "text": "Un bouclier invincible, qui arrête même les coups imparables. Dans ce cas, la recharge de la parade n'est pas réinitialisée."
+        },
+        {
+          "title": "Sort ultimate",
+          "text": "Elle invoque une déesse contactée dans le monde astral."
+        },
+        {
+          "title": "État spécial",
+          "text": "[[state:astral]] : il réduira la recharge de tous ses sorts."
+        },
+        {
+          "title": "À l'étude : portail",
+          "text": "Un portail qui téléporte son équipe pendant 20 secondes, avec une longue recharge. Les ennemis ne peuvent pas l'emprunter."
+        }
       ],
       "synergies": [
-        { "name": "Tempête élémentaire", "text": "Le vent de [[hero:serpico|Serpico]] déplace et agrandit les zones de sort de Schierke." },
-        { "name": "Cercle de garde", "text": "Les barrières de [[hero:farnese|Farnese]] blessent les ennemis qui les touchent." }
+        {
+          "name": "Tempête élémentaire",
+          "text": "Le vent de [[hero:serpico|Serpico]] déplace et agrandit les zones de sort de Schierke."
+        },
+        {
+          "name": "Cercle de garde",
+          "text": "Les barrières de [[hero:farnese|Farnese]] blessent les ennemis qui les touchent."
+        }
       ],
-      "companion": "ivalera"
-    },
-    {
-      "id": "pippin", "name": "Pippin", "era": "Âge d'or", "role": "Tank",
-      "signature": "Charge, saisie et protection des alliés.",
-      "kit": [],
-      "synergies": [
-        { "name": "Charge du Faucon", "text": "Sous un ordre de Casca, la charge de Pippin renverse tous les ennemis sur sa ligne." }
+      "companion": "ivalera",
+      "predisposedStates": [
+        "astral",
+        "gel",
+        "brulure"
       ]
     },
     {
-      "id": "farnese", "name": "Farnese", "era": "Post-Éclipse", "role": "Support et contrôle",
+      "id": "pippin",
+      "name": "Pippin",
+      "era": "Âge d'or",
+      "role": "Tank",
+      "signature": "Charge, saisie et protection des alliés.",
+      "kit": [],
+      "synergies": [
+        {
+          "name": "Charge du Faucon",
+          "text": "Sous un ordre de Casca, la charge de Pippin renverse tous les ennemis sur sa ligne."
+        }
+      ]
+    },
+    {
+      "id": "farnese",
+      "name": "Farnese",
+      "era": "Post-Éclipse",
+      "role": "Support et contrôle",
       "signature": "Barrières et sorts de protection.",
       "kit": [
-        { "title": "État spécial", "text": "[[state:effroi]] : l'ennemi fait moins mal et frappe moins vite. Aucun autre héros ne peut le poser." }
+        {
+          "title": "État spécial",
+          "text": "[[state:effroi]] : l'ennemi fait moins mal et se fatigue plus vite. Aucun autre héros ne peut le poser."
+        }
       ],
       "synergies": [
-        { "name": "Rempart du Berserker", "text": "Sous une barrière de Farnese, la rage de [[hero:guts|Guts]] monte 50 % plus vite sans lui coûter de vie." },
-        { "name": "Cercle de garde", "text": "Avec [[hero:schierke|Schierke]], ses barrières blessent les ennemis qui les touchent." }
+        {
+          "name": "Rempart du Berserker",
+          "text": "Sous une barrière de Farnese, la rage de [[hero:guts|Guts]] monte 50 % plus vite sans lui coûter de vie."
+        },
+        {
+          "name": "Cercle de garde",
+          "text": "Avec [[hero:schierke|Schierke]], ses barrières blessent les ennemis qui les touchent."
+        }
+      ],
+      "predisposedStates": [
+        "effroi",
+        "empoisonnement",
+        "vulnerable"
       ]
     }
   ]

@@ -137,7 +137,7 @@
   "EffectResistance": 0
  },
  "Enemy_SkeletonSword": {
-  "MaxHealth": 180,
+  "MaxHealth": 140,
   "Armor": 0,
   "MaxWalkSpeed": 420,
   "EffectResistance": 0
@@ -225,11 +225,11 @@
   "RiposteBonus": 0.25
  },
  "Serpico": {
-  "MaxHealth": 120,
-  "Armor": 6,
+  "MaxHealth": 90,
+  "Armor": 3,
   "MaxWalkSpeed": 660,
   "EffectResistance": 0.05,
-  "Attack": 10,
+  "Attack": 8,
   "Power": 3,
   "CritChance": 0.05,
   "CritDamage": 1.5,

@@ -107,24 +107,38 @@ function Combat({ focus }: { focus?: string }) {
   );
 }
 
-const STATE_GROUPS: { title: string; text: string; has: (s: State) => boolean }[] = [
-  { title: 'États partagés', text: "Tous les héros peuvent les poser, par les objets et l'arbre de compétences.", has: s => s.kind === 'etat' && !s.hero && s.id !== 'courroux' },
-  { title: 'États propres à un héros', text: 'Un seul héros peut poser chacun d\'eux.', has: s => !!s.hero },
-  { title: 'Réaction', text: "Quatre états différents en même temps sur un ennemi la déclenchent, partagés ou propres à un héros.", has: s => s.id === 'courroux' },
-  { title: 'Entraves', text: 'Elles gênent sans compter comme un état.', has: s => s.kind === 'entrave' },
-];
+const StateList = ({ list }: { list: State[] }) => (
+  <ul className="lex">{list.map(s => <li key={s.id}><EntryLink to={`state:${s.id}`} className="lex-link"><Icon name={s.id} size={26} color={s.color} /><strong>{s.name}</strong><span>{s.summary}</span><StatusTag status={s.status} /></EntryLink></li>)}</ul>
+);
 
 function States() {
+  const wrath = states.find(s => s.id === 'courroux');
   return (
     <section className="block first">
       <h1>États et entraves</h1>
-      {STATE_GROUPS.map(g => (
-        <div key={g.title}>
-          <h2>{g.title}</h2>
-          <p className="aside">{g.text}</p>
-          <ul className="lex">{states.filter(g.has).map(s => <li key={s.id}><EntryLink to={`state:${s.id}`} className="lex-link"><Icon name={s.id} size={26} color={s.color} /><strong>{s.name}</strong><span>{s.summary}</span><StatusTag status={s.status} /></EntryLink></li>)}</ul>
-        </div>
-      ))}
+      <h2>États partagés</h2>
+      <p className="aside">Tous les héros peuvent les poser, par les objets et l'arbre de compétences.</p>
+      <StateList list={states.filter(s => s.kind === 'etat' && !s.hero && s !== wrath)} />
+
+      <h2>États spéciaux</h2>
+      <p className="aside">Chacun appartient à un seul héros.</p>
+      <ul className="own-states">{states.filter(s => s.hero).map(s => (
+        <li key={s.id} style={{ '--tint': s.color } as React.CSSProperties}>
+          <p className="kind">État de <EntryLink to={`hero:${s.hero}`} /></p>
+          <EntryLink to={`state:${s.id}`} className="own-link"><Icon name={s.id} size={34} color={s.color} /><strong>{s.name}</strong></EntryLink>
+          <p><Rich text={s.summary.replace(/^État propre à [^.]+\. /, '')} /></p>
+          <StatusTag status={s.status} />
+        </li>
+      ))}</ul>
+
+      {wrath && <div className="wrath" style={{ '--tint': wrath.color } as React.CSSProperties}>
+        <Icon name={wrath.id} size={64} color={wrath.color} />
+        <div><h2><EntryLink to={`state:${wrath.id}`} /></h2><p className="lead">Quatre états différents en même temps sur un ennemi le déclenchent, partagés ou spéciaux.</p>{wrath.rules.map((r, n) => <p key={n}><Rich text={r} /></p>)}</div>
+      </div>}
+
+      <h2>Entraves</h2>
+      <p className="aside">Elles gênent sans compter comme un état. Certaines peuvent aussi toucher les héros.</p>
+      <StateList list={states.filter(s => s.kind === 'entrave')} />
     </section>
   );
 }

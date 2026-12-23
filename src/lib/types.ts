@@ -25,10 +25,10 @@ export interface Hero {
 }
 export interface UpcomingHero {
   id: string; name: string; era: string; role: string; signature: string; kitTitle?: string; kit: { title: string; text: string }[];
-  synergies: { name: string; text: string }[]; companion?: string;
+  synergies: { name: string; text: string }[]; companion?: string; predisposedStates?: string[];
 }
 export interface Companion {
-  id: string; name: string; kind: string; status: Status; icon: string; description: string[]; passive: string; stats: string[]; notes?: string[];
+  id: string; name: string; kind: string; status: Status; icon: string; description: string[]; state?: string; passive: string; stats: string[]; notes?: string[];
 }
 export interface CompanionInfo {
   status: Status; lead: string; rules: { title: string; text: string }[]; levels: { level: number; power: number; cost: number }[]; levelsNote: string;

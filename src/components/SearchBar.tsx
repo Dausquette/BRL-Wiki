@@ -8,7 +8,7 @@ import { StatusTag, Thumb } from './ui';
 
 const FILTERS: { label: string; types: EntryType[] }[] = [
   { label: 'Héros', types: ['hero'] }, { label: 'Sorts', types: ['spell'] }, { label: 'Stats', types: ['stat'] }, { label: 'États', types: ['state'] },
-  { label: 'Objets', types: ['item'] }, { label: 'Bénédictions', types: ['bless'] }, { label: 'Arbre', types: ['node'] },
+  { label: 'Objets', types: ['item'] }, { label: 'Bénédictions', types: ['bless'] }, { label: 'Compagnons', types: ['companion'] }, { label: 'Arbre', types: ['node'] },
   { label: 'Maps et lieux', types: ['map', 'poi', 'floor'] }, { label: 'Créatures', types: ['mob', 'move'] },
 ];
 const LIMIT = 40;

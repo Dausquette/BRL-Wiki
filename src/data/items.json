@@ -1225,5 +1225,14 @@
     "status": "ready",
     "effect": "Brisée en trois morceaux, un par patrouille de gardes du comte vaincue. Entière, elle ouvre la cellule de Vargas sous le [[poi:monde-1.chateau-du-comte|château du comte]].",
     "model": "clef-du-donjon"
+  },
+  {
+    "id": "sucrerie-elfique",
+    "name": "Sucrerie elfique",
+    "kind": "aventure",
+    "family": "Compagnon",
+    "status": "wip",
+    "effect": "Ressource rare du groupe, faite pour nourrir un compagnon et le faire monter de niveau. Une se cache dans une maison du [[poi:monde-1.royaume-de-koka|royaume de Koka]]. Elle ne sert encore à rien tant que les compagnons ne sont pas dans le jeu.",
+    "model": "sucrerie-elfique"
   }
 ]

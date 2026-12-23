@@ -74,6 +74,9 @@ def fix_materials(m, meshes):
                 if n.type == 'TEX_IMAGE' and not usable(n.image): nt.nodes.remove(n)
             if not bsdf.inputs['Roughness'].is_linked: bsdf.inputs['Roughness'].default_value = max(.6, bsdf.inputs['Roughness'].default_value)
             if not bsdf.inputs['Metallic'].is_linked: bsdf.inputs['Metallic'].default_value = 0
+        if m.get('vertexColors') and bsdf:  # teinte peinte sur le maillage, sans texture
+            vc = mat.node_tree.nodes.new('ShaderNodeVertexColor'); vc.layer_name = meshes[0].data.color_attributes[0].name
+            mat.node_tree.links.new(vc.outputs['Color'], bsdf.inputs['Base Color'])
         if m.get('emissive') is False and bsdf:
             for l in list(bsdf.inputs['Emission Color'].links): nt.links.remove(l)
             bsdf.inputs['Emission Strength'].default_value = 0

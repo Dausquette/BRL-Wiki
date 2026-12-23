@@ -9,6 +9,8 @@ Tout le contenu est dans `src/data/`. Aucun texte de jeu n'est écrit dans le co
 | `maps/<id>.json` | une carte : croquis, points d'intérêt, étages |
 | `skilltrees/<héros>.json` | l'arbre d'un héros |
 | `items.json`, `blessings.json` | objets, bénédictions |
+| `companions.json` | compagnons : règles, niveaux, une entrée par compagnon |
+| `heroes/a-venir.json` | héros annoncés : kit décidé, synergies, compagnon |
 | `states.json`, `stats.json` | états, stats (le lexique) |
 | `move-labels.json` | nom affiché de chaque ligne de coup, quand une fiche en regroupe plusieurs |
 | `generated/*.json` | **ne pas modifier à la main** : chiffres recopiés des tables du jeu par `npm run sync`, liste des modèles par `npm run models:optimize` |
@@ -25,7 +27,7 @@ Ajouter un fichier dans `heroes/`, `bestiary/` ou `maps/` suffit : le site le tr
 ## Liens croisés dans un texte
 
 `[[type:id]]` affiche le nom de l'entrée et y mène ; `[[type:id|texte]]` change le texte affiché.
-Types : `hero`, `spell` (`guts.coup-lourd`), `state`, `stat`, `item`, `bless`, `node` (`guts.coup-lourd`), `map`, `poi` (`monde-1.ville-du-comte`), `floor` (`arene.etage-05`), `mob`, `move` (`goule-volante.langue`).
+Types : `hero`, `spell` (`guts.coup-lourd`), `state`, `stat`, `item`, `bless`, `node` (`guts.coup-lourd`), `map`, `poi` (`monde-1.ville-du-comte`), `floor` (`arene.etage-05`), `mob`, `move` (`goule-volante.langue`), `companion`.
 Les liens de retour (« Infligé par… ») sont calculés seuls.
 
 ## Une créature

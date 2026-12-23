@@ -681,6 +681,28 @@
       "notes": [
         "Prévue, pas encore dans le jeu."
       ]
+    },
+    {
+      "id": "meditation",
+      "name": "Lieu de méditation",
+      "status": "draft",
+      "icon": "meditation",
+      "group": "poi",
+      "x": 70.5,
+      "y": 30,
+      "summary": "Une porte vers le monde astral, souvent au bord de la carte, où un héros trouve son compagnon.",
+      "objective": "Repartir avec un compagnon.",
+      "actions": [
+        "Atteindre le niveau 5.",
+        "Méditer.",
+        "Choisir un compagnon parmi 2 propositions."
+      ],
+      "reward": "Un compagnon, comme [[companion:puck|Puck]], qui suit le héros jusqu'à la fin de la partie.",
+      "mobs": [],
+      "notes": [
+        "Aucun combat ici.",
+        "Ce lieu n'est pas encore dans le jeu : sa place sur le croquis est indicative."
+      ]
     }
   ],
   "sketch": {

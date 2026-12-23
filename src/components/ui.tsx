@@ -47,7 +47,7 @@ export function Thumb({ entry, size = 40 }: { entry: Pick<Entry, 'image' | 'icon
 }
 
 const GROUPS: { title: string; types: EntryType[] }[] = [
-  { title: 'Héros et sorts', types: ['hero', 'spell'] }, { title: 'Objets', types: ['item'] }, { title: 'Bénédictions', types: ['bless'] },
+  { title: 'Héros et sorts', types: ['hero', 'spell'] }, { title: 'Objets', types: ['item'] }, { title: 'Bénédictions', types: ['bless'] }, { title: 'Compagnons', types: ['companion'] },
   { title: 'Arbre de compétences', types: ['node'] }, { title: 'Créatures', types: ['mob', 'move'] }, { title: 'Lieux', types: ['poi'] },
   { title: "Étages de l'arène", types: ['floor'] }, { title: 'États et entraves', types: ['state'] },
 ];

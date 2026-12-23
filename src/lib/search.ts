@@ -3,7 +3,7 @@ import type { Entry } from './types';
 
 export const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/[’']/g, ' ').toLowerCase();
 const index = [...registry.values()].map(e => ({ e, name: fold(e.name), sub: fold(`${e.subtitle} ${TYPE_LABEL[e.type]}`), text: fold(e.text) }));
-const WEIGHT: Partial<Record<Entry['type'], number>> = { hero: 6, mob: 5, map: 5, state: 4, poi: 4, item: 3, bless: 3, spell: 3, stat: 2, node: 1 };
+const WEIGHT: Partial<Record<Entry['type'], number>> = { hero: 6, mob: 5, map: 5, state: 4, poi: 4, item: 3, bless: 3, companion: 4, spell: 3, stat: 2, node: 1 };
 
 export function search(query: string): Entry[] {
   const tokens = fold(query).split(/\s+/).filter(Boolean);

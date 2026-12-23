@@ -7,16 +7,17 @@ import { blessings, get, heroes, items, itemIcon, thumbOf, KIND_LABEL, plain, st
 import { num } from '../lib/format';
 import { resolveHref, setQuery, useRoute } from '../lib/router';
 import { fold } from '../lib/search';
+import { Companions } from './Companions';
 import type { Blessing, Item, TreeNode } from '../lib/types';
 
-const SECTIONS = [{ id: 'objets', label: 'Objets' }, { id: 'benedictions', label: 'Bénédictions' }, { id: 'arbre', label: 'Arbre de compétences' }];
+const SECTIONS = [{ id: 'objets', label: 'Objets' }, { id: 'benedictions', label: 'Bénédictions' }, { id: 'arbre', label: 'Arbre de compétences' }, { id: 'compagnons', label: 'Compagnons' }];
 
 export function Progression({ path }: { path: string[] }) {
   const section = path[0] ?? 'objets';
   return (
     <div className="page">
       <nav className="subtabs plain" aria-label="Bonus et progression">{SECTIONS.map(s => <a key={s.id} href={`#/progression/${s.id}`} aria-current={s.id === section ? 'page' : undefined}><span>{s.label}</span></a>)}</nav>
-      {section === 'objets' ? <Items /> : section === 'benedictions' ? <Blessings focus={path[1]} /> : section === 'arbre' ? <Tree hero={path[1] ?? 'guts'} node={path[2]} /> : <NotFound />}
+      {section === 'objets' ? <Items /> : section === 'benedictions' ? <Blessings focus={path[1]} /> : section === 'arbre' ? <Tree hero={path[1] ?? 'guts'} node={path[2]} /> : section === 'compagnons' ? <Companions focus={path[1]} /> : <NotFound />}
     </div>
   );
 }

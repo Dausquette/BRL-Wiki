@@ -1,7 +1,8 @@
 // Charge toutes les données et construit le registre des entrées (recherche, liens croisés, liens de retour).
-import type { Blessing, Entry, EntryType, Floor, GameMap, Hero, Item, Mob, MoveRow, Stat, State, TreeNode, UpcomingHero } from './types';
+import type { Blessing, CompanionInfo, Entry, EntryType, Floor, GameMap, Hero, Item, Mob, MoveRow, Stat, State, TreeNode, UpcomingHero } from './types';
 import itemsJson from '../data/items.json';
 import blessingsJson from '../data/blessings.json';
+import companionsJson from '../data/companions.json';
 import statesJson from '../data/states.json';
 import statsJson from '../data/stats.json';
 import upcomingJson from '../data/heroes/a-venir.json';
@@ -30,6 +31,8 @@ export const mobs = all<Mob>(mobFiles).sort((a, b) => (a.tier ?? 9) - (b.tier ??
 export const maps = all<GameMap>(mapFiles).sort((a, b) => a.mode.localeCompare(b.mode) || a.order - b.order);
 export const items = itemsJson as unknown as Item[];
 export const blessings = blessingsJson as unknown as Blessing[];
+export const companionInfo = companionsJson as unknown as CompanionInfo;
+export const companions = companionInfo.companions;
 export const states = statesJson as unknown as State[];
 export const stats = statsJson as unknown as Stat[];
 export const trees: Record<string, TreeNode[]> = Object.fromEntries(
@@ -62,7 +65,7 @@ export const RANK_LABEL: Record<string, string> = {
 };
 export const TYPE_LABEL: Record<EntryType, string> = {
   hero: 'Héros', spell: 'Sort', state: 'État', stat: 'Stat', item: 'Objet', bless: 'Bénédiction', node: "Nœud d'arbre",
-  map: 'Map', poi: "Point d'intérêt", floor: "Étage de l'arène", mob: 'Créature', move: 'Coup de créature',
+  map: 'Map', poi: "Point d'intérêt", floor: "Étage de l'arène", mob: 'Créature', move: 'Coup de créature', companion: 'Compagnon',
 };
 export const STATUS_LABEL = { ready: 'Prêt', wip: 'En cours', draft: 'Brouillon', soon: 'À venir' } as const;
 
@@ -88,7 +91,8 @@ for (const h of heroes) {
   add('hero', h.id, { name: h.name, subtitle: h.title, status: h.status, href: `#/heros/${h.id}`, text: join(h.role, h.era, h.tagline, h.description), icon: 'heros', image: thumbOf(h) });
   for (const s of h.spells) add('spell', `${h.id}.${s.id}`, { name: s.name, subtitle: `${h.name}, ${s.slot.toLowerCase()}`, status: s.status, href: `#/heros/${h.id}/${s.id}`, text: join(s.slot, s.description, s.details, s.kana?.meaning), icon: s.icon });
 }
-for (const h of upcomingHeroes) add('hero', h.id, { name: h.name, subtitle: `${h.role}, à venir`, status: 'soon', href: '#/heros/a-venir', text: join(h.era, h.signature), icon: 'heros' });
+for (const h of upcomingHeroes) add('hero', h.id, { name: h.name, subtitle: `${h.role}, à venir`, status: 'soon', href: `#/heros/a-venir/${h.id}`, text: join(h.era, h.signature, h.kit.flatMap(k => [k.title, k.text]), h.synergies.flatMap(s => [s.name, s.text])), icon: 'heros' });
+for (const c of companions) add('companion', c.id, { name: c.name, subtitle: `Compagnon, ${c.kind.toLowerCase()}`, status: c.status, href: `#/progression/compagnons/${c.id}`, text: join('familier', c.description, c.passive, c.notes), icon: c.icon });
 for (const i of items) add('item', i.id, { name: i.name, subtitle: i.kind === 'consommable' ? 'Consommable' : `Objet ${i.kind === 'aventure' ? "d'aventure" : KIND_LABEL[i.kind].toLowerCase()}`, status: i.status, href: `#/progression/objets?voir=item:${i.id}`, text: join(i.family, i.effect, i.legendary, i.malus, i.quest), icon: itemIcon(i), image: thumbOf(i) });
 for (const b of blessings) add('bless', b.id, { name: b.name, subtitle: `Bénédiction, ${b.group.toLowerCase()}`, status: b.status, href: `#/progression/benedictions/${b.id}`, text: join(b.summary, b.lines.map(l => l.label)), icon: `bless-${b.id}` });
 for (const [hero, nodes] of Object.entries(trees)) for (const n of nodes) add('node', `${hero}.${n.id}`, { name: n.name, subtitle: `Arbre de ${heroes.find(h => h.id === hero)?.name ?? hero}`, status: n.status, href: `#/progression/arbre/${hero}/${n.id}`, text: join(n.paths.map(p => p.name), n.upgrades, n.ideas), icon: n.spell });
@@ -115,6 +119,8 @@ for (const h of heroes) {
   h.spells.forEach(s => { const k = `spell:${h.id}.${s.id}`; s.states.forEach(x => link(k, `state:${x}`)); scan(k, s); });
 }
 for (const i of items) { const k = `item:${i.id}`; i.states?.forEach(x => link(k, `state:${x}`)); i.stats?.forEach(x => link(k, `stat:${x}`)); i.spells?.forEach(x => heroes.filter(h => !i.hero || h.id === i.hero).forEach(h => link(k, `spell:${h.id}.${x}`))); scan(k, i); }
+for (const c of companions) { const k = `companion:${c.id}`; c.stats.forEach(s => link(k, `stat:${s}`)); scan(k, c); }
+for (const h of upcomingHeroes) { const k = `hero:${h.id}`; if (h.companion) link(k, `companion:${h.companion}`); scan(k, h); }
 for (const b of blessings) b.lines.forEach(l => l.stat && link(`bless:${b.id}`, `stat:${l.stat}`));
 for (const [hero, nodes] of Object.entries(trees)) for (const n of nodes) { const k = `node:${hero}.${n.id}`; link(k, `spell:${hero}.${n.spell}`); n.paths.forEach(p => p.state && link(k, `state:${p.state}`)); n.stats.forEach(s => link(k, `stat:${s}`)); }
 for (const s of states) scan(`state:${s.id}`, s);

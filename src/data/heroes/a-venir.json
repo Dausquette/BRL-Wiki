@@ -1,12 +1,40 @@
 {
   "upcoming": [
-    { "id": "casca", "name": "Casca", "era": "Âge d'or", "role": "Combattante rapide", "signature": "Ordres de commandement qui renforcent les alliés proches" },
-    { "id": "judeau", "name": "Judeau", "era": "Âge d'or", "role": "Polyvalent", "signature": "Couteaux de lancer, ramassage et relance" },
-    { "id": "pippin", "name": "Pippin", "era": "Âge d'or", "role": "Tank", "signature": "Charge, saisie, protection des alliés" },
-    { "id": "corkus", "name": "Corkus", "era": "Âge d'or", "role": "Harcèlement", "signature": "Bonus de dégâts sur les cibles affaiblies ou de dos" },
-    { "id": "griffith", "name": "Griffith", "era": "Âge d'or", "role": "Duelliste", "signature": "Parade supérieure qui renvoie les dégâts, contre-attaque, aura de charisme" },
-    { "id": "isidro", "name": "Isidro", "era": "Post-Éclipse", "role": "Agile", "signature": "Projectiles, dague de feu, esquives enchaînées" },
-    { "id": "farnese", "name": "Farnese", "era": "Post-Éclipse", "role": "Support et contrôle", "signature": "Barrières et sorts de protection" },
-    { "id": "schierke", "name": "Schierke", "era": "Post-Éclipse", "role": "Magie de zone", "signature": "Sorts élémentaires, contrôle des foules" }
+    {
+      "id": "schierke", "name": "Schierke", "era": "Post-Éclipse", "role": "Magie de zone",
+      "signature": "Sorts élémentaires et contrôle des foules. Difficile à prendre en main, mais très interactive.",
+      "kitTitle": "Kit décidé, à construire",
+      "kit": [
+        { "title": "Sweet spot", "text": "Tous ses coups en ont un, qui augmente les dégâts." },
+        { "title": "Sort à accélération", "text": "Il part lentement, puis accélère fortement à mi-parcours." },
+        { "title": "Sort de rétractation", "text": "Une zone en longueur qui se resserre à l'horizontale. Une seconde activation refait des dégâts." },
+        { "title": "Objet magique", "text": "Deux sorts jouent avec un objet posé au sol, qu'elle pousse ou attire vers elle." },
+        { "title": "Parade", "text": "Un bouclier invincible, qui arrête même les coups imparables. Dans ce cas, la recharge de la parade n'est pas réinitialisée." },
+        { "title": "Sort ultimate", "text": "Elle invoque une déesse contactée dans le monde astral." },
+        { "title": "À l'étude : portail", "text": "Un portail qui téléporte son équipe pendant 20 secondes, avec une longue recharge. Les ennemis ne peuvent pas l'emprunter." }
+      ],
+      "synergies": [
+        { "name": "Tempête élémentaire", "text": "Le vent de [[hero:serpico|Serpico]] déplace et agrandit les zones de sort de Schierke." },
+        { "name": "Cercle de garde", "text": "Les barrières de [[hero:farnese|Farnese]] blessent les ennemis qui les touchent." }
+      ],
+      "companion": "ivalera"
+    },
+    {
+      "id": "pippin", "name": "Pippin", "era": "Âge d'or", "role": "Tank",
+      "signature": "Charge, saisie et protection des alliés.",
+      "kit": [],
+      "synergies": [
+        { "name": "Charge du Faucon", "text": "Sous un ordre de Casca, la charge de Pippin renverse tous les ennemis sur sa ligne." }
+      ]
+    },
+    {
+      "id": "farnese", "name": "Farnese", "era": "Post-Éclipse", "role": "Support et contrôle",
+      "signature": "Barrières et sorts de protection.",
+      "kit": [],
+      "synergies": [
+        { "name": "Rempart du Berserker", "text": "Sous une barrière de Farnese, la rage de [[hero:guts|Guts]] monte 50 % plus vite sans lui coûter de vie." },
+        { "name": "Cercle de garde", "text": "Avec [[hero:schierke|Schierke]], ses barrières blessent les ennemis qui les touchent." }
+      ]
+    }
   ]
 }

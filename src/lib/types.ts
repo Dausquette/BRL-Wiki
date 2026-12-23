@@ -1,7 +1,7 @@
 export type Status = 'ready' | 'wip' | 'draft' | 'soon';
 
 export type EntryType =
-  | 'hero' | 'spell' | 'state' | 'stat' | 'item' | 'bless' | 'node' | 'map' | 'poi' | 'floor' | 'mob' | 'move';
+  | 'hero' | 'spell' | 'state' | 'stat' | 'item' | 'bless' | 'node' | 'map' | 'poi' | 'floor' | 'mob' | 'move' | 'companion';
 
 export interface Move {
   id: string; name: string; kind?: string; parry?: 'stun' | 'deflect' | 'unparryable';
@@ -22,7 +22,17 @@ export interface Hero {
   description: string[]; model?: string; models?: ModelRef[]; image?: string; predisposedStates: string[]; spells: Spell[];
   gameplay: { title: string; text: string }[]; notes?: string[];
 }
-export interface UpcomingHero { id: string; name: string; era: string; role: string; signature: string }
+export interface UpcomingHero {
+  id: string; name: string; era: string; role: string; signature: string; kitTitle?: string; kit: { title: string; text: string }[];
+  synergies: { name: string; text: string }[]; companion?: string;
+}
+export interface Companion {
+  id: string; name: string; kind: string; status: Status; icon: string; description: string[]; passive: string; stats: string[]; notes?: string[];
+}
+export interface CompanionInfo {
+  status: Status; lead: string; rules: { title: string; text: string }[]; levels: { level: number; power: number; cost: number }[]; levelsNote: string;
+  notes: string[]; planned: number; companions: Companion[];
+}
 export interface State {
   id: string; name: string; kind: 'etat' | 'entrave'; status: Status; duration: string; summary: string; rules: string[]; color?: string;
 }

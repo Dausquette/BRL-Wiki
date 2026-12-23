@@ -399,3 +399,19 @@ main:focus { outline: none; }
 .forms a { padding: .5rem 1rem; min-height: 40px; font-weight: 500; color: var(--mute); text-decoration: none; }
 .forms a:hover { color: var(--bone); }
 .forms a[aria-current] { background: var(--bone); color: var(--ink); }
+
+/* Compagnons et héros à venir */
+.bond { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; max-width: 760px; margin: 1.25rem 0; list-style: none; }
+.bond li { display: grid; gap: .1rem; font-variant-numeric: lining-nums; }
+.bond small { color: var(--mute); font-size: .9375rem; }
+.bond-bar { display: flex; align-items: flex-end; height: 120px; background: var(--ink-2); border-bottom: 1px solid var(--line-2); margin-bottom: .5rem; }
+.bond-bar i { display: block; width: 100%; background: var(--brass); }
+.companions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 3rem; margin-top: 1.25rem; list-style: none; }
+.companions > li { display: flex; gap: 1.25rem; padding: 1.5rem 0; border-top: 1px solid var(--line); }
+.companions > li > div { flex: 1; min-width: 0; display: grid; gap: .6rem; align-content: start; }
+.companions .todo { color: var(--mute); } .companions .todo .emblem { border-style: dashed; background: none; }
+.coming { display: grid; gap: 1.5rem 3rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.coming > div > h2 { margin: 0; } .coming > div > h3:not(:first-child) { margin-top: 1rem; }
+.coming > div { display: grid; gap: .75rem; align-content: start; }
+@media (min-width: 961px) { .coming { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } }
+.bond strong { white-space: nowrap; } @media (max-width: 640px) { .bond { gap: .6rem; } .bond strong { font-size: .875rem; } }

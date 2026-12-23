@@ -19,6 +19,7 @@
     "Il sacrifie tout son royaume, sauf sa bien-aimée. Il l'enlève, l'épouse de force et a d'elle un enfant, puis bâtit Bayrout sur une petite île cachée : un village où les sangliers ont plus de droits que les humains."
   ],
   "model": "sir-bayrou",
+  "forms": [{ "id": "sir-bayrou", "label": "Forme humaine" }, { "id": "sir-bayrou-apotre", "label": "Forme apôtre" }],
   "states": ["etourdissement", "ralentissement"],
   "moves": [
     {

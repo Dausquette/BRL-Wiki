@@ -12,6 +12,7 @@
     "Il invoque des [[mob:cobra|cobras]] qui le protègent d'un bouclier et empoisonnent les héros."
   ],
   "model": "baron-serpent",
+  "forms": [{ "id": "baron-serpent", "label": "Forme humaine" }, { "id": "baron-serpent-apotre", "label": "Forme apôtre" }],
   "states": ["etourdissement", "empoisonnement"],
   "moves": [
     {

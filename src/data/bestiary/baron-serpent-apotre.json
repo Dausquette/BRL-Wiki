@@ -1,0 +1,17 @@
+{
+  "id": "baron-serpent-apotre",
+  "name": "Baron Serpent, forme apôtre",
+  "status": "soon",
+  "rank": "miniboss",
+  "worlds": [1],
+  "family": "Apôtres",
+  "tagline": "La vraie forme du baron : un apôtre cobra.",
+  "description": [
+    "À la mort de sa forme humaine, le [[mob:baron-serpent|baron Serpent]] doit commencer sa transformation en apôtre cobra et laisser de la [[item:poussiere-d-elfe|poussière d'elfe]].",
+    "Cette forme n'est pas encore dans le jeu : son modèle, ses stats et ses coups restent à faire."
+  ],
+  "forms": [{ "id": "baron-serpent", "label": "Forme humaine" }, { "id": "baron-serpent-apotre", "label": "Forme apôtre" }],
+  "states": [],
+  "moves": [],
+  "related": ["mob:baron-serpent", "mob:cobra"]
+}

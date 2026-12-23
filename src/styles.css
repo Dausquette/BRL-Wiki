@@ -395,3 +395,7 @@ main:focus { outline: none; }
 .sk-names .sk-label { fill: #3b2f28; paint-order: stroke; stroke: #cbbc9c; stroke-width: 6px; stroke-linejoin: round; }
 .sk-names .sk-sea { stroke: #a9ab9c; }
 [data-anchor] { scroll-margin-top: calc(var(--top) + 16px); }
+.forms { width: fit-content; margin: 1rem 0; }
+.forms a { padding: .5rem 1rem; min-height: 40px; font-weight: 500; color: var(--mute); text-decoration: none; }
+.forms a:hover { color: var(--bone); }
+.forms a[aria-current] { background: var(--bone); color: var(--ink); }

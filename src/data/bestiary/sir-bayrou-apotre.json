@@ -14,6 +14,7 @@
     "Il alterne entre une forme d'apôtre humain en armure et une forme de sanglier, avec une seule barre de vie."
   ],
   "model": "sir-bayrou-apotre",
+  "forms": [{ "id": "sir-bayrou", "label": "Forme humaine" }, { "id": "sir-bayrou-apotre", "label": "Forme apôtre" }],
   "states": [],
   "moves": [
     {

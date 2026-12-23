@@ -64,8 +64,13 @@ function MobSheet({ mob, focus }: { mob: Mob; focus?: string }) {
   return (
     <div className="page" ref={root}>
       <p className="crumbs"><a className="xlink" href="#/bestiaire">Bestiaire</a></p>
+      {mob.forms && (
+        <nav className="seg forms" aria-label="Formes">
+          {mob.forms.map(f => <a key={f.id} href={`#/bestiaire/${f.id}`} aria-current={f.id === mob.id ? 'page' : undefined}>{f.label}</a>)}
+        </nav>
+      )}
       <div className="sheet">
-        <ModelStage name={mob.name} model={mob.model} models={mob.models} image={imageOf(mob)} icon="crane" />
+        <ModelStage name={mob.name} model={mob.model} models={mob.models} note={mob.modelNote} image={imageOf(mob)} icon="crane" />
         <div className="sheet-text">
           <p className="kind">{RANK_LABEL[mob.rank]}{mob.tier ? `, tier ${mob.tier}` : ''}, {mob.family.toLowerCase()} <StatusTag status={mob.status} /></p>
           <h1>{mob.name}</h1>

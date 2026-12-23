@@ -13,7 +13,7 @@ class Guard extends Component<{ children: ReactNode; onError: () => void }, { fa
 }
 
 /** Scène d'une fiche : modèle 3D manipulable, avec une image fixe avant le chargement et si la 3D n'est pas possible. */
-export function ModelStage({ name, model, models, image, icon }: { name: string; model?: string; models?: ModelRef[]; image?: string; icon: string }) {
+export function ModelStage({ name, model, models, note, image, icon }: { name: string; model?: string; models?: ModelRef[]; note?: string; image?: string; icon: string }) {
   const list = (models ?? (model ? [{ id: model, label: name }] : [])).filter(m => hasModel(m.id));
   const [current, setCurrent] = useState(list[0]?.id);
   const [state, setState] = useState<'loading' | 'ready' | 'failed'>('loading');
@@ -32,6 +32,7 @@ export function ModelStage({ name, model, models, image, icon }: { name: string;
             </Suspense>
           </Guard>
           {state === 'loading' && <p className="stage-note" role="status">Chargement du modèle ({(modelFiles[current].size / 1e6).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} Mo)</p>}
+          {state === 'ready' && note && <p className="stage-note">{note}</p>}
           {state === 'failed' && <p className="stage-note">La 3D ne s'affiche pas ici : voici une image fixe.</p>}
         </>
       ) : image ? <img className="stage-poster" src={image} alt={name} /> : (

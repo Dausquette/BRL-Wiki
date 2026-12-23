@@ -12,6 +12,8 @@
     "Avant qu'elle n'attaque, le comte humain laisse tomber une poussière d'elfe par joueur : de quoi se soigner avant la seconde phase."
   ],
   "model": "comte-apotre",
+  "modelNote": "Modèle provisoire.",
+  "forms": [{ "id": "comte", "label": "Forme humaine" }, { "id": "comte-apotre", "label": "Forme apôtre" }],
   "states": ["ralentissement"],
   "moves": [
     {

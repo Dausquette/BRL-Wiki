@@ -12,6 +12,7 @@
     "Il enchaîne ensuite la ruée, le fouet, le baiser et le barrage de crachats. Sa mort n'est pas la fin : il se transforme en [[mob:comte-apotre|apôtre]]."
   ],
   "model": "comte",
+  "forms": [{ "id": "comte", "label": "Forme humaine" }, { "id": "comte-apotre", "label": "Forme apôtre" }],
   "states": ["ralentissement", "etourdissement"],
   "moves": [
     {

@@ -20,7 +20,7 @@ Ajouter un fichier dans `heroes/`, `bestiary/` ou `maps/` suffit : le site le tr
 - `ready` : en jeu, fiche à jour
 - `wip` : en cours (dans le jeu mais encore réglé, ou décidé et pas encore codé)
 - `draft` : brouillon de conception
-- `soon` : à venir (cartes et héros annoncés seulement)
+- `soon` : à venir (cartes, héros et formes de boss annoncés seulement)
 
 ## Liens croisés dans un texte
 
@@ -97,6 +97,8 @@ Les liens de retour (« Infligé par… ») sont calculés seuls.
 - `model` : identifiant d'un modèle de `public/models/`. L'image de remplacement et la vignette du même nom sont trouvées seules.
 - `models` : plusieurs formes, avec un bouton pour chacune : `[{ "id": "guts", "label": "Chevalier noir" }, …]`.
 - `image` : une image simple, chemin depuis `public/`, quand il n'y a pas de modèle.
+- `modelNote` : une phrase sous le modèle, par exemple « Modèle provisoire ».
+- `forms` : les fiches d'un même boss sous ses différentes formes ; un sélecteur passe de l'une à l'autre. À écrire dans chacune d'elles.
 - Sans rien de tout cela, la fiche affiche « Modèle 3D à venir ».
 - Une vignette mal cadrée se règle dans `scripts/thumb.mjs` (table `FRAME`), puis `node scripts/thumb.mjs <id>`.
 

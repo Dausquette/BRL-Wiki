@@ -53,7 +53,7 @@ merge('stats.json', STATS.filter(s => s[1] !== 'États' || s[0] === 'dur').map((
 })));
 
 merge('states.json', STATS.filter(s => s[1] === 'États' && STATE_NAMES.has(s[0])).map(([id, , name, duration, , summary, formula]) => ({
-  id: slug(id), name: name.replace(' (Guts)', ''), kind: 'etat', status: 'draft', duration: clean(duration), summary: clean(summary),
+  id: slug(id), name: name.replace(/ \([^)]*\)$/, ''), kind: 'etat', status: 'draft', duration: clean(duration), summary: clean(summary),
   rules: clean(formula).split('\n').map(x => x.trim()).filter(Boolean),
 })));
 
@@ -81,12 +81,13 @@ merge('items.json', ITEMS.filter(i => i.st !== 'X').map(i => {
   return JSON.parse(JSON.stringify(e, (k, v) => v === '' || (Array.isArray(v) && !v.length) ? undefined : v));
 }), dropped);
 
+const RIPOSTE = "Premier bonus d'une des deux voies : la [[stat:rip|riposte]], +10 % d'Attaque et de Puissance pendant 5 s après une parade réussie. La voie reste à choisir.";
 const SPELL = { 'Coup lourd': 'coup-lourd', 'Sort projectile (arbalète)': 'sort-projectile', 'Sort de parade': 'sort-de-parade', 'Sort de contrôle (canon)': 'sort-de-controle', "Sort d'esquive": 'sort-d-esquive', 'Passif': 'passif', 'Sort ultimate (Frénésie du fauve)': 'sort-ultimate', 'Sort soutien (Courage)': 'sort-soutien' };
 merge('skilltrees/guts.json', TREE.map(t => ({
-  id: SPELL[t.name], name: t.name.replace(/ \(.*\)/, ''), spell: SPELL[t.name], status: 'draft', levels: 5,
+  id: SPELL[t.name], name: t.name.replace(/ \(.*\)/, ''), spell: SPELL[t.name], status: 'draft', levels: t.lv, shared: !!t.shared,
   paths: [
     { id: 'etat', name: t.state ? `Voie ${t.state === 'Chaos' ? 'du Chaos' : `de ${t.state}`}` : 'Première voie', ...(t.state ? { state: slug(t.state) } : {}), branches: t.sub ? 2 : 0 },
     { id: 'libre', name: t.alt ? `Voie de ${t.alt}` : t.state ? 'Voie sans état' : 'Seconde voie', branches: t.sub ? 2 : 0 },
   ],
-  upgrades: (t.placed ?? []).map(clean), ideas: (t.ideas ?? []).map(clean), stats: t.stats,
+  upgrades: (t.placed ?? []).map(clean).map(x => (/^1er boost.*Riposte/.test(x) ? RIPOSTE : x)), ideas: (t.ideas ?? []).map(clean), stats: t.stats,
 })));

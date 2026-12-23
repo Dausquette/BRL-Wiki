@@ -86,7 +86,7 @@ function Tree({ hero, node }: { hero: string; node?: string }) {
   if (!h) return <NotFound />;
   const current = nodes?.find(n => n.id === node) ?? nodes?.[0];
   return <>
-    <header className="page-head"><h1>Arbre de compétences</h1><p className="lead">Chaque sort monte jusqu'au niveau 5 et se sépare en deux voies. L'arbre est en conception : les branches se rempliront ici.</p></header>
+    <header className="page-head"><h1>Arbre de compétences</h1><p className="lead">Chaque sort se sépare en deux voies, de 5 ou de 3 niveaux. Quand une voie pose un état, c'est toujours à son niveau 3. L'arbre est en conception : les branches se rempliront ici.</p></header>
     <nav className="subtabs" aria-label="Choisir un héros">{heroes.map(x => <a key={x.id} href={`#/progression/arbre/${x.id}`} aria-current={x.id === hero ? 'page' : undefined}><Thumb entry={get('hero', x.id)!} size={44} /><span>{x.name}</span></a>)}</nav>
     {!nodes || !current ? <p className="aside big">L'arbre de {h.name} reste à concevoir. Ses sorts sont sur <EntryLink to={`hero:${h.id}`}>sa fiche</EntryLink>.</p> : (
       <div className="tree">
@@ -109,11 +109,12 @@ function NodeSheet({ hero, n }: { hero: string; n: TreeNode }) {
           const st = p.state ? states.find(s => s.id === p.state) : undefined;
           return <section key={p.id} style={st ? ({ '--tint': st.color } as React.CSSProperties) : undefined}>
             <h3>{st && <Icon name={st.id} size={22} color={st.color} />}{p.name}</h3>
-            {st && <p>Pose <EntryLink to={`state:${st.id}`} /></p>}
+            {st && <p>Pose <EntryLink to={`state:${st.id}`} /> au niveau 3</p>}
             <ol className="branches">{p.steps?.length ? p.steps.map((s, i) => <li key={i}>{s}</li>) : Array.from({ length: Math.max(p.branches, 1) }, (_, i) => <li key={i} className="todo">{p.branches ? `Branche ${i + 1} à définir` : 'Contenu à définir'}</li>)}</ol>
           </section>;
         })}</div>
       </div>
+      {n.shared && <p className="aside">Case partagée : le 4e niveau de la voie sans état est commun au <EntryLink to={`node:${hero}.sort-projectile`}>sort projectile</EntryLink> et au <EntryLink to={`node:${hero}.sort-d-esquive`}>sort d'esquive</EntryLink>. Le niveau 3 d'un seul des deux suffit pour l'ouvrir.</p>}
       {n.upgrades.length > 0 && <><h3>Déjà retenu</h3><Bullets items={n.upgrades} /></>}
       {n.ideas.length > 0 && <><h3>Pistes à l'étude</h3><Bullets items={n.ideas.map(t => t[0].toUpperCase() + t.slice(1))} /></>}
       {n.stats.length > 0 && <><h3>Stats concernées</h3><p className="chips">{n.stats.map(s => <EntryLink key={s} to={`stat:${s}`} className="chip" />)}</p></>}

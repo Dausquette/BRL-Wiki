@@ -55,11 +55,13 @@
     "kind": "etat",
     "status": "draft",
     "duration": "6 s",
-    "summary": "L'ennemi fait moins mal et frappe moins vite.",
+    "summary": "État propre à Farnese, comme Chaos pour Guts. L'ennemi fait moins mal et frappe moins vite.",
     "rules": [
-      "−25 % de dégâts infligés, −10 % de cadence."
+      "−25 % de dégâts infligés, −10 % de cadence.",
+      "Aucun objet partagé, familier ou autre héros ne le pose."
     ],
-    "color": "#a7a9ad"
+    "color": "#a7a9ad",
+    "hero": "farnese"
   },
   {
     "id": "empoisonnement",
@@ -84,7 +86,8 @@
       "Un cumul par coup, au plus un par lancement et par ennemi. Chrono fini : −60 % des cumuls, puis −1 par seconde.",
       "7 cumuls : épée de Damoclès, 5 s d'attente, rend 50 % des dégâts de Guts, sorts +30 % de taille."
     ],
-    "color": "#e02234"
+    "color": "#e02234",
+    "hero": "guts"
   },
   {
     "id": "tornade",
@@ -97,7 +100,8 @@
       "C'est l'état spécial de [[hero:serpico]], comme le [[state:chaos]] pour [[hero:guts]]. Un de ses objets Uniques le posera.",
       "Effet, durée et cumuls : à définir."
     ],
-    "color": "#5fc9a6"
+    "color": "#5fc9a6",
+    "hero": "serpico"
   },
   {
     "id": "astral",
@@ -112,7 +116,8 @@
       "Ce qu'il donne : quelques secondes de recharge en moins sur tous les sorts de Schierke.",
       "Secondes retirées, nombre de cumuls et durée : à définir."
     ],
-    "color": "#5f86f2"
+    "color": "#5f86f2",
+    "hero": "schierke"
   },
   {
     "id": "courroux",

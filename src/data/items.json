@@ -357,15 +357,14 @@
     "kind": "partage",
     "family": "Applique un état",
     "status": "draft",
-    "effect": "Un sweet spot du coup lourd pose l'état choisi.",
+    "effect": "Un sweet spot du coup lourd applique Vulnérable.",
     "legendary": "Prolonge de 1 s tous les états de la cible.",
     "price": "350",
     "stats": [
       "dur"
     ],
     "states": [
-      "vulnerable",
-      "effroi"
+      "vulnerable"
     ],
     "spells": [
       "coup-lourd"
@@ -409,34 +408,6 @@
     ]
   },
   {
-    "id": "mort-effroi",
-    "name": "Heaume du veilleur",
-    "kind": "partage",
-    "family": "Applique un état",
-    "status": "draft",
-    "effect": "Un ennemi tué effraie les autres à 4 m ; Attaque.",
-    "legendary": "À 6 m, et Effroi dure 2 s de plus.",
-    "price": "300",
-    "stats": [
-      "att"
-    ],
-    "states": [
-      "effroi"
-    ]
-  },
-  {
-    "id": "heaume",
-    "name": "Heaume du veilleur, version bouclier",
-    "kind": "partage",
-    "family": "Applique un état",
-    "status": "draft",
-    "effect": "Un coup absorbé par ton bouclier effraie l'attaquant.",
-    "states": [
-      "effroi"
-    ],
-    "later": true
-  },
-  {
     "id": "carquois",
     "name": "Carquois de vipère",
     "kind": "partage",
@@ -458,11 +429,10 @@
     "kind": "partage",
     "family": "Applique un état",
     "status": "draft",
-    "effect": "L'esquive projette un nuage qui pose l'état choisi.",
-    "legendary": "+2 s de durée. Empoisonnement : les cibles ne se soignent plus.",
+    "effect": "L'esquive projette un nuage qui applique Empoisonnement.",
+    "legendary": "+2 s de durée, et les cibles ne se soignent plus.",
     "states": [
-      "empoisonnement",
-      "effroi"
+      "empoisonnement"
     ],
     "spells": [
       "sort-d-esquive"
@@ -563,7 +533,7 @@
     "kind": "partage",
     "family": "Dégâts des états",
     "status": "draft",
-    "effect": "Renforce 2 états partagés, à choisir (jamais Chaos).",
+    "effect": "Renforce 2 états partagés, à choisir (jamais l'état propre d'un héros).",
     "price": "300",
     "stats": [
       "dot"
@@ -1019,8 +989,8 @@
     "kind": "partage",
     "family": "Dégâts",
     "status": "wip",
-    "effect": "Sous 25 % de tes PV, tous tes dégâts sont multipliés. Le bonus est fixe et se calcule en dernier.",
-    "legendary": "une fois par étage, un coup mortel te laisse à 1 PV.",
+    "effect": "À 25 % de tes PV ou moins, tous tes dégâts sont multipliés. Le bonus est fixe et se calcule en dernier.",
+    "legendary": "Baroud d'honneur : une fois par étage, un coup mortel ne te tue pas et te ramène à 25 % de tes PV.",
     "price": "300",
     "values": [
       {
@@ -1115,11 +1085,11 @@
   },
   {
     "id": "paires",
-    "name": "Objets à 2 états (3 paires)",
+    "name": "Objets à 2 états (2 paires)",
     "kind": "partage",
     "family": "Dégâts des états",
     "status": "draft",
-    "effect": "Brûlure et Gel ; Saignement et Vulnérable ; Empoisonnement et Effroi.",
+    "effect": "Brûlure et Gel ; Saignement et Vulnérable. Empoisonnement reste seul.",
     "later": true
   },
   {

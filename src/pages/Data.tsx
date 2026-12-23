@@ -6,7 +6,7 @@ import { Bullets, EntryLink, Rich, StatusTag, useFocus } from '../components/ui'
 import { backlinks, dataInfo, frames, gameMoves, heroes, plain, states, stats, valueLabel } from '../lib/data';
 import { MOVE_COLUMNS } from '../lib/format';
 import { fold } from '../lib/search';
-import type { Term } from '../lib/types';
+import type { State, Term } from '../lib/types';
 
 const SECTIONS = [{ id: 'stats', label: 'Stats' }, { id: 'combat', label: 'Dégâts et temps de combat' }, { id: 'etats', label: 'États et entraves' }, { id: 'glossaire', label: 'Glossaire' }];
 
@@ -107,15 +107,22 @@ function Combat({ focus }: { focus?: string }) {
   );
 }
 
+const STATE_GROUPS: { title: string; text: string; has: (s: State) => boolean }[] = [
+  { title: 'États partagés', text: "Tous les héros peuvent les poser, par les objets et l'arbre de compétences.", has: s => s.kind === 'etat' && !s.hero && s.id !== 'courroux' },
+  { title: 'États propres à un héros', text: 'Un seul héros peut poser chacun d\'eux.', has: s => !!s.hero },
+  { title: 'Réaction', text: "Quatre états différents en même temps sur un ennemi la déclenchent, partagés ou propres à un héros.", has: s => s.id === 'courroux' },
+  { title: 'Entraves', text: 'Elles gênent sans compter comme un état.', has: s => s.kind === 'entrave' },
+];
+
 function States() {
   return (
     <section className="block first">
       <h1>États et entraves</h1>
-      {(['etat', 'entrave'] as const).map(k => (
-        <div key={k}>
-          <h2>{k === 'etat' ? 'États' : 'Entraves'}</h2>
-          <p className="aside">{k === 'etat' ? "Posés par les objets et l'arbre de compétences. Quatre états différents en même temps déclenchent le Courroux." : 'Elles gênent sans compter comme un état.'}</p>
-          <ul className="lex">{states.filter(s => s.kind === k).map(s => <li key={s.id}><EntryLink to={`state:${s.id}`} className="lex-link"><Icon name={s.id} size={26} color={s.color} /><strong>{s.name}</strong><span>{s.summary}</span><StatusTag status={s.status} /></EntryLink></li>)}</ul>
+      {STATE_GROUPS.map(g => (
+        <div key={g.title}>
+          <h2>{g.title}</h2>
+          <p className="aside">{g.text}</p>
+          <ul className="lex">{states.filter(g.has).map(s => <li key={s.id}><EntryLink to={`state:${s.id}`} className="lex-link"><Icon name={s.id} size={26} color={s.color} /><strong>{s.name}</strong><span>{s.summary}</span><StatusTag status={s.status} /></EntryLink></li>)}</ul>
         </div>
       ))}
     </section>

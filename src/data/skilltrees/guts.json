@@ -30,7 +30,8 @@
     "stats": [
       "heavy",
       "zone"
-    ]
+    ],
+    "shared": false
   },
   {
     "id": "sort-projectile",
@@ -52,7 +53,7 @@
       }
     ],
     "upgrades": [
-      "Niveau 4, partagé avec le sort d'esquive : chaque esquive tire un carreau"
+      "Voie sans état, niveau 4, partagé avec le sort d'esquive : chaque esquive tire un carreau"
     ],
     "ideas": [
       "carreau plus gros et perçant",
@@ -63,34 +64,36 @@
     "stats": [
       "ech",
       "enb"
-    ]
+    ],
+    "shared": true
   },
   {
     "id": "sort-de-parade",
     "name": "Sort de parade",
     "spell": "sort-de-parade",
     "status": "draft",
-    "levels": 5,
+    "levels": 3,
     "paths": [
       {
         "id": "etat",
         "name": "Voie de Saignement",
         "state": "saignement",
-        "branches": 2
+        "branches": 0
       },
       {
         "id": "libre",
         "name": "Voie sans état",
-        "branches": 2
+        "branches": 0
       }
     ],
     "upgrades": [
-      "Premier bonus d'une des deux voies principales : la [[stat:rip|riposte]], +10 % d'Attaque et de Puissance pendant 5 s après une parade réussie. La voie reste à choisir."
+      "Premier bonus d'une des deux voies : la [[stat:rip|riposte]], +10 % d'Attaque et de Puissance pendant 5 s après une parade réussie. La voie reste à choisir."
     ],
     "ideas": [],
     "stats": [
       "rip"
-    ]
+    ],
+    "shared": false
   },
   {
     "id": "sort-de-controle",
@@ -123,30 +126,31 @@
       "czone",
       "cch",
       "range"
-    ]
+    ],
+    "shared": false
   },
   {
     "id": "sort-d-esquive",
     "name": "Sort d'esquive",
     "spell": "sort-d-esquive",
     "status": "draft",
-    "levels": 5,
+    "levels": 3,
     "paths": [
       {
         "id": "etat",
         "name": "Voie de Brûlure",
         "state": "brulure",
-        "branches": 2
+        "branches": 0
       },
       {
         "id": "libre",
         "name": "Voie sans état",
-        "branches": 2
+        "branches": 0
       }
     ],
     "upgrades": [
-      "Voie Brûlure, assez loin : Trait de flamme, la ruée légère lance un trait de feu de 8 m (50 % Attaque et Brûlure)",
-      "Niveau 4, partagé avec le sort projectile : chaque esquive tire un carreau"
+      "Voie Brûlure, niveau 3 : Trait de flamme, la ruée légère lance un trait de feu de 8 m (50 % Attaque et Brûlure)",
+      "Voie sans état, niveau 4, partagé avec le sort projectile : chaque esquive tire un carreau"
     ],
     "ideas": [
       "2 charges (déjà en jeu)"
@@ -154,7 +158,8 @@
     "stats": [
       "dch",
       "dashl"
-    ]
+    ],
+    "shared": true
   },
   {
     "id": "passif",
@@ -176,7 +181,7 @@
       }
     ],
     "upgrades": [
-      "Chaos : Marque de la Bête, le coup léger pose Chaos",
+      "Chaos, niveau 3 : Marque de la Bête, le coup léger pose Chaos",
       "Chaos : Coup parfait, un sweet spot pose 2 cumuls et +0,5 au critique",
       "Rage : Courage furieux, le Courage garde la moitié de la jauge"
     ],
@@ -188,14 +193,15 @@
       "critd",
       "shield",
       "rsize"
-    ]
+    ],
+    "shared": false
   },
   {
     "id": "sort-ultimate",
     "name": "Sort ultimate",
     "spell": "sort-ultimate",
     "status": "draft",
-    "levels": 5,
+    "levels": 3,
     "paths": [
       {
         "id": "etat",
@@ -210,17 +216,18 @@
     ],
     "upgrades": [],
     "ideas": [
-      "refonte de sa mécanique à venir",
+      "refonte à venir : transformation plus rapide et moins longue",
       "seul sort débloqué à un niveau, avec son arbre"
     ],
-    "stats": []
+    "stats": [],
+    "shared": false
   },
   {
     "id": "sort-soutien",
     "name": "Sort soutien",
     "spell": "sort-soutien",
     "status": "draft",
-    "levels": 5,
+    "levels": 3,
     "paths": [
       {
         "id": "etat",
@@ -243,6 +250,7 @@
       "cour",
       "ally",
       "shield"
-    ]
+    ],
+    "shared": false
   }
 ]

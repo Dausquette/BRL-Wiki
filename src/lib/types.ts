@@ -35,7 +35,7 @@ export interface CompanionInfo {
   notes: string[]; planned: number; companions: Companion[];
 }
 export interface State {
-  id: string; name: string; kind: 'etat' | 'entrave'; status: Status; duration: string; summary: string; rules: string[]; color?: string;
+  id: string; name: string; kind: 'etat' | 'entrave'; status: Status; duration: string; summary: string; rules: string[]; color?: string; hero?: string;
 }
 export interface Stat { id: string; name: string; family: string; base: string; bounds: string; summary: string; formula: string[]; serpico?: string; common?: boolean; status?: Status }
 export interface DataStat { id: string; name: string; summary: string; formula?: string[]; key?: string; cap?: string; format?: string; guts?: string; serpico?: string; bounds?: string; common?: boolean; status?: Status }
@@ -58,7 +58,7 @@ export interface Blessing {
   lines: { stat?: string; label: string; perRank: number; unit: string }[];
 }
 export interface TreeNode {
-  id: string; name: string; spell: string; status: Status; levels: number;
+  id: string; name: string; spell: string; status: Status; levels: number; shared?: boolean;
   paths: { id: string; name: string; state?: string; branches: number; steps?: string[] }[];
   upgrades: string[]; ideas: string[]; stats: string[];
 }

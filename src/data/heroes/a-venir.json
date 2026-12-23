@@ -31,7 +31,9 @@
     {
       "id": "farnese", "name": "Farnese", "era": "Post-Éclipse", "role": "Support et contrôle",
       "signature": "Barrières et sorts de protection.",
-      "kit": [],
+      "kit": [
+        { "title": "État spécial", "text": "[[state:effroi]] : l'ennemi fait moins mal et frappe moins vite. Aucun autre héros ne peut le poser." }
+      ],
       "synergies": [
         { "name": "Rempart du Berserker", "text": "Sous une barrière de Farnese, la rage de [[hero:guts|Guts]] monte 50 % plus vite sans lui coûter de vie." },
         { "name": "Cercle de garde", "text": "Avec [[hero:schierke|Schierke]], ses barrières blessent les ennemis qui les touchent." }

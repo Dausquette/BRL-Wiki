@@ -12,7 +12,8 @@
       "Puis le critique, puis l'armure de la cible.",
       "Parts : léger 0,85 / 0,7 / 0,7 / 1,5 ; lourd 2 ; ruée légère 1,35 ; tourbillon 1,5 ; ruée lourde 1,75 ; carreau 0,5.",
       "Exemple : coup lourd au sweet spot, Attaque 8 : 25 + 8 × 2 × 1,5 × 1,5 = 61."
-    ]
+    ],
+    "lock": true
   },
   {
     "id": "pow",
@@ -162,7 +163,8 @@
     "formula": [
       "PV = (vie du héros + points fixes) × (1 + %).",
       "Chaque tranche de 25 PV donne aussi 2,5 % de Résistance aux effets."
-    ]
+    ],
+    "lock": true
   },
   {
     "id": "armor",
@@ -181,7 +183,7 @@
     "id": "res",
     "name": "Résistance aux effets",
     "family": "Vie et défense",
-    "base": "5 %",
+    "base": "10 %",
     "bounds": "0 à 90 %",
     "summary": "Raccourcit les états et entraves subis.",
     "formula": [
@@ -498,7 +500,8 @@
     "summary": "Petit soin du mode arène.",
     "formula": [
       "Montant fixe, multiplié par l'[[stat:heal|efficacité des soins]]."
-    ]
+    ],
+    "lock": true
   },
   {
     "id": "pcd",
@@ -524,7 +527,7 @@
     "id": "rip",
     "name": "Riposte",
     "family": "Sort de parade",
-    "base": "0 %",
+    "base": "0 % ; dure 5 s",
     "bounds": "0 à 50 %, 1 à 15 s",
     "summary": "Bonus d'Attaque et de Puissance après une parade.",
     "formula": [
@@ -689,7 +692,7 @@
     "name": "Fragments divins",
     "family": "Or et tirage",
     "base": "0 au départ, 150 or pièce",
-    "bounds": "120 : 8 voies de 15",
+    "bounds": "84 : 4 voies de 15 et 4 voies de 6",
     "summary": "Points de l'arbre.",
     "formula": [
       "Tous les 6 points : un état prédisposé plus fort, ou 2 Dés du destin, ou 1 charge de bénédiction."

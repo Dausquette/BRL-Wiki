@@ -22,7 +22,7 @@
     "summary": "Dégâts bruts, et une plaie qui s'ouvre quand l'ennemi attaque.",
     "rules": [
       "2 + 5 % Attaque par tiers de seconde, sans compter l'armure ni les boucliers.",
-      "Plaie ouverte : un ennemi qui attaque en saignant subit des dégâts bruts en plus. Montant à définir.",
+      "Plaie ouverte : un ennemi qui attaque en saignant subit des dégâts bruts en plus, qui ignorent l'armure. Montant à définir.",
       "Un ennemi étourdi pendant qu'il saigne le reste 1 s de plus, quelle que soit sa résistance."
     ],
     "color": "#a3202a",
@@ -34,9 +34,10 @@
     "kind": "etat",
     "status": "draft",
     "duration": "3 s",
-    "summary": "Baisse l'armure en %.",
+    "summary": "Baisse l'armure, et la cible subit plus de critiques.",
     "rules": [
-      "−30 % d'armure, soit environ +22 % de dégâts sur un ennemi à 100."
+      "−30 % d'armure, soit environ +22 % de dégâts sur un ennemi à 100.",
+      "+15 % de [[stat:crit|chance de critique]] contre la cible."
     ],
     "color": "#9a6bd6",
     "lock": true

@@ -520,7 +520,7 @@
     "bounds": "0 à 5 s",
     "summary": "Entrave posée par une parade étourdissante.",
     "formula": [
-      "2 s, +1 s si l'ennemi saigne (+2 s avec la Lame crantée Légendaire) : 4 s au plus, borne à 5 s."
+      "2 s, +1 s si l'ennemi saigne : 3 s au plus, borne à 5 s."
     ]
   },
   {

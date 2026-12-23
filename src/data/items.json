@@ -98,7 +98,7 @@
     "kind": "malin",
     "family": "Dégâts",
     "status": "wip",
-    "effect": "Attaque, vitesse d'attaque, Puissance, chance de critique, dégâts critiques et dégâts du sweet spot : chaque stat ×1,15.",
+    "effect": "Plus de toutes les stats offensives.",
     "malus": "PV max, armure et vitesse de déplacement −10 %.",
     "stats": [
       "att",
@@ -108,7 +108,45 @@
       "critd",
       "ssm"
     ],
-    "nameTbd": true
+    "nameTbd": true,
+    "values": [
+      {
+        "stat": "att",
+        "values": [
+          "+15 %"
+        ]
+      },
+      {
+        "stat": "aspd",
+        "values": [
+          "+15 %"
+        ]
+      },
+      {
+        "stat": "pow",
+        "values": [
+          "+15 %"
+        ]
+      },
+      {
+        "stat": "crit",
+        "values": [
+          "+15 %"
+        ]
+      },
+      {
+        "stat": "critd",
+        "values": [
+          "+15 %"
+        ]
+      },
+      {
+        "stat": "ssm",
+        "values": [
+          "+15 %"
+        ]
+      }
+    ]
   },
   {
     "id": "m-reste",
@@ -273,25 +311,6 @@
     ],
     "states": [
       "saignement"
-    ]
-  },
-  {
-    "id": "crantee",
-    "name": "Lame crantée",
-    "kind": "partage",
-    "family": "Applique un état",
-    "status": "draft",
-    "effect": "Le sort projectile applique Saignement.",
-    "legendary": "L'étourdissement d'un ennemi qui saigne dure 2 s de plus, au lieu d'1.",
-    "price": "300",
-    "stats": [
-      "pst"
-    ],
-    "states": [
-      "saignement"
-    ],
-    "spells": [
-      "sort-projectile"
     ]
   },
   {

@@ -493,10 +493,12 @@
     "id": "php",
     "name": "Vie rendue par une parade parfaite",
     "family": "Sort de parade",
-    "base": "3 % des PV",
-    "bounds": "0 à 20 %",
+    "base": "5 PV",
+    "bounds": "à fixer",
     "summary": "Petit soin du mode arène.",
-    "formula": []
+    "formula": [
+      "Montant fixe, multiplié par l'[[stat:heal|efficacité des soins]]."
+    ]
   },
   {
     "id": "pcd",

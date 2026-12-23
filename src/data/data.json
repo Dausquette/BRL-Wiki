@@ -349,12 +349,14 @@
           "id": "php",
           "name": "Vie rendue par une parade parfaite",
           "summary": "Petit soin quand le moment est parfait.",
-          "guts": "3 % de la vie max",
-          "serpico": "3 % de la vie max",
-          "bounds": "0 à 20 %",
+          "guts": "5 points de vie",
+          "serpico": "5 points de vie",
+          "bounds": "à fixer",
           "formula": [
-            "3,3 points de vie pour Guts, 3,6 pour Serpico."
-          ]
+            "Un montant fixe, le même quelle que soit la vie du héros.",
+            "Les bonus de soin l'augmentent : voir l'[[stat:heal|efficacité des soins]]."
+          ],
+          "status": "wip"
         },
         {
           "id": "pa",

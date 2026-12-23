@@ -11,6 +11,7 @@
         { "title": "Objet magique", "text": "Deux sorts jouent avec un objet posé au sol, qu'elle pousse ou attire vers elle." },
         { "title": "Parade", "text": "Un bouclier invincible, qui arrête même les coups imparables. Dans ce cas, la recharge de la parade n'est pas réinitialisée." },
         { "title": "Sort ultimate", "text": "Elle invoque une déesse contactée dans le monde astral." },
+        { "title": "État spécial", "text": "[[state:astral]] : il réduira la recharge de tous ses sorts." },
         { "title": "À l'étude : portail", "text": "Un portail qui téléporte son équipe pendant 20 secondes, avec une longue recharge. Les ennemis ne peuvent pas l'emprunter." }
       ],
       "synergies": [

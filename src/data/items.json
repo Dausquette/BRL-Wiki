@@ -35,7 +35,10 @@
     "family": "À trouver",
     "status": "draft",
     "effect": "Un qui pose Astral, un offensif, un défensif et utilitaire.",
-    "hero": "schierke"
+    "hero": "schierke",
+    "states": [
+      "astral"
+    ]
   },
   {
     "id": "u-ser",
@@ -44,7 +47,10 @@
     "family": "À trouver",
     "status": "draft",
     "effect": "Un qui pose Tornade, un offensif, un défensif et utilitaire.",
-    "hero": "serpico"
+    "hero": "serpico",
+    "states": [
+      "tornade"
+    ]
   },
   {
     "id": "m-courroux",

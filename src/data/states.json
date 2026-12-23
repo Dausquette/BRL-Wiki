@@ -87,6 +87,34 @@
     "color": "#e02234"
   },
   {
+    "id": "tornade",
+    "name": "Tornade",
+    "kind": "etat",
+    "status": "draft",
+    "duration": "à définir",
+    "summary": "État propre à Serpico. Son effet est à définir.",
+    "rules": [
+      "C'est l'état spécial de [[hero:serpico]], comme le [[state:chaos]] pour [[hero:guts]]. Un de ses objets Uniques le posera.",
+      "Effet, durée et cumuls : à définir."
+    ],
+    "color": "#5fc9a6"
+  },
+  {
+    "id": "astral",
+    "name": "Astral",
+    "kind": "etat",
+    "status": "draft",
+    "duration": "à définir",
+    "summary": "État propre à Schierke. Raccourcit toutes ses recharges.",
+    "rules": [
+      "C'est l'état spécial de [[hero:schierke]]. Un de ses objets Uniques le posera.",
+      "Même principe que le [[state:chaos]] : des cumuls à monter sur l'ennemi, puis un effet déclenché.",
+      "Ce qu'il donne : quelques secondes de recharge en moins sur tous les sorts de Schierke.",
+      "Secondes retirées, nombre de cumuls et durée : à définir."
+    ],
+    "color": "#5f86f2"
+  },
+  {
     "id": "courroux",
     "name": "Courroux",
     "kind": "etat",

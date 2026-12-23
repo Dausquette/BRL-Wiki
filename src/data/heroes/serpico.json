@@ -13,7 +13,7 @@
   ],
   "model": "serpico",
   "models": [{ "id": "serpico", "label": "Serpico" }],
-  "predisposedStates": [],
+  "predisposedStates": ["tornade"],
   "spells": [
     {
       "id": "passif", "slot": "Passif", "name": "À venir", "icon": "passif", "status": "draft", "sources": [],
@@ -77,5 +77,5 @@
     { "title": "Frappez et reculez", "text": "L'Estoc fuyant touche puis vous éloigne aussitôt." },
     { "title": "Plus fragile, plus rapide", "text": "Il court plus vite que Guts mais encaisse moins, et n'a pas de jauge de rage." }
   ],
-  "notes": ["État spécial prévu : Tornade.", "Le mode à l'épée de vent et ses charges de vent ne sont pas encore en jeu."]
+  "notes": ["Son état spécial sera [[state:tornade]]. Ses deux autres états prédisposés restent à choisir.", "Le mode à l'épée de vent et ses charges de vent ne sont pas encore en jeu."]
 }

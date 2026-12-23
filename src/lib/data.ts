@@ -88,6 +88,8 @@ export const KIND_LABEL: Record<string, string> = {
 export const RANK_LABEL: Record<string, string> = {
   boss: 'Boss', miniboss: 'Mini-boss', apostle: 'Apôtre', summon: 'Invocation', normal: 'Ennemi', animal: 'Animal',
 };
+/** Rang complet : un boss ou un mini-boss est toujours un apôtre. */
+export const rankLabel = (m: Mob) => (m.rank === 'boss' || m.rank === 'miniboss' ? `Apôtre, ${RANK_LABEL[m.rank].toLowerCase()}` : RANK_LABEL[m.rank]);
 export const TYPE_LABEL: Record<EntryType, string> = {
   hero: 'Héros', spell: 'Sort', state: 'État', stat: 'Stat', item: 'Objet', bless: 'Bénédiction', node: "Nœud d'arbre",
   map: 'Map', poi: "Point d'intérêt", floor: "Étage de l'arène", mob: 'Créature', move: 'Coup de créature', companion: 'Compagnon', term: 'Glossaire',
@@ -128,7 +130,7 @@ for (const m of maps) {
 }
 for (const f of tower.floors) add('floor', `arene.${f.id}`, { name: f.number ? `Étage ${f.number} : ${f.title}` : f.title, subtitle: "La tour de l'arène", href: `#/maps/arene/${f.id}`, text: '', icon: 'tour' });
 for (const m of mobs) {
-  add('mob', m.id, { name: m.name, subtitle: `${RANK_LABEL[m.rank]}${m.eliteOf ? ', version élite' : ''}${m.tier ? `, tier ${m.tier}` : ''}`, status: m.status, href: `#/bestiaire/${m.id}`, text: join(m.family, m.tagline, m.description, m.tips), icon: 'crane', image: thumbOf(m) });
+  add('mob', m.id, { name: m.name, subtitle: `${rankLabel(m)}${m.eliteOf ? ', version élite' : ''}${m.tier ? `, tier ${m.tier}` : ''}`, status: m.status, href: `#/bestiaire/${m.id}`, text: join(m.family, m.tagline, m.description, m.tips), icon: 'crane', image: thumbOf(m) });
   for (const v of m.moves) add('move', `${m.id}.${v.id}`, { name: v.name, subtitle: `Coup de ${m.name}`, status: m.status, href: `#/bestiaire/${m.id}/${v.id}`, text: v.description, icon: `kind-${v.kind ?? 'melee'}` });
 }
 for (const e of registry.values()) e.text = plain(e.text);

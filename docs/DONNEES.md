@@ -66,7 +66,7 @@ Les liens de retour (« Infligé par… ») sont calculés seuls.
 ```
 
 - `gameId` : ligne de `CombatStats.csv`. La vie, l'armure et la vitesse s'affichent seules : **ne jamais les recopier**. Sans ligne dans la table, on omet `gameId`.
-- `rank` : `animal`, `normal`, `summon` (invocation, avec `summonedBy` : `["mob:sir-bayrou"]`), `apostle`, `miniboss`, `boss`.
+- `rank` : `animal`, `normal`, `summon` (invocation, avec `summonedBy` : `["mob:sir-bayrou"]`), `apostle`, `miniboss`, `boss` (ces trois rangs forment la catégorie Apôtres).
 - `eliteOf` : élite n'est pas un rang, c'est une version renforcée d'un ennemi. Une fiche à part n'existe que si cette version a son propre modèle ; on y met l'identifiant de l'ennemi d'origine. Pour les autres, la case « Version élite » de la fiche suffit.
 - `kind` : `melee`, `ranged`, `zone`, `dash`, `summon`, `support`, `passive`.
 - `parry` : `stun` (parade étourdissante), `deflect` (coup dévié), `unparryable`, ou absent si la question ne se pose pas.

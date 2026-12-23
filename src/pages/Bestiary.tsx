@@ -4,13 +4,13 @@ import { Icon } from '../components/Icon';
 import { ModelStage } from '../components/ModelStage';
 import { MoveTable } from '../components/MoveTable';
 import { Backlinks, Bullets, EntryLink, Rich, StateChips, StatusTag, useFocus } from '../components/ui';
-import { coop, elites, gameMoves, gameStats, imageOf, mobs, RANK_LABEL } from '../lib/data';
+import { coop, elites, gameMoves, gameStats, imageOf, mobs, RANK_LABEL, rankLabel } from '../lib/data';
 import { GAME_STATS } from '../lib/format';
 import { setQuery, useRoute } from '../lib/router';
 import type { Mob } from '../lib/types';
 
 const RANKS: { id: string; label: string; ranks: string[]; note?: string }[] = [
-  { id: 'boss', label: 'Boss et mini-boss', ranks: ['boss', 'miniboss'] }, { id: 'apotre', label: 'Apôtres', ranks: ['apostle'] },
+  { id: 'apotre', label: 'Apôtres', ranks: ['boss', 'miniboss', 'apostle'], note: 'Les boss et les mini-boss en font partie.' },
   { id: 'ennemi', label: 'Ennemis', ranks: ['normal'] }, { id: 'invocation', label: 'Invocations', ranks: ['summon'], note: "Appelés au combat par un boss ou un lanceur de sorts. Certains se croisent aussi seuls." }, { id: 'animal', label: 'Animaux', ranks: ['animal'] },
 ];
 
@@ -21,10 +21,11 @@ export function Bestiary({ path }: { path: string[] }) {
 }
 
 function MobList() {
-  const { query } = useRoute(), rank = query.get('rang'), family = query.get('famille');
+  const { query } = useRoute(), rank = query.get('rang'), family = query.get('famille'), tier = query.get('tier');
   const families = [...new Set(mobs.map(m => m.family))].sort((a, b) => a.localeCompare(b, 'fr'));
-  const shown = mobs.filter(m => !family || m.family === family);
-  const groups = RANKS.filter(r => !rank || r.id === rank).map(r => ({ ...r, list: shown.filter(m => r.ranks.includes(m.rank)) })).filter(g => g.list.length);
+  const tiers = [...new Set(mobs.flatMap(m => m.tier ?? []))].sort();
+  const shown = mobs.filter(m => (!family || m.family === family) && (!tier || String(m.tier) === tier));
+  const groups = RANKS.filter(r => !rank || r.id === rank).map(r => ({ ...r, list: r.ranks.flatMap(k => shown.filter(m => m.rank === k)) })).filter(g => g.list.length);
   return (
     <div className="page">
       <header className="page-head"><h1>Bestiaire</h1><p className="lead">Tout ce qui mord, brûle ou empale dans le monde 1 et dans la tour de l'arène.</p></header>
@@ -32,6 +33,10 @@ function MobList() {
         <div className="seg" role="group" aria-label="Rang">
           <button type="button" aria-pressed={!rank} onClick={() => setQuery('rang', null)}>Tous</button>
           {RANKS.map(r => <button key={r.id} type="button" aria-pressed={rank === r.id} onClick={() => setQuery('rang', r.id)}>{r.label}</button>)}
+        </div>
+        <div className="seg" role="group" aria-label="Tier">
+          <button type="button" aria-pressed={!tier} onClick={() => setQuery('tier', null)}>Tous les tiers</button>
+          {tiers.map(n => <button key={n} type="button" aria-pressed={tier === String(n)} aria-label={`Tier ${n}`} onClick={() => setQuery('tier', String(n))}>{n}</button>)}
         </div>
         <label className="select">Famille
           <select value={family ?? ''} onChange={e => setQuery('famille', e.target.value || null)}><option value="">Toutes</option>{families.map(f => <option key={f}>{f}</option>)}</select>
@@ -43,7 +48,7 @@ function MobList() {
           {g.note && <p className="aside">{g.note}</p>}
           <ul className="gallery">{g.list.map(m => <li key={m.id}><MobCard mob={m} /></li>)}</ul>
         </section>
-      )) : <p className="aside">Aucune créature de cette famille à ce rang. <button type="button" className="linklike" onClick={() => { setQuery('famille', null); }}>Voir toutes les familles</button></p>}
+      )) : <p className="aside">Aucune créature ne correspond à ces filtres. <button type="button" className="linklike" onClick={() => ['rang', 'tier', 'famille'].forEach(k => setQuery(k, null))}>Effacer les filtres</button></p>}
     </div>
   );
 }
@@ -73,7 +78,7 @@ function MobSheet({ mob, focus }: { mob: Mob; focus?: string }) {
       <div className="sheet">
         <ModelStage name={mob.name} model={mob.model} models={mob.models} note={mob.modelNote} image={imageOf(mob)} icon="crane" />
         <div className="sheet-text">
-          <p className="kind">{RANK_LABEL[mob.rank]}{mob.eliteOf ? ', version élite' : ''}{mob.tier ? `, tier ${mob.tier}` : ''}, {mob.family.toLowerCase()} <StatusTag status={mob.status} /></p>
+          <p className="kind">{rankLabel(mob)}{mob.eliteOf ? ', version élite' : ''}{mob.tier ? `, tier ${mob.tier}` : ''}{mob.family !== 'Apôtres' && `, ${mob.family.toLowerCase()}`} <StatusTag status={mob.status} /></p>
           <h1>{mob.name}</h1>
           <p className="lead">{mob.tagline}</p>
           {mob.description.map((t, i) => <p key={i}><Rich text={t} /></p>)}

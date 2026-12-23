@@ -866,6 +866,11 @@
   },
   "words": [
     {
+      "id": "apotre",
+      "name": "Apôtre",
+      "text": "Les monstres les plus puissants. Les boss et les mini-boss sont tous des apôtres."
+    },
+    {
       "id": "attaque-imparable",
       "name": "Attaque imparable",
       "text": "Un coup que la parade n'arrête pas. Il se reconnaît à sa marque rouge au sol : il faut l'esquiver."

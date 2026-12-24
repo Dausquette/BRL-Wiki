@@ -23,6 +23,7 @@ const add = (where, type, id, status) => {
 const file = (where, id) => { if (`${where}` && !where.endsWith(`/${id}.json`)) errors.push(`${where} : l'identifiant « ${id} » doit être le nom du fichier`); };
 
 for (const s of states) add('states.json', 'state', s.id, s.status);
+for (const s of states) if (s.kind === 'entrave' && !['tous', 'heros', 'ennemis'].includes(s.target)) errors.push(`states.json : « target » manquant ou inconnu pour ${s.id}`);
 for (const s of stats) add('stats.json', 'stat', s.id, null);
 for (const f of info.families) for (const s of f.stats) {
   ids.has(`stat:${s.id}`) || add('data.json', 'stat', s.id, null);

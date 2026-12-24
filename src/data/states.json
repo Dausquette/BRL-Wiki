@@ -151,12 +151,14 @@
     "duration": "2 s et plus",
     "summary": "La cible ne peut plus bouger ni agir.",
     "rules": [
-      "Infligé surtout par une [[spell:guts.sort-de-parade|parade]] réussie sur un coup étourdissant ; parer plusieurs coups d'une même série l'allonge.",
+      "Sur un ennemi : surtout par une [[spell:guts.sort-de-parade|parade]] réussie sur un coup étourdissant ; parer plusieurs coups d'une même série l'allonge.",
+      "Sur un héros : par certains coups, comme la charge du [[mob:sanglier]] ou le sceau de la [[mob:necromancienne]].",
       "Il interrompt un sort en préparation.",
       "La [[stat:res]] le raccourcit.",
       "En [[map:arene|mode Arène]], un héros étourdi ne peut pas l'être de nouveau pendant 3 s."
     ],
-    "color": "#e2c35a"
+    "color": "#e2c35a",
+    "target": "tous"
   },
   {
     "id": "ralentissement",
@@ -166,12 +168,13 @@
     "duration": "selon le coup",
     "summary": "La cible se déplace moins vite.",
     "rules": [
-      "Chez Guts : 25 % avec l'[[spell:guts.sort-projectile|arbalète]] pendant 1,5 s, 25 à 50 % avec le [[spell:guts.sort-de-controle|canon]] pendant 3 s.",
-      "Certaines créatures ralentissent aussi les héros. La [[stat:ten]] en réduit la force.",
+      "Sur un ennemi : Guts ralentit de 25 % avec l'[[spell:guts.sort-projectile|arbalète]] pendant 1,5 s, 25 à 50 % avec le [[spell:guts.sort-de-controle|canon]] pendant 3 s.",
+      "Sur un héros : par certaines créatures. La [[stat:ten]] en réduit la force.",
       "En [[map:arene|mode Arène]] : 20 % pendant 1,5 s par le [[mob:loup]] et le [[mob:troll-fourche]], 30 % pendant 2 s par la [[mob:goule-volante]], 40 % pendant 2 s par le [[mob:chef-des-brigands]].",
       "Les ralentissements ne s'additionnent pas : seul le plus fort compte."
     ],
-    "color": "#6f9fb8"
+    "color": "#6f9fb8",
+    "target": "tous"
   },
   {
     "id": "amorphe",
@@ -179,13 +182,14 @@
     "kind": "entrave",
     "status": "wip",
     "duration": "2 à 5 s",
-    "summary": "La cible attaque moins vite.",
+    "summary": "Le héros attaque moins vite.",
     "rules": [
       "Baisse la [[stat:aspd|vitesse d'attaque]] du héros de 10 à 30 %, en [[map:arene|mode Arène]] seulement.",
       "[[mob:fantome]] : 10 %, 2 s. [[mob:cobra]] : 15 %, 2 s. [[mob:moine-oublie]] : 25 %, 4 s. [[mob:apotre-mante]] : 30 %, 5 s.",
       "Elle ne se cumule pas : seule la plus forte compte."
     ],
-    "color": "#a08fb0"
+    "color": "#a08fb0",
+    "target": "heros"
   },
   {
     "id": "sensible",
@@ -198,7 +202,8 @@
       "Des ennemis l'infligent, en [[map:arene|mode Arène]] seulement.",
       "[[mob:sanglier]], charge : 3 s. [[mob:garde-lancier]], estoc : 4 s. [[mob:fauve-corrompu]], morsure : 5 s."
     ],
-    "color": "#c08a5a"
+    "color": "#c08a5a",
+    "target": "heros"
   },
   {
     "id": "malchanceux",
@@ -211,7 +216,8 @@
       "Des ennemis l'infligent, en [[map:arene|mode Arène]] seulement.",
       "[[mob:paysan-goule]], serpe : 5 s. [[mob:garde-epee]], coup d'épée : 8 s. [[mob:apotre-mante]], dernier coup de faux : 10 s."
     ],
-    "color": "#7f9a6a"
+    "color": "#7f9a6a",
+    "target": "heros"
   },
   {
     "id": "demuni",
@@ -224,7 +230,8 @@
       "Des ennemis l'infligent, en [[map:arene|mode Arène]] seulement.",
       "[[mob:garde-lancier-porte]], estoc : 2,5 s. [[mob:necromancienne]], laser : 3 s."
     ],
-    "color": "#9a8f86"
+    "color": "#9a8f86",
+    "target": "heros"
   },
   {
     "id": "eblouissement",
@@ -236,7 +243,8 @@
     "rules": [
       "Seuls les ennemis l'infligent, jamais un héros. Ce sera le cas des elfes hostiles, prévus au monde 2, sans signal : il doit surprendre."
     ],
-    "color": "#f1e6b0"
+    "color": "#f1e6b0",
+    "target": "heros"
   },
   {
     "id": "silence",
@@ -250,7 +258,8 @@
       "En [[map:arene|mode Arène]], il ne laisse que le coup léger et l'esquive : ni coup lourd, ni sort, ni parade. 1,5 s au plus, puis 3 s sans pouvoir être de nouveau réduit au silence.",
       "L'[[mob:avorton]] l'inflige aussi en arène, avec sa zone."
     ],
-    "color": "#8d86c9"
+    "color": "#8d86c9",
+    "target": "heros"
   },
   {
     "id": "epuisement",
@@ -263,6 +272,7 @@
       "Propre au [[map:arene|mode Arène]] : la jauge de [[stat:fat]] d'un ennemi se remplit surtout avec les parades, un peu avec les coups.",
       "Vitesse réduite de 25 %, récupération et recharges plus longues."
     ],
-    "color": "#b08a5e"
+    "color": "#b08a5e",
+    "target": "ennemis"
   }
 ]

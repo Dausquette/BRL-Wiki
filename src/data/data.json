@@ -931,7 +931,7 @@
     {
       "id": "entrave",
       "name": "Entrave",
-      "text": "Un effet qui gêne sa cible (étourdissement, ralentissement, silence…) sans compter comme un état."
+      "text": "Un effet qui gêne sa cible sans compter comme un état. Certaines ne touchent que les héros, l'[[state:epuisement|épuisement]] ne touche que les ennemis, et deux touchent les deux camps : l'[[state:etourdissement|étourdissement]] et le [[state:ralentissement|ralentissement]]."
     },
     {
       "id": "etat",

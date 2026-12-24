@@ -43,11 +43,13 @@ function Head({ icon, color, kind, name, status }: { icon: string; color?: strin
   );
 }
 
+const TARGET = { tous: 'Héros et ennemis', heros: 'Les héros seulement', ennemis: 'Les ennemis seulement' };
+
 function StateSheet({ s }: { s: State }) {
   return <>
     <Head icon={s.id} color={s.color} kind={s.kind === 'etat' ? 'État' : 'Entrave'} name={s.name} status={s.status} />
     <p className="lead"><Rich text={s.summary} /></p>
-    <dl className="figures"><div><dt>Durée</dt><dd>{s.duration}</dd></div></dl>
+    <dl className="figures"><div><dt>Durée</dt><dd>{s.duration}</dd></div>{s.target && <div><dt>Touche</dt><dd>{TARGET[s.target]}</dd></div>}</dl>
     <Bullets items={s.rules} />
   </>;
 }

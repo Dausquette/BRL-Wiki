@@ -36,6 +36,8 @@ export interface CompanionInfo {
 }
 export interface State {
   id: string; name: string; kind: 'etat' | 'entrave'; status: Status; duration: string; summary: string; rules: string[]; color?: string; hero?: string;
+  /** Entrave seulement : qui la subit. */
+  target?: 'tous' | 'heros' | 'ennemis';
 }
 export interface Stat { id: string; name: string; family: string; base: string; bounds: string; summary: string; formula: string[]; serpico?: string; common?: boolean; status?: Status }
 export interface DataStat { id: string; name: string; summary: string; formula?: string[]; key?: string; cap?: string; format?: string; guts?: string; serpico?: string; bounds?: string; common?: boolean; status?: Status }

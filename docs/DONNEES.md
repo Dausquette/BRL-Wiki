@@ -119,5 +119,5 @@ Les liens de retour (« Infligé par… ») sont calculés seuls.
 ## Objets et états
 
 - Un objet a un `kind` : `partage`, `unique`, `malin`, `mythique`, `consommable` ou `aventure`, et ses liens par `states`, `stats` et `spells`.
-- Un état a `"kind": "etat"` (posé par les objets et l'arbre) ou `"entrave"` (gêne sans compter comme un état), et une `color`.
+- Un état a `"kind": "etat"` (posé par les objets et l'arbre) ou `"entrave"` (gêne sans compter comme un état), et une `color`. Une entrave a aussi un `target`, qui la subit : `heros`, `ennemis` ou `tous`.
 - `npm run import:arene` met à jour ces fichiers depuis le catalogue de l'arène, sans toucher aux entrées qui n'y sont pas. `"lock": true` protège une entrée corrigée à la main. `hero`, dans `states.json`, marque un état propre à un héros.

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { Fragment, useState } from 'react';
 import { NotFound } from '../App';
 import { HeroStat, heroStatName } from '../components/HeroStats';
 import { Icon } from '../components/Icon';
@@ -111,6 +111,12 @@ const StateList = ({ list }: { list: State[] }) => (
   <ul className="lex">{list.map(s => <li key={s.id}><EntryLink to={`state:${s.id}`} className="lex-link"><Icon name={s.id} size={26} color={s.color} /><strong>{s.name}</strong><span>{s.summary}</span><StatusTag status={s.status} /></EntryLink></li>)}</ul>
 );
 
+const TARGETS = [
+  { id: 'tous', title: 'Sur les héros et les ennemis', text: 'Chaque camp peut les infliger à l\'autre.' },
+  { id: 'heros', title: 'Sur les héros seulement', text: 'Seuls les ennemis les infligent.' },
+  { id: 'ennemis', title: 'Sur les ennemis seulement', text: 'Les héros ne la subissent jamais.' },
+];
+
 function States() {
   const wrath = states.find(s => s.id === 'courroux');
   return (
@@ -137,8 +143,8 @@ function States() {
       </div>}
 
       <h2>Entraves</h2>
-      <p className="aside">Elles gênent sans compter comme un état. Certaines peuvent aussi toucher les héros.</p>
-      <StateList list={states.filter(s => s.kind === 'entrave')} />
+      <p className="aside">Elles gênent sans compter comme un état.</p>
+      {TARGETS.map(t => <Fragment key={t.id}><h3>{t.title}</h3><p className="aside">{t.text}</p><StateList list={states.filter(s => s.kind === 'entrave' && s.target === t.id)} /></Fragment>)}
     </section>
   );
 }

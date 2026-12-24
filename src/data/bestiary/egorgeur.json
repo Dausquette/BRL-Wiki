@@ -15,7 +15,8 @@
   ],
   "model": "egorgeur",
   "states": [
-    "ralentissement"
+    "ralentissement",
+    "sensible"
   ],
   "moves": [
     {
@@ -37,8 +38,10 @@
       "sources": [
         "MeleeAttacks/Enemy_Cutthroat_Throat"
       ],
-      "description": "Il s'avance et vise la gorge. Paré, il est étourdi et l'enchaînement s'arrête ; sinon il bondit en arrière et lance ses dagues.",
-      "states": []
+      "description": "Il s'avance et vise la gorge. Paré, il est étourdi et l'enchaînement s'arrête ; sinon il bondit en arrière et lance ses dagues. En arène, le coup reçu rend [[state:sensible|sensible]] pendant 5 s.",
+      "states": [
+        "sensible"
+      ]
     },
     {
       "id": "dagues",

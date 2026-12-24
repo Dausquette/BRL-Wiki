@@ -16,7 +16,9 @@
   ],
   "model": "chef-des-brigands",
   "states": [
-    "ralentissement"
+    "silence",
+    "malchanceux",
+    "sensible"
   ],
   "moves": [
     {
@@ -38,8 +40,10 @@
       "sources": [
         "MeleeAttacks/Enemy_BrigandChief_Leap"
       ],
-      "description": "Une ligne grise le relie au héros visé pendant qu'il se prépare au sol, puis il bondit et abat ses deux lames. Il suit encore sa cible au tout début du vol : courir ne suffit pas.",
-      "states": []
+      "description": "Une ligne grise le relie au héros visé pendant qu'il se prépare au sol, puis il bondit et abat ses deux lames. Il suit encore sa cible au tout début du vol : courir ne suffit pas. En arène, le coup reçu rend [[state:sensible|sensible]] pendant 5 s.",
+      "states": [
+        "sensible"
+      ]
     },
     {
       "id": "ciseau",
@@ -49,9 +53,10 @@
       "sources": [
         "MeleeAttacks/Enemy_BrigandChief_Ciseau"
       ],
-      "description": "Une grande marque rouge en forme de goutte s'étend devant lui et ne bouge plus. Il s'élance au dernier instant et referme ses lames sur toute la zone. En arène, le coup reçu ralentit de 40 % pendant 2 s.",
+      "description": "Une grande marque rouge en forme de goutte s'étend devant lui et ne bouge plus. Il s'élance au dernier instant et referme ses lames sur toute la zone. En arène, le coup reçu réduit au [[state:silence|silence]] pendant 2 s, et rend [[state:malchanceux|malchanceux]] pendant 10 s.",
       "states": [
-        "ralentissement"
+        "silence",
+        "malchanceux"
       ]
     }
   ],

@@ -16,8 +16,9 @@
   ],
   "model": "apotre-mante",
   "states": [
-    "amorphe",
-    "malchanceux"
+    "malchanceux",
+    "ralentissement",
+    "amorphe"
   ],
   "moves": [
     {
@@ -39,9 +40,9 @@
       "sources": [
         "MeleeAttacks/Enemy_MantisApostle_Combo4"
       ],
-      "description": "Le quatrième coup, plus lent et plus fort. Il ne l'étourdit que si toute la série a été parée. En arène, le coup reçu rend [[state:malchanceux|malchanceux]] pendant 10 s.",
+      "description": "Le quatrième coup, plus lent et plus fort. Il ne l'étourdit que si toute la série a été parée. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 30 % plus lentes pendant 6 s.",
       "states": [
-        "malchanceux"
+        "amorphe"
       ]
     },
     {
@@ -52,9 +53,10 @@
       "sources": [
         "MobSpells/MantisApostle_ScytheLine"
       ],
-      "description": "Elle plante ses faux : cinq cercles rouges apparaissent en ligne droite, puis une faux d'os géante en jaillit l'un après l'autre. Elle reste ensuite plantée. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 30 % plus lentes pendant 5 s.",
+      "description": "Elle plante ses faux : cinq cercles rouges apparaissent en ligne droite, puis une faux d'os géante en jaillit l'un après l'autre. Elle reste ensuite plantée. En arène, le coup reçu rend [[state:malchanceux|malchanceux]] pendant 12 s, et ralentit de 30 % pendant 5 s.",
       "states": [
-        "amorphe"
+        "malchanceux",
+        "ralentissement"
       ]
     },
     {

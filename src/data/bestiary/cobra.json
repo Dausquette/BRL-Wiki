@@ -29,7 +29,7 @@
         "MeleeAttacks/Enemy_Cobra_Bite",
         "CobraSpells/Morsure"
       ],
-      "description": "Il s'enroule puis file droit sur quelques mètres, le long d'une ligne de mire grise. La morsure empoisonne pendant quelques secondes ; parée, il est étourdi. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 15 % plus lentes pendant 2 s.",
+      "description": "Il s'enroule puis file droit sur quelques mètres, le long d'une ligne de mire grise. La morsure empoisonne pendant quelques secondes ; parée, il est étourdi. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 15 % plus lentes pendant 2,5 s.",
       "states": [
         "empoisonnement",
         "amorphe"

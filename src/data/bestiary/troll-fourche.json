@@ -16,7 +16,7 @@
   ],
   "model": "troll-fourche",
   "states": [
-    "ralentissement"
+    "demuni"
   ],
   "moves": [
     {
@@ -27,9 +27,9 @@
       "sources": [
         "MeleeAttacks/Enemy_TrollTrident_Thrust"
       ],
-      "description": "Il jette le pied en avant et pousse sa fourche, qu'il relève pour vous enfourcher. La zone touche devant lui sur une bande. Une parade l'étourdit. En arène, le coup reçu ralentit de 20 % pendant 1,5 s.",
+      "description": "Il jette le pied en avant et pousse sa fourche, qu'il relève pour vous enfourcher. La zone touche devant lui sur une bande. Une parade l'étourdit. En arène, le coup reçu rend [[state:demuni|démuni]] pendant 1 s.",
       "states": [
-        "ralentissement"
+        "demuni"
       ]
     }
   ],

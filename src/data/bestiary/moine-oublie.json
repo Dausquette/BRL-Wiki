@@ -16,7 +16,8 @@
   ],
   "model": "moine-oublie",
   "states": [
-    "amorphe"
+    "silence",
+    "etourdissement"
   ],
   "moves": [
     {
@@ -39,8 +40,10 @@
       "sources": [
         "MeleeAttacks/Enemy_ForgottenMonk_Combo3"
       ],
-      "description": "Le troisième coup, très lent. Il n'est étourdi que si les trois coups de la série ont été parés.",
-      "states": []
+      "description": "Le troisième coup, très lent. Il n'est étourdi que si les trois coups de la série ont été parés. En arène, le coup reçu étourdit pendant 0,5 s.",
+      "states": [
+        "etourdissement"
+      ]
     },
     {
       "id": "tournoiements",
@@ -61,9 +64,9 @@
       "sources": [
         "MobSpells/ForgottenMonk_Waves"
       ],
-      "description": "L'encensoir s'écrase et deux ondes de terre se propagent jusqu'à 16 m ; quatre, plus rapides, quand il est sous 40 % de vie. Une esquive au moment où le front arrive permet de le traverser. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 25 % plus lentes pendant 4 s.",
+      "description": "L'encensoir s'écrase et deux ondes de terre se propagent jusqu'à 16 m ; quatre, plus rapides, quand il est sous 40 % de vie. Une esquive au moment où le front arrive permet de le traverser. En arène, le coup reçu réduit au [[state:silence|silence]] pendant 0,5 s.",
       "states": [
-        "amorphe"
+        "silence"
       ]
     },
     {

@@ -16,7 +16,7 @@
   ],
   "model": "fauve-corrompu",
   "states": [
-    "sensible"
+    "demuni"
   ],
   "moves": [
     {
@@ -50,9 +50,9 @@
         "MobSpells/CorruptedBeast_ShadowStalk",
         "MeleeAttacks/Enemy_CorruptedBeast_Bite"
       ],
-      "description": "Il fond en une flaque intouchable qui file vers vous, tandis qu'un cercle gris clignote sous vos pieds. Il ressurgit dans votre dos et mord. Parée, la morsure l'étourdit ; semé, il ressort là où est sa flaque. En arène, le coup reçu rend [[state:sensible|sensible]] pendant 5 s.",
+      "description": "Il fond en une flaque intouchable qui file vers vous, tandis qu'un cercle gris clignote sous vos pieds. Il ressurgit dans votre dos et mord. Parée, la morsure l'étourdit ; semé, il ressort là où est sa flaque. En arène, le coup reçu rend [[state:demuni|démuni]] pendant 4 s.",
       "states": [
-        "sensible"
+        "demuni"
       ]
     },
     {

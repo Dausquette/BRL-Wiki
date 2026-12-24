@@ -16,7 +16,7 @@
   ],
   "model": "garde-lancier",
   "states": [
-    "sensible"
+    "malchanceux"
   ],
   "moves": [
     {
@@ -27,9 +27,9 @@
       "sources": [
         "MeleeAttacks/Enemy_GuardLance_Thrust"
       ],
-      "description": "Il pousse sa lance à deux mains droit devant lui, loin en avant. La préparation est courte, la récupération longue. En arène, le coup reçu rend [[state:sensible|sensible]] pendant 4 s.",
+      "description": "Il pousse sa lance à deux mains droit devant lui, loin en avant. La préparation est courte, la récupération longue. En arène, le coup reçu rend [[state:malchanceux|malchanceux]] pendant 10 s.",
       "states": [
-        "sensible"
+        "malchanceux"
       ]
     },
     {

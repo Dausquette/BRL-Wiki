@@ -16,7 +16,7 @@
   ],
   "model": "goule-volante",
   "states": [
-    "ralentissement"
+    "sensible"
   ],
   "moves": [
     {
@@ -49,9 +49,9 @@
       "sources": [
         "MeleeAttacks/Enemy_Ghoul_Tongue"
       ],
-      "description": "Après deux séries de griffes, elle monte, rejette la tête en arrière et convulse, puis projette sa langue très loin en ligne droite. Une ligne de mire grise qui clignote l'annonce. Une parade l'étourdit. En arène, le coup reçu ralentit de 30 % pendant 2 s.",
+      "description": "Après deux séries de griffes, elle monte, rejette la tête en arrière et convulse, puis projette sa langue très loin en ligne droite. Une ligne de mire grise qui clignote l'annonce. Une parade l'étourdit. En arène, le coup reçu rend [[state:sensible|sensible]] pendant 3 s.",
       "states": [
-        "ralentissement"
+        "sensible"
       ]
     },
     {

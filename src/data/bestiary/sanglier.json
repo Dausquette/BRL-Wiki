@@ -17,7 +17,7 @@
   "model": "sanglier",
   "states": [
     "etourdissement",
-    "sensible"
+    "ralentissement"
   ],
   "moves": [
     {
@@ -28,10 +28,10 @@
       "sources": [
         "MeleeAttacks/Enemy_Boar_Charge"
       ],
-      "description": "Il recule en suivant sa cible, gratte le sol, puis fonce en ligne droite jusqu'au premier obstacle. La bande au sol clignote en rouge avec des hures, mais la charge se pare : la parade l'étourdit. Non parée, elle étourdit le héros une seconde. La préparation raccourcit à chaque sanglier mort. En arène, le coup reçu rend [[state:sensible|sensible]] pendant 3 s.",
+      "description": "Il recule en suivant sa cible, gratte le sol, puis fonce en ligne droite jusqu'au premier obstacle. La bande au sol clignote en rouge avec des hures, mais la charge se pare : la parade l'étourdit. Non parée, elle étourdit le héros une seconde. La préparation raccourcit à chaque sanglier mort. En arène, le coup reçu ralentit de 30 % pendant 2,5 s.",
       "states": [
         "etourdissement",
-        "sensible"
+        "ralentissement"
       ]
     },
     {

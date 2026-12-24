@@ -15,7 +15,9 @@
     "À sa première rencontre avec un héros, le troll marque un temps d'arrêt, surpris, avant d'attaquer ; un coup l'interrompt."
   ],
   "model": "troll-cailloux",
-  "states": [],
+  "states": [
+    "etourdissement"
+  ],
   "moves": [
     {
       "id": "crochet",
@@ -25,8 +27,10 @@
       "sources": [
         "MeleeAttacks/Enemy_TrollRock_Punch"
       ],
-      "description": "Un gros crochet engagé de tout le corps, suivi d'une pause avant son coup suivant. Une parade l'étourdit.",
-      "states": []
+      "description": "Un gros crochet engagé de tout le corps, suivi d'une pause avant son coup suivant. Une parade l'étourdit. En arène, le coup reçu étourdit pendant 0,4 s.",
+      "states": [
+        "etourdissement"
+      ]
     },
     {
       "id": "caillou",

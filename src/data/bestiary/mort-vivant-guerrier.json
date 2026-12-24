@@ -15,7 +15,9 @@
     "Après son coup, il recule face à vous le temps de recharger, puis revient à l'assaut."
   ],
   "model": "mort-vivant-guerrier",
-  "states": [],
+  "states": [
+    "ralentissement"
+  ],
   "moves": [
     {
       "id": "coup-d-epee",
@@ -25,8 +27,10 @@
       "sources": [
         "MeleeAttacks/Enemy_SkeletonSword_Slash"
       ],
-      "description": "Il arme lentement puis frappe d'un coup sec devant lui. Sans marque au sol : seule l'icône de parade l'annonce. Une parade l'étourdit.",
-      "states": []
+      "description": "Il arme lentement puis frappe d'un coup sec devant lui. Sans marque au sol : seule l'icône de parade l'annonce. Une parade l'étourdit. En arène, le coup reçu ralentit de 20 % pendant 2 s.",
+      "states": [
+        "ralentissement"
+      ]
     }
   ],
   "tips": [

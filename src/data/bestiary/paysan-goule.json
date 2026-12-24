@@ -16,7 +16,7 @@
   ],
   "model": "paysan-goule",
   "states": [
-    "malchanceux"
+    "eblouissement"
   ],
   "moves": [
     {
@@ -27,9 +27,9 @@
       "sources": [
         "MeleeAttacks/Enemy_GhoulPeasant_Sickle"
       ],
-      "description": "Un coup de serpe devant lui, annoncé au sol en gris. Paré, il est étourdi. En arène, le coup reçu rend [[state:malchanceux|malchanceux]] pendant 5 s.",
+      "description": "Un coup de serpe devant lui, annoncé au sol en gris. Paré, il est étourdi. En arène, le coup reçu [[state:eblouissement|aveugle]] pendant 2 s.",
       "states": [
-        "malchanceux"
+        "eblouissement"
       ]
     },
     {

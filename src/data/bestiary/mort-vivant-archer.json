@@ -15,7 +15,9 @@
     "Il possède un bond, utilisé quand vous attaquez près de lui. Trois de vos coups encaissés pendant la recharge le lui rendent. Jamais plus de deux archers par groupe de lieu."
   ],
   "model": "mort-vivant-archer",
-  "states": [],
+  "states": [
+    "sensible"
+  ],
   "moves": [
     {
       "id": "tir",
@@ -25,8 +27,10 @@
       "sources": [
         "RangedAttacks/Enemy_Shooter_Shot"
       ],
-      "description": "Une ligne de mire au sol suit sa cible puis se fige juste avant le tir. La flèche accélère en vol et retombe au bout de sa course.",
-      "states": []
+      "description": "Une ligne de mire au sol suit sa cible puis se fige juste avant le tir. La flèche accélère en vol et retombe au bout de sa course. En arène, le coup reçu rend [[state:sensible|sensible]] pendant 2 s.",
+      "states": [
+        "sensible"
+      ]
     },
     {
       "id": "coup-d-arc",

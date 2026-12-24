@@ -15,7 +15,9 @@
     "Entre deux coups, il reste en garde face à sa cible et ne recule que d'un pas quand on le serre de trop près."
   ],
   "model": "garde-fantassin",
-  "states": [],
+  "states": [
+    "ralentissement"
+  ],
   "moves": [
     {
       "id": "coup-d-epee",
@@ -25,8 +27,10 @@
       "sources": [
         "MeleeAttacks/Enemy_GuardFootman_Slash"
       ],
-      "description": "Un coup d'épée parable, avec un pas en avant.",
-      "states": []
+      "description": "Un coup d'épée parable, avec un pas en avant. En arène, le coup reçu ralentit de 25 % pendant 2,5 s.",
+      "states": [
+        "ralentissement"
+      ]
     }
   ],
   "tips": [

@@ -148,11 +148,12 @@
     "name": "Étourdissement",
     "kind": "entrave",
     "status": "ready",
-    "duration": "2 s et plus",
+    "duration": "selon le coup",
     "summary": "La cible ne peut plus bouger ni agir.",
     "rules": [
       "Sur un ennemi : surtout par une [[spell:guts.sort-de-parade|parade]] réussie sur un coup étourdissant ; parer plusieurs coups d'une même série l'allonge.",
       "Sur un héros : par certains coups, comme la charge du [[mob:sanglier]] ou le sceau de la [[mob:necromancienne]].",
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:troll-cailloux]] (crochet du droit) 0,4 s ; [[mob:moine-oublie]] (écrasement) 0,5 s.",
       "Il interrompt un sort en préparation.",
       "La [[stat:res]] le raccourcit.",
       "En [[map:arene|mode Arène]], un héros étourdi ne peut pas l'être de nouveau pendant 3 s."
@@ -170,7 +171,7 @@
     "rules": [
       "Sur un ennemi : Guts ralentit de 25 % avec l'[[spell:guts.sort-projectile|arbalète]] pendant 1,5 s, 25 à 50 % avec le [[spell:guts.sort-de-controle|canon]] pendant 3 s.",
       "Sur un héros : par certaines créatures. La [[stat:ten]] en réduit la force.",
-      "En [[map:arene|mode Arène]] : 20 % pendant 1,5 s par le [[mob:loup]] et le [[mob:troll-fourche]], 30 % pendant 2 s par la [[mob:goule-volante]], 40 % pendant 2 s par le [[mob:chef-des-brigands]].",
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:loup]] (morsure) 20 %, 1,5 s ; [[mob:mort-vivant-guerrier]] (coup d'épée) 20 %, 2 s ; [[mob:sanglier]] (charge) 30 %, 2,5 s ; [[mob:garde-fantassin]] (coup d'épée) 25 %, 2,5 s ; [[mob:apotre-mante]] (faux jaillissantes) 30 %, 5 s.",
       "Les ralentissements ne s'additionnent pas : seul le plus fort compte."
     ],
     "color": "#6f9fb8",
@@ -181,11 +182,11 @@
     "name": "Amorphe",
     "kind": "entrave",
     "status": "wip",
-    "duration": "2 à 5 s",
+    "duration": "2 à 6 s",
     "summary": "Le héros attaque moins vite.",
     "rules": [
       "Baisse la [[stat:aspd|vitesse d'attaque]] du héros de 10 à 30 %, en [[map:arene|mode Arène]] seulement.",
-      "[[mob:fantome]] : 10 %, 2 s. [[mob:cobra]] : 15 %, 2 s. [[mob:moine-oublie]] : 25 %, 4 s. [[mob:apotre-mante]] : 30 %, 5 s.",
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:fantome]] (traversée) 10 %, 2 s ; [[mob:cobra]] (morsure en ruée) 15 %, 2,5 s ; [[mob:goule-soigneuse]] (crachat de vomi) 20 %, 3 s ; [[mob:garde-lancier-porte]] (estoc de la garde royale) 25 %, 3 s ; [[mob:apotre-mante]] (dernier coup de faux) 30 %, 6 s.",
       "Elle ne se cumule pas : seule la plus forte compte."
     ],
     "color": "#a08fb0",
@@ -196,11 +197,11 @@
     "name": "Sensible",
     "kind": "entrave",
     "status": "wip",
-    "duration": "3 à 5 s",
+    "duration": "2 à 5 s",
     "summary": "L'armure du héros est divisée par 2.",
     "rules": [
       "Des ennemis l'infligent, en [[map:arene|mode Arène]] seulement.",
-      "[[mob:sanglier]], charge : 3 s. [[mob:garde-lancier]], estoc : 4 s. [[mob:fauve-corrompu]], morsure : 5 s."
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:mort-vivant-archer]] (tir à l'arc) 2 s ; [[mob:goule-volante]] (coup de langue) 3 s ; [[mob:egorgeur]] (coup à la gorge) 5 s ; [[mob:chef-des-brigands]] (bond en ciseau) 5 s."
     ],
     "color": "#c08a5a",
     "target": "heros"
@@ -210,11 +211,11 @@
     "name": "Malchanceux",
     "kind": "entrave",
     "status": "wip",
-    "duration": "5 à 10 s",
+    "duration": "10 à 12 s",
     "summary": "Les chances de critique du héros sont divisées par 4.",
     "rules": [
       "Des ennemis l'infligent, en [[map:arene|mode Arène]] seulement.",
-      "[[mob:paysan-goule]], serpe : 5 s. [[mob:garde-epee]], coup d'épée : 8 s. [[mob:apotre-mante]], dernier coup de faux : 10 s."
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:chef-des-brigands]] (ciseau du serpent) 10 s ; [[mob:garde-lancier]] (estoc de lance) 10 s ; [[mob:necromancienne]] (laser) 12 s ; [[mob:apotre-mante]] (faux jaillissantes) 12 s."
     ],
     "color": "#7f9a6a",
     "target": "heros"
@@ -224,11 +225,11 @@
     "name": "Démuni",
     "kind": "entrave",
     "status": "wip",
-    "duration": "2,5 à 3 s",
+    "duration": "1 à 4 s",
     "summary": "L'Attaque et la Puissance du héros sont divisées par 3.",
     "rules": [
       "Des ennemis l'infligent, en [[map:arene|mode Arène]] seulement.",
-      "[[mob:garde-lancier-porte]], estoc : 2,5 s. [[mob:necromancienne]], laser : 3 s."
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:troll-fourche]] (estoc de fourche) 1 s ; [[mob:avorton]] (zone mobile) tant que vous restez dedans ; [[mob:garde-lancier-porte]] (estoc de la garde royale) 3 s ; [[mob:fauve-corrompu]] (traque dans l'ombre) 4 s."
     ],
     "color": "#9a8f86",
     "target": "heros"
@@ -238,10 +239,12 @@
     "name": "Aveuglé",
     "kind": "entrave",
     "status": "ready",
-    "duration": "bref",
-    "summary": "Voile la vue un court instant.",
+    "duration": "2 s",
+    "summary": "Un voile blanc cache la vue un court instant.",
     "rules": [
-      "Seuls les ennemis l'infligent, jamais un héros. Ce sera le cas des elfes hostiles, prévus au monde 2, sans signal : il doit surprendre."
+      "Seuls les ennemis l'infligent, jamais un héros. Il ne ralentit pas.",
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:paysan-goule]] (coup de serpe) 2 s.",
+      "Ce sera aussi le cas des elfes hostiles, prévus au monde 2, sans signal : il doit surprendre."
     ],
     "color": "#f1e6b0",
     "target": "heros"
@@ -255,8 +258,9 @@
     "summary": "Le héros ne peut plus lancer ses sorts.",
     "rules": [
       "Infligé par les orbes de la [[mob:necromancienne]].",
-      "En [[map:arene|mode Arène]], il ne laisse que le coup léger et l'esquive : ni coup lourd, ni sort, ni parade. 1,5 s au plus, puis 3 s sans pouvoir être de nouveau réduit au silence.",
-      "L'[[mob:avorton]] l'inflige aussi en arène, avec sa zone."
+      "En [[map:arene|mode Arène]], il ne laisse que le coup léger, l'esquive et le déplacement : ni coup lourd, ni sort, ni parade. Il interrompt aussi un coup lourd ou un sort en préparation.",
+      "2 s au plus, puis 3 s sans pouvoir être de nouveau réduit au silence.",
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:avorton]] (hache spectrale) 1,5 s ; [[mob:moine-oublie]] (ondes de choc) 0,5 s ; [[mob:chef-des-brigands]] (ciseau du serpent) 2 s."
     ],
     "color": "#8d86c9",
     "target": "heros"

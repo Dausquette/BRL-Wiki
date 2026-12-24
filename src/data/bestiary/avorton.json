@@ -16,7 +16,8 @@
   ],
   "model": "avorton",
   "states": [
-    "silence"
+    "silence",
+    "demuni"
   ],
   "moves": [
     {
@@ -27,8 +28,10 @@
       "sources": [
         "AvortonSpells/Axe"
       ],
-      "description": "Elle forme une grande hache violette et la lance comme un boomerang, avec une ligne de mire grise. À l'aller, elle suit un peu le héros visé ; au retour, elle revient vers l'avorton. Une parade la détruit.",
-      "states": []
+      "description": "Elle forme une grande hache violette et la lance comme un boomerang, avec une ligne de mire grise. À l'aller, elle suit un peu le héros visé ; au retour, elle revient vers l'avorton. Une parade la détruit. En arène, le coup reçu réduit au [[state:silence|silence]] pendant 1,5 s.",
+      "states": [
+        "silence"
+      ]
     },
     {
       "id": "zone",
@@ -38,9 +41,9 @@
       "sources": [
         "AvortonSpells/Zone"
       ],
-      "description": "Un disque rouge apparaît devant elle, puis un sceau violet glisse au sol à la poursuite de sa cible et la blesse tant qu'elle reste dedans. L'avorton reste figé tant qu'elle le guide. En arène, le coup reçu réduit au [[state:silence|silence]] pendant 1 s.",
+      "description": "Un disque rouge apparaît devant elle, puis un sceau violet glisse au sol à la poursuite de sa cible et la blesse tant qu'elle reste dedans. L'avorton reste figé tant qu'elle le guide. En arène, sa zone rend [[state:demuni|démuni]] tant que vous y restez.",
       "states": [
-        "silence"
+        "demuni"
       ]
     },
     {

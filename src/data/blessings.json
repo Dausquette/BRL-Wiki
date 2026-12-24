@@ -46,10 +46,10 @@
         "unit": "%"
       },
       {
-        "stat": "hp",
-        "label": "PV max",
-        "perRank": 3,
-        "unit": "%"
+        "stat": "ms",
+        "label": "Déplacement (cm/s)",
+        "perRank": 10,
+        "unit": ""
       }
     ]
   },
@@ -96,8 +96,8 @@
       {
         "stat": "hp",
         "label": "PV max",
-        "perRank": 10,
-        "unit": ""
+        "perRank": 3,
+        "unit": "%"
       },
       {
         "stat": "armor",
@@ -108,7 +108,7 @@
       {
         "stat": "shield",
         "label": "Boucliers (puissance et durée)",
-        "perRank": 8,
+        "perRank": 3,
         "unit": "%"
       }
     ]
@@ -134,8 +134,8 @@
       },
       {
         "stat": "res",
-        "label": "Durée des états subis",
-        "perRank": -5,
+        "label": "Résistance aux effets",
+        "perRank": 5,
         "unit": "%"
       },
       {
@@ -157,7 +157,7 @@
         "stat": "luck",
         "label": "Chance",
         "perRank": 6.25,
-        "unit": "%"
+        "unit": ""
       },
       {
         "stat": "price",
@@ -167,21 +167,9 @@
       },
       {
         "stat": "tree",
-        "label": "Fragments divins",
+        "label": "Fragments de sortilège",
         "perRank": 0.5,
         "unit": ""
-      },
-      {
-        "stat": "ms",
-        "label": "Déplacement (cm/s)",
-        "perRank": 15,
-        "unit": ""
-      },
-      {
-        "stat": "dcd",
-        "label": "Recharge de l'esquive",
-        "perRank": -4,
-        "unit": "%"
       }
     ]
   },
@@ -226,15 +214,21 @@
         "unit": "%"
       },
       {
-        "stat": "ten",
-        "label": "Ténacité",
-        "perRank": 3,
+        "stat": "ssm",
+        "label": "Multiplicateur du sweet spot",
+        "perRank": 0.04,
+        "unit": "×"
+      },
+      {
+        "stat": "dr",
+        "label": "Dégâts reçus des apôtres (hors armure)",
+        "perRank": -2,
         "unit": "%"
       },
       {
-        "stat": "low",
-        "label": "Passif de vie basse",
-        "perRank": 5,
+        "stat": "ten",
+        "label": "Ténacité",
+        "perRank": 3,
         "unit": "%"
       }
     ]

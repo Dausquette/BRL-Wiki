@@ -153,7 +153,8 @@
     "rules": [
       "Infligé surtout par une [[spell:guts.sort-de-parade|parade]] réussie sur un coup étourdissant ; parer plusieurs coups d'une même série l'allonge.",
       "Il interrompt un sort en préparation.",
-      "La [[stat:res]] le raccourcit."
+      "La [[stat:res]] le raccourcit.",
+      "En [[map:arene|mode Arène]], un héros étourdi ne peut pas l'être de nouveau pendant 3 s."
     ],
     "color": "#e2c35a"
   },
@@ -166,7 +167,9 @@
     "summary": "La cible se déplace moins vite.",
     "rules": [
       "Chez Guts : 25 % avec l'[[spell:guts.sort-projectile|arbalète]] pendant 1,5 s, 25 à 50 % avec le [[spell:guts.sort-de-controle|canon]] pendant 3 s.",
-      "Certaines créatures ralentissent aussi les héros. La [[stat:ten]] en réduit la force."
+      "Certaines créatures ralentissent aussi les héros. La [[stat:ten]] en réduit la force.",
+      "En [[map:arene|mode Arène]] : 20 % pendant 1,5 s par le [[mob:loup]] et le [[mob:troll-fourche]], 30 % pendant 2 s par la [[mob:goule-volante]], 40 % pendant 2 s par le [[mob:chef-des-brigands]].",
+      "Les ralentissements ne s'additionnent pas : seul le plus fort compte."
     ],
     "color": "#6f9fb8"
   },
@@ -174,14 +177,54 @@
     "id": "amorphe",
     "name": "Amorphe",
     "kind": "entrave",
-    "status": "soon",
-    "duration": "à définir",
+    "status": "wip",
+    "duration": "2 à 5 s",
     "summary": "La cible attaque moins vite.",
     "rules": [
-      "Baisse la [[stat:aspd|vitesse d'attaque]]. Des ennemis pourront l'infliger.",
-      "Force et durée : à définir."
+      "Baisse la [[stat:aspd|vitesse d'attaque]] du héros de 10 à 30 %, en [[map:arene|mode Arène]] seulement.",
+      "[[mob:fantome]] : 10 %, 2 s. [[mob:cobra]] : 15 %, 2 s. [[mob:moine-oublie]] : 25 %, 4 s. [[mob:apotre-mante]] : 30 %, 5 s.",
+      "Elle ne se cumule pas : seule la plus forte compte."
     ],
     "color": "#a08fb0"
+  },
+  {
+    "id": "sensible",
+    "name": "Sensible",
+    "kind": "entrave",
+    "status": "wip",
+    "duration": "3 à 5 s",
+    "summary": "L'armure du héros est divisée par 2.",
+    "rules": [
+      "Des ennemis l'infligent, en [[map:arene|mode Arène]] seulement.",
+      "[[mob:sanglier]], charge : 3 s. [[mob:garde-lancier]], estoc : 4 s. [[mob:fauve-corrompu]], morsure : 5 s."
+    ],
+    "color": "#c08a5a"
+  },
+  {
+    "id": "malchanceux",
+    "name": "Malchanceux",
+    "kind": "entrave",
+    "status": "wip",
+    "duration": "5 à 10 s",
+    "summary": "Les chances de critique du héros sont divisées par 4.",
+    "rules": [
+      "Des ennemis l'infligent, en [[map:arene|mode Arène]] seulement.",
+      "[[mob:paysan-goule]], serpe : 5 s. [[mob:garde-epee]], coup d'épée : 8 s. [[mob:apotre-mante]], dernier coup de faux : 10 s."
+    ],
+    "color": "#7f9a6a"
+  },
+  {
+    "id": "demuni",
+    "name": "Démuni",
+    "kind": "entrave",
+    "status": "wip",
+    "duration": "2,5 à 3 s",
+    "summary": "L'Attaque et la Puissance du héros sont divisées par 3.",
+    "rules": [
+      "Des ennemis l'infligent, en [[map:arene|mode Arène]] seulement.",
+      "[[mob:garde-lancier-porte]], estoc : 2,5 s. [[mob:necromancienne]], laser : 3 s."
+    ],
+    "color": "#9a8f86"
   },
   {
     "id": "eblouissement",
@@ -203,7 +246,9 @@
     "duration": "quelques secondes",
     "summary": "Le héros ne peut plus lancer ses sorts.",
     "rules": [
-      "Infligé par les orbes de la [[mob:necromancienne]]."
+      "Infligé par les orbes de la [[mob:necromancienne]].",
+      "En [[map:arene|mode Arène]], il ne laisse que le coup léger et l'esquive : ni coup lourd, ni sort, ni parade. 1,5 s au plus, puis 3 s sans pouvoir être de nouveau réduit au silence.",
+      "L'[[mob:avorton]] l'inflige aussi en arène, avec sa zone."
     ],
     "color": "#8d86c9"
   },

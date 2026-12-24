@@ -15,7 +15,9 @@
     "La nuit, des groupes de fantômes surgissent autour des héros ; ils hantent aussi le charnier et certains lieux où des elfes sont prisonniers. Dans un lieu, il reste caché sous terre jusqu'à ce qu'un héros approche."
   ],
   "model": "fantome",
-  "states": [],
+  "states": [
+    "amorphe"
+  ],
   "moves": [
     {
       "id": "griffe",
@@ -36,8 +38,10 @@
       "sources": [
         "MeleeAttacks/Enemy_Ghost_Pass"
       ],
-      "description": "Il se ramasse, puis son corps décrit un cercle qui passe à travers la zone devant lui. Au point le plus loin, tout l'intérieur du cercle est touché. Il est intouchable pendant le cercle.",
-      "states": []
+      "description": "Il se ramasse, puis son corps décrit un cercle qui passe à travers la zone devant lui. Au point le plus loin, tout l'intérieur du cercle est touché. Il est intouchable pendant le cercle. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 10 % plus lentes pendant 2 s.",
+      "states": [
+        "amorphe"
+      ]
     }
   ],
   "tips": [

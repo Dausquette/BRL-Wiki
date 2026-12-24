@@ -15,7 +15,9 @@
     "Vaincu, il ne meurt pas : des pattes d'insecte lui percent les flancs et l'[[mob:apotre-mante]] éclate hors de lui."
   ],
   "model": "paysan-goule",
-  "states": [],
+  "states": [
+    "malchanceux"
+  ],
   "moves": [
     {
       "id": "serpe",
@@ -25,8 +27,10 @@
       "sources": [
         "MeleeAttacks/Enemy_GhoulPeasant_Sickle"
       ],
-      "description": "Un coup de serpe devant lui, annoncé au sol en gris. Paré, il est étourdi.",
-      "states": []
+      "description": "Un coup de serpe devant lui, annoncé au sol en gris. Paré, il est étourdi. En arène, le coup reçu rend [[state:malchanceux|malchanceux]] pendant 5 s.",
+      "states": [
+        "malchanceux"
+      ]
     },
     {
       "id": "transformation",

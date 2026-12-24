@@ -29,28 +29,32 @@
     "hero": "guts"
   },
   {
-    "id": "u-sch",
-    "name": "3 Uniques de Schierke",
+    "id": "u-ser-tornade",
+    "name": "Unique Tornade de Serpico",
     "kind": "unique",
     "family": "À trouver",
     "status": "draft",
-    "effect": "Un qui pose Astral, un offensif, un défensif et utilitaire.",
-    "hero": "schierke",
-    "states": [
-      "astral"
-    ]
-  },
-  {
-    "id": "u-ser",
-    "name": "3 Uniques de Serpico",
-    "kind": "unique",
-    "family": "À trouver",
-    "status": "draft",
-    "effect": "Un qui pose Tornade, un offensif, un défensif et utilitaire.",
+    "effect": "Fonctionne avec l'état Tornade.",
     "hero": "serpico",
     "states": [
       "tornade"
     ]
+  },
+  {
+    "id": "u-ser-off",
+    "name": "Unique offensif de Serpico",
+    "kind": "unique",
+    "family": "À trouver",
+    "status": "draft",
+    "hero": "serpico"
+  },
+  {
+    "id": "u-ser-def",
+    "name": "Unique défensif et utilitaire de Serpico",
+    "kind": "unique",
+    "family": "À trouver",
+    "status": "draft",
+    "hero": "serpico"
   },
   {
     "id": "m-courroux",
@@ -157,18 +161,6 @@
     "nameTbd": true
   },
   {
-    "id": "y-esquive",
-    "name": "Troisième esquive",
-    "kind": "mythique",
-    "family": "Sort d'esquive",
-    "status": "wip",
-    "effect": "Une 3e charge d'esquive.",
-    "quest": "Éviter X attaques qui auraient touché sans l'esquive.",
-    "stats": [
-      "dch"
-    ]
-  },
-  {
     "id": "y-parade",
     "name": "Maître de la parade",
     "kind": "mythique",
@@ -208,11 +200,12 @@
   },
   {
     "id": "y-huit",
-    "name": "8e Mythique",
+    "name": "3 Mythiques à trouver",
     "kind": "mythique",
     "family": "À trouver",
     "status": "draft",
-    "quest": "À définir."
+    "quest": "À définir.",
+    "nameTbd": true
   },
   {
     "id": "y-choix",
@@ -236,19 +229,6 @@
     ]
   },
   {
-    "id": "y-reste",
-    "name": "Charge offtank",
-    "kind": "mythique",
-    "family": "Défense",
-    "status": "draft",
-    "effect": "Une charge qui traverse les murs. Armure ×1,5 pendant 2 s, sans cumul.",
-    "quest": "À définir.",
-    "stats": [
-      "armor"
-    ],
-    "nameTbd": true
-  },
-  {
     "id": "cape",
     "name": "Cape solaire",
     "kind": "partage",
@@ -258,7 +238,8 @@
     "price": "300",
     "states": [
       "brulure"
-    ]
+    ],
+    "legendary": "Frapper un ennemi qui brûle le fait exploser, une fois par Brûlure."
   },
   {
     "id": "gel-esquive",
@@ -351,11 +332,11 @@
     "kind": "partage",
     "family": "Applique un état",
     "status": "draft",
-    "effect": "Le sort projectile applique Gel. Les projectiles se rechargent plus vite.",
+    "effect": "Le sort projectile applique Gel. Les projectiles sont plus gros.",
     "legendary": "Le Gel éternel se cumule jusqu'à 5, pour 600 % de Puissance.",
     "price": "350",
     "stats": [
-      "echr"
+      "zone"
     ],
     "states": [
       "gel"
@@ -365,12 +346,12 @@
     ],
     "values": [
       {
-        "stat": "echr",
+        "stat": "zone",
         "values": [
-          "−10 %",
-          "−20 %",
-          "−30 %",
-          "−45 %"
+          "+15 %",
+          "+25 %",
+          "+40 %",
+          "+60 %"
         ]
       }
     ],
@@ -470,33 +451,15 @@
     "kind": "partage",
     "family": "Courroux",
     "status": "wip",
-    "effect": "Le coup lourd applique un état au hasard, absent de l'ennemi. Dégâts du coup lourd et de la ruée lourde.",
-    "legendary": "2 états au lieu d'un.",
+    "effect": "Le coup lourd applique un état au hasard, absent de l'ennemi.",
+    "legendary": "2 états au lieu d'un. Le bonus de sweet spot du Courroux passe de +50 à +100 % et dure 15 s au lieu de 10.",
     "price": "350",
-    "stats": [
-      "heavy",
-      "dashh"
-    ],
-    "states": [
-      "courroux"
-    ]
-  },
-  {
-    "id": "sceau",
-    "name": "Sceau du Courroux",
-    "kind": "partage",
-    "family": "Courroux",
-    "status": "draft",
-    "effect": "Renforce les sweet spots sous Courroux.",
-    "legendary": "Bonus de +50 % à +100 %, 15 s au lieu de 10.",
-    "price": "300",
     "stats": [
       "ssm"
     ],
     "states": [
       "courroux"
-    ],
-    "nameTbd": true
+    ]
   },
   {
     "id": "tares",
@@ -574,30 +537,6 @@
     "nameTbd": true
   },
   {
-    "id": "rythme",
-    "name": "Rythme",
-    "kind": "partage",
-    "family": "Sweet spot",
-    "status": "draft",
-    "effect": "Un sweet spot réduit la recharge la plus longue.",
-    "legendary": "Tous les sorts à la fois.",
-    "price": "300",
-    "stats": [
-      "cdr"
-    ],
-    "values": [
-      {
-        "stat": "cdr",
-        "values": [
-          "−0,5 s",
-          "−1 s",
-          "−1,5 s",
-          "−2 s"
-        ]
-      }
-    ]
-  },
-  {
     "id": "precision",
     "name": "Précision",
     "kind": "partage",
@@ -612,28 +551,16 @@
     ]
   },
   {
-    "id": "poids",
-    "name": "Poids mort",
-    "kind": "partage",
-    "family": "Coup lourd",
-    "status": "draft",
-    "effect": "Plus de dégâts sur la ruée lourde.",
-    "legendary": "Onde au sol.",
-    "price": "250",
-    "stats": [
-      "dashh"
-    ]
-  },
-  {
     "id": "bandouliere",
     "name": "Bandoulière",
     "kind": "partage",
     "family": "Sort projectile",
     "status": "wip",
-    "effect": "Charges en plus pour le sort à projectile.",
+    "effect": "Charges en plus pour le sort projectile. À partir du Rare, des projectiles en plus par tir.",
     "price": "350",
     "stats": [
-      "ech"
+      "ech",
+      "enb"
     ],
     "values": [
       {
@@ -644,8 +571,18 @@
           "+3",
           "+4"
         ]
+      },
+      {
+        "stat": "enb",
+        "values": [
+          "aucun",
+          "+1, un tir sur 3",
+          "+1, un tir sur 2",
+          "+1 à chaque tir"
+        ]
       }
-    ]
+    ],
+    "legendary": "Le dernier projectile de ta réserve traverse tous les ennemis."
   },
   {
     "id": "parade360",
@@ -871,7 +808,8 @@
         ]
       }
     ],
-    "nameTbd": true
+    "nameTbd": true,
+    "legendary": "10 % des dégâts que tu infliges deviennent un bouclier de 2 s, 20 % de tes PV max au plus."
   },
   {
     "id": "cdr-pow",
@@ -903,40 +841,6 @@
           "0,6 par % de CDR",
           "0,8 par % de CDR",
           "1 par % de CDR"
-        ]
-      }
-    ],
-    "nameTbd": true
-  },
-  {
-    "id": "vie-lourd",
-    "name": "Objet de vie et de coup lourd",
-    "kind": "partage",
-    "family": "Coup lourd",
-    "status": "draft",
-    "effect": "Donne des points de vie. Le coup lourd fait des dégâts en plus, selon tes PV max.",
-    "price": "300",
-    "stats": [
-      "hp",
-      "heavy"
-    ],
-    "values": [
-      {
-        "stat": "hp",
-        "values": [
-          "+20",
-          "+35",
-          "+55",
-          "+80"
-        ]
-      },
-      {
-        "stat": "heavy",
-        "values": [
-          "+4 % des PV max",
-          "+6 % des PV max",
-          "+8 % des PV max",
-          "+12 % des PV max"
         ]
       }
     ],
@@ -1004,7 +908,7 @@
     "name": "Objet du coup en plus",
     "kind": "partage",
     "family": "Dégâts",
-    "status": "draft",
+    "status": "wip",
     "effect": "Toutes les X secondes, ton prochain coup ou sort frappe une fois de plus : 100 % de l'Attaque + 100 % de la Puissance.",
     "price": "300",
     "stats": [
@@ -1040,7 +944,8 @@
         ]
       }
     ],
-    "nameTbd": true
+    "nameTbd": true,
+    "legendary": "Chaque sweet spot enlève 3 s à cette recharge."
   },
   {
     "id": "paires",
@@ -1086,7 +991,7 @@
   },
   {
     "id": "c-amelio",
-    "name": "Fragment divin",
+    "name": "Fragment de sortilège",
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
@@ -1416,75 +1321,20 @@
     "nameTbd": true
   },
   {
-    "id": "ps-coureur",
-    "name": "Stats du coureur",
-    "kind": "partage",
-    "family": "Plusieurs stats",
-    "status": "draft",
-    "effect": "Un peu de chaque : vitesse de déplacement, vitesse d'attaque, recharge de l'esquive.",
-    "legendary": "Chacune de ces stats est multipliée par 1,05.",
-    "price": "300",
-    "stats": [
-      "ms",
-      "aspd",
-      "dcd"
-    ],
-    "values": [
-      {
-        "stat": "ms",
-        "values": [
-          "+10 cm/s",
-          "+18 cm/s",
-          "+28 cm/s",
-          "+28 cm/s"
-        ]
-      },
-      {
-        "stat": "aspd",
-        "values": [
-          "+1 %",
-          "+2 %",
-          "+4 %",
-          "+4 %"
-        ]
-      },
-      {
-        "stat": "dcd",
-        "values": [
-          "−3 %",
-          "−5 %",
-          "−8 %",
-          "−8 %"
-        ]
-      }
-    ],
-    "nameTbd": true
-  },
-  {
     "id": "ps-soutien",
     "name": "Stats du soutien",
     "kind": "partage",
     "family": "Plusieurs stats",
     "status": "draft",
-    "effect": "Un peu de chaque : efficacité des soins, boucliers, durée des buffs, PV.",
+    "effect": "Un peu de chaque : boucliers, durée des buffs, PV.",
     "legendary": "Chacune de ces stats est multipliée par 1,05.",
     "price": "300",
     "stats": [
-      "heal",
       "shield",
       "bufd",
       "hp"
     ],
     "values": [
-      {
-        "stat": "heal",
-        "values": [
-          "+4 %",
-          "+7 %",
-          "+11 %",
-          "+11 %"
-        ]
-      },
       {
         "stat": "shield",
         "values": [
@@ -1571,50 +1421,110 @@
     "nameTbd": true
   },
   {
-    "id": "deg-projectile",
-    "name": "Objet de dégâts du sort projectile",
+    "id": "deg-sorts",
+    "name": "Objet de dégâts des sorts offensifs",
     "kind": "partage",
-    "family": "Sort projectile",
-    "status": "draft",
-    "effect": "Chaque projectile fait des dégâts en plus, selon ta stat la plus haute, Attaque ou Puissance.",
-    "legendary": "Le dernier projectile de ta réserve fait 2 fois plus de dégâts.",
+    "family": "Sorts offensifs",
+    "status": "wip",
+    "effect": "Le coup lourd, le sort projectile et le sort de contrôle font plus de dégâts.",
+    "legendary": "Un ennemi touché par tes 3 sorts offensifs en moins de 8 s subit une explosion de 150 % de ta stat la plus haute, Attaque ou Puissance.",
     "price": "300",
     "stats": [
-      "pdmg"
+      "sdmg"
     ],
     "values": [
       {
-        "stat": "pdmg",
+        "stat": "sdmg",
         "values": [
-          "+40 % de la stat",
-          "+70 % de la stat",
-          "+110 % de la stat",
-          "+160 % de la stat"
+          "+8 %",
+          "+14 %",
+          "+22 %",
+          "+35 %"
         ]
       }
     ],
     "nameTbd": true
   },
   {
-    "id": "deg-controle",
-    "name": "Objet de dégâts du sort de contrôle",
+    "id": "taille-sorts",
+    "name": "Objet de taille des sorts",
     "kind": "partage",
-    "family": "Sort de contrôle",
+    "family": "Sorts offensifs",
     "status": "draft",
-    "effect": "Le sort de contrôle fait des dégâts en plus, selon ta stat la plus haute, Attaque ou Puissance.",
-    "legendary": "Au sweet spot, il repart une 2e fois 1 s plus tard, à 50 % des dégâts et sans poser d'état.",
+    "effect": "Le coup lourd, le sort projectile et le sort de contrôle sont plus grands.",
+    "legendary": "Toucher 3 ennemis ou plus avec un même sort te donne un bouclier de 10 % de tes PV max, une fois toutes les 5 s.",
     "price": "300",
     "stats": [
-      "cdmg"
+      "zone"
     ],
     "values": [
       {
-        "stat": "cdmg",
+        "stat": "zone",
         "values": [
-          "+60 % de la stat",
-          "+100 % de la stat",
-          "+150 % de la stat",
-          "+220 % de la stat"
+          "+10 %",
+          "+18 %",
+          "+28 %",
+          "+40 %"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "prep-sorts",
+    "name": "Objet de préparation des sorts",
+    "kind": "partage",
+    "family": "Sorts offensifs",
+    "status": "draft",
+    "effect": "Le coup lourd, le sort projectile et le sort de contrôle partent plus vite.",
+    "legendary": "Un coup reçu n'interrompt plus la préparation de tes sorts.",
+    "price": "300",
+    "stats": [
+      "prep"
+    ],
+    "values": [
+      {
+        "stat": "prep",
+        "values": [
+          "−8 %",
+          "−15 %",
+          "−22 %",
+          "−30 %"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "armure-vitesse",
+    "name": "Objet d'armure et de vitesse",
+    "kind": "partage",
+    "family": "Défense",
+    "status": "wip",
+    "effect": "Donne de l'armure et de la vitesse de déplacement.",
+    "legendary": "Une esquive te donne pendant 3 s un bouclier égal à 1,5 fois ton armure totale. Recharge 10 s ; il ne se cumule pas et une autre esquive ne le prolonge pas.",
+    "price": "300",
+    "stats": [
+      "armor",
+      "ms"
+    ],
+    "values": [
+      {
+        "stat": "armor",
+        "values": [
+          "+5",
+          "+10",
+          "+16",
+          "+28"
+        ]
+      },
+      {
+        "stat": "ms",
+        "values": [
+          "+10 cm/s",
+          "+18 cm/s",
+          "+28 cm/s",
+          "+40 cm/s"
         ]
       }
     ],

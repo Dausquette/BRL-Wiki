@@ -15,7 +15,9 @@
     "À sa première rencontre avec un héros, le troll marque un temps d'arrêt, surpris, avant d'attaquer ; un coup l'interrompt."
   ],
   "model": "troll-fourche",
-  "states": [],
+  "states": [
+    "ralentissement"
+  ],
   "moves": [
     {
       "id": "estoc",
@@ -25,8 +27,10 @@
       "sources": [
         "MeleeAttacks/Enemy_TrollTrident_Thrust"
       ],
-      "description": "Il jette le pied en avant et pousse sa fourche, qu'il relève pour vous enfourcher. La zone touche devant lui sur une bande. Une parade l'étourdit.",
-      "states": []
+      "description": "Il jette le pied en avant et pousse sa fourche, qu'il relève pour vous enfourcher. La zone touche devant lui sur une bande. Une parade l'étourdit. En arène, le coup reçu ralentit de 20 % pendant 1,5 s.",
+      "states": [
+        "ralentissement"
+      ]
     }
   ],
   "tips": [
@@ -47,5 +51,8 @@
     "monde-1.bucher-des-heretiques",
     "monde-1.elfes-captifs",
     "monde-1.chateau-du-comte"
+  ],
+  "notes": [
+    "En arène, quand un troll meurt, les autres courent 15 % plus vite pendant 5 secondes."
   ]
 }

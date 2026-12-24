@@ -105,7 +105,17 @@ function PoiSheet({ map, p }: { map: GameMap; p: Poi }) {
   );
 }
 
-const LABEL: Record<string, string> = { Marecage: 'Marécage', Foret: 'Forêt', Aride: 'Terres arides', Etoile: 'Salle en étoile' };
+const LABEL: Record<string, string> = {
+  Marecage: 'Marécage', Foret: 'Forêt', Aride: 'Terres arides', Etoile: 'Salle en étoile', Koka: 'Rues de Koka', Marin: 'Bord de mer',
+  Arcanique: 'Salle des arcanes', Verre: 'Salle de verre',
+};
+const NPC: Record<string, string> = {
+  Encapuchonne: 'Encapuchonné', Rafuke: 'Rafuké', Commere: 'Commère', MarchandBleu: 'Marchand de Koka', MarchandCapuche: 'Marchand encapuchonné', MarchandPanier: 'Marchande au panier',
+  MarchandMagique: 'Marchand magique', GarconPauvre: 'Garçon pauvre', FillePauvre: 'Fillette pauvre', Penitent: 'Pénitent', GarconEgare: 'Garçon égaré', FilleEgaree: 'Fillette égarée',
+  GarconVillage: 'Garçon de Koka', FilleVillage: 'Fillette de Koka', Eveque: 'Évêque',
+};
+/** « A + B » dans la table : l'un des deux, tiré à chaque partie. */
+const landing = (npc: string) => npc.split('+').map(n => NPC[n.trim()] ?? n.trim()).join(' ou ');
 
 function Arena({ map, floor }: { map: GameMap; floor?: string }) {
   const f = tower.floors.find(x => x.id === floor) ?? tower.floors[1], panel = useReveal(floor), i = tower.floors.indexOf(f), note = map.floorNotes?.[f.id];
@@ -118,7 +128,7 @@ function Arena({ map, floor }: { map: GameMap; floor?: string }) {
         <article className="poi">
           <p className="kind">{f.number ? `Étage ${f.number}` : 'Départ'}</p><h2>{f.title}</h2>
           {note && <p className="lead"><Rich text={note} /></p>}
-          {(f.biome || f.room || f.npc) && <dl className="figures">{(f.biome || f.room) && <div><dt>Décor</dt><dd>{LABEL[f.biome ?? f.room!] ?? f.biome ?? f.room}</dd></div>}{f.npc && <div><dt>Sur le palier</dt><dd>{f.npc}</dd></div>}</dl>}
+          {(f.biome || f.room || f.npc) && <dl className="figures">{(f.biome || f.room) && <div><dt>Décor</dt><dd>{LABEL[f.biome ?? f.room!] ?? f.biome ?? f.room}</dd></div>}{f.npc && <div><dt>{f.number ? 'Après cet étage' : 'Sur le palier'}</dt><dd>{landing(f.npc)}</dd></div>}</dl>}
           {f.waves.length > 0 && <><h3>Vagues</h3><ol className="waves">{f.waves.map((w, k) => <li key={k}><Wave wave={w} /></li>)}</ol></>}
           {f.coop && <><h3>Renfort à plusieurs</h3><Wave wave={f.coop} /></>}
           {!f.waves.length && !f.number && <p>Le groupe se rassemble ici avant la première porte.</p>}

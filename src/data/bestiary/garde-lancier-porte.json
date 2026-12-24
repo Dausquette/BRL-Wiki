@@ -16,7 +16,9 @@
     "C'est la version élite du [[mob:garde-lancier]] : deux fois plus de vie, des coups deux fois plus forts, plus rapides et sur une zone plus large. Il est aussi plus grand que les autres gardes."
   ],
   "model": "garde-lancier",
-  "states": [],
+  "states": [
+    "demuni"
+  ],
   "moves": [
     {
       "id": "estoc",
@@ -26,8 +28,10 @@
       "sources": [
         "MeleeAttacks/Enemy_GuardLanceGate_Thrust"
       ],
-      "description": "Le même estoc à deux mains que le lancier, plus rapide, plus puissant et sur une bande plus longue et plus large.",
-      "states": []
+      "description": "Le même estoc à deux mains que le lancier, plus rapide, plus puissant et sur une bande plus longue et plus large. En arène, le coup reçu rend [[state:demuni|démuni]] pendant 2,5 s.",
+      "states": [
+        "demuni"
+      ]
     },
     {
       "id": "motivation",

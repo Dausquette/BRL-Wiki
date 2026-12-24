@@ -15,7 +15,9 @@
     "Elle peut aussi être appelée par la [[mob:necromancienne|nécromancienne]]."
   ],
   "model": "avorton",
-  "states": [],
+  "states": [
+    "silence"
+  ],
   "moves": [
     {
       "id": "hache",
@@ -36,8 +38,10 @@
       "sources": [
         "AvortonSpells/Zone"
       ],
-      "description": "Un disque rouge apparaît devant elle, puis un sceau violet glisse au sol à la poursuite de sa cible et la blesse tant qu'elle reste dedans. L'avorton reste figé tant qu'elle le guide.",
-      "states": []
+      "description": "Un disque rouge apparaît devant elle, puis un sceau violet glisse au sol à la poursuite de sa cible et la blesse tant qu'elle reste dedans. L'avorton reste figé tant qu'elle le guide. En arène, le coup reçu réduit au [[state:silence|silence]] pendant 1 s.",
+      "states": [
+        "silence"
+      ]
     },
     {
       "id": "teleportation",

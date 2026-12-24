@@ -163,7 +163,7 @@
  },
  "MeleeAttacks/Enemy_Ghoul_Tongue": {
   "damage": 20,
-  "windup": 1.95,
+  "windup": 1.2,
   "recovery": 0.5,
   "range": 100,
   "parry": "Stun"
@@ -1042,6 +1042,27 @@
  },
  "GhoulHealSpells/Support": {
   "charges": 1
+ },
+ "GhoulHealSpells/Arena_Vomit": {
+  "tickDamage": 5,
+  "windup": 1.4,
+  "recovery": 1.5,
+  "cooldown": 20,
+  "range": 1000,
+  "radius": 280,
+  "duration": 6,
+  "charges": 2
+ },
+ "GhoulHealSpells/Arena_Spray": {
+  "tickDamage": 6,
+  "windup": 1.7,
+  "recovery": 0.6,
+  "cooldown": 20,
+  "range": 700,
+  "duration": 2,
+  "charges": 1,
+  "poison": 10,
+  "poisonDuration": 5
  },
  "GuardSpells/Motivation": {
   "windup": 1.5,

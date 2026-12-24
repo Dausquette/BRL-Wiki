@@ -15,7 +15,9 @@
     "À la taverne, on ne peut pas le tuer : presque à bout de forces, il s'écroule, puis rampe jusqu'à la sortie. On le retrouve en ville, remis sur pied, avec deux gardes à la hache près de la cour du Puits."
   ],
   "model": "chef-des-brigands",
-  "states": [],
+  "states": [
+    "ralentissement"
+  ],
   "moves": [
     {
       "id": "double-lame",
@@ -47,8 +49,10 @@
       "sources": [
         "MeleeAttacks/Enemy_BrigandChief_Ciseau"
       ],
-      "description": "Une grande marque rouge en forme de goutte s'étend devant lui et ne bouge plus. Il s'élance au dernier instant et referme ses lames sur toute la zone.",
-      "states": []
+      "description": "Une grande marque rouge en forme de goutte s'étend devant lui et ne bouge plus. Il s'élance au dernier instant et referme ses lames sur toute la zone. En arène, le coup reçu ralentit de 40 % pendant 2 s.",
+      "states": [
+        "ralentissement"
+      ]
     }
   ],
   "tips": [

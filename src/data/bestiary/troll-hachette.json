@@ -47,5 +47,8 @@
     "monde-1.bucher-des-heretiques",
     "monde-1.elfes-captifs",
     "monde-1.chateau-du-comte"
+  ],
+  "notes": [
+    "En arène, quand un troll meurt, les autres courent 15 % plus vite pendant 5 secondes."
   ]
 }

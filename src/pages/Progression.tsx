@@ -59,7 +59,8 @@ function Items() {
 }
 
 const signed = (v: number) => `${v > 0 ? '+' : v < 0 ? '−' : ''}${num(Math.abs(v))}`;
-const bonus = (l: Blessing['lines'][number], rank: number) => l.unit === '×' ? `+×${num(l.perRank * rank)}` : `${signed(l.perRank * rank)}${l.unit ? ` ${l.unit}` : ''}`;
+// Un fragment ne se coupe pas : il arrive tous les 2 rangs.
+const bonus = (l: Blessing['lines'][number], rank: number) => l.stat === 'tree' ? `+${num(Math.floor(l.perRank * rank))}` : l.unit === '×' ? `+×${num(l.perRank * rank)}` : `${signed(l.perRank * rank)}${l.unit ? ` ${l.unit}` : ''}`;
 
 function Blessings({ focus }: { focus?: string }) {
   const root = useFocus(focus, focus ?? ''), [rank, setRank] = useState(1), max = Math.max(...blessings.map(b => b.maxRank));
@@ -73,7 +74,7 @@ function Blessings({ focus }: { focus?: string }) {
             <span className="sigil">{b.image ? <img src={`./${b.image}`} alt="" /> : <Icon name={`bless-${b.id}`} size={60} />}</span>
             <h2>{b.name}</h2>
             <p className="kind">{b.group} <StatusTag status={b.status} /></p>
-            {b.lines.length ? <dl className="ledger">{b.lines.map(l => { const bad = l.label.startsWith('Durée des états subis') || l.label.startsWith('Prix') || l.label.startsWith('Préparation') || l.label.startsWith('Recharge') ? l.perRank > 0 : l.perRank < 0; return <div key={l.label}><dt>{l.stat ? <EntryLink to={`stat:${l.stat}`}>{l.label}</EntryLink> : l.label}</dt><dd className={bad ? 'neg' : undefined}>{bonus(l, Math.min(rank, b.maxRank))}</dd></div>; })}</dl> : <p className="aside">Contenu à définir.</p>}
+            {b.lines.length ? <dl className="ledger">{b.lines.map(l => { const bad = l.label.startsWith('Durée des états subis') || l.label.startsWith('Prix') || l.label.startsWith('Préparation') || l.label.startsWith('Recharge') || l.label.startsWith('Dégâts reçus') ? l.perRank > 0 : l.perRank < 0; return <div key={l.label}><dt>{l.stat ? <EntryLink to={`stat:${l.stat}`}>{l.label}</EntryLink> : l.label}</dt><dd className={bad ? 'neg' : undefined}>{bonus(l, Math.min(rank, b.maxRank))}</dd></div>; })}</dl> : <p className="aside">Contenu à définir.</p>}
           </article>
         ))}
       </div>

@@ -15,7 +15,9 @@
     "Ses yeux suivent le héros visé. Blessée à mi-vie ou moins, elle devient nettement plus rapide."
   ],
   "model": "goule-volante",
-  "states": [],
+  "states": [
+    "ralentissement"
+  ],
   "moves": [
     {
       "id": "griffe-gauche",
@@ -47,7 +49,18 @@
       "sources": [
         "MeleeAttacks/Enemy_Ghoul_Tongue"
       ],
-      "description": "Après deux séries de griffes, elle monte, rejette la tête en arrière et convulse, puis projette sa langue très loin en ligne droite. Une ligne de mire grise qui clignote l'annonce. Une parade l'étourdit.",
+      "description": "Après deux séries de griffes, elle monte, rejette la tête en arrière et convulse, puis projette sa langue très loin en ligne droite. Une ligne de mire grise qui clignote l'annonce. Une parade l'étourdit. En arène, le coup reçu ralentit de 30 % pendant 2 s.",
+      "states": [
+        "ralentissement"
+      ]
+    },
+    {
+      "id": "crachat",
+      "name": "Crachat de vomi",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": [],
+      "description": "Elle crache un gros paquet de vomi qui se divise à 2,50 m en trois petits, dans un cône de 45°, jusqu'à 12 m. Le gros fait 16 dégâts, chaque petit 8. Préparation 42 images (0,7 s), récupération 36 images (0,6 s), recharge 10 s. Une esquive passe au travers.",
       "states": []
     }
   ],
@@ -68,5 +81,8 @@
     "monde-1.convoi-attaque",
     "monde-1.elfes-captifs",
     "monde-1.chateau-du-comte"
+  ],
+  "notes": [
+    "Son crachat de vomi est en cours d'ajout : il n'est pas encore dans le jeu."
   ]
 }

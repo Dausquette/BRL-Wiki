@@ -46,5 +46,9 @@
   "BayrouApostleSpells/MassuePhase2": "2e phase",
   "BayrouApostleSpells/Stomp": "1re phase",
   "BayrouApostleSpells/StompPhase2": "2e phase",
-  "MeleeAttacks/SirBayrouApotre_Charge": "Charge"
+  "MeleeAttacks/SirBayrouApotre_Charge": "Charge",
+  "GhoulHealSpells/Vomit": "Aventure",
+  "GhoulHealSpells/Arena_Vomit": "Arène",
+  "GhoulHealSpells/Spray": "Aventure",
+  "GhoulHealSpells/Arena_Spray": "Arène"
 }

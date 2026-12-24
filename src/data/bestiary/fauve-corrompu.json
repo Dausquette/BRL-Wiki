@@ -15,7 +15,9 @@
     "Sa meute d'ombres peut sceller l'un de vos sorts : il devient inutilisable pendant une minute. L'ultime, la parade et le coup léger ne sont jamais touchés."
   ],
   "model": "fauve-corrompu",
-  "states": [],
+  "states": [
+    "sensible"
+  ],
   "moves": [
     {
       "id": "griffe",
@@ -48,8 +50,10 @@
         "MobSpells/CorruptedBeast_ShadowStalk",
         "MeleeAttacks/Enemy_CorruptedBeast_Bite"
       ],
-      "description": "Il fond en une flaque intouchable qui file vers vous, tandis qu'un cercle gris clignote sous vos pieds. Il ressurgit dans votre dos et mord. Parée, la morsure l'étourdit ; semé, il ressort là où est sa flaque.",
-      "states": []
+      "description": "Il fond en une flaque intouchable qui file vers vous, tandis qu'un cercle gris clignote sous vos pieds. Il ressurgit dans votre dos et mord. Parée, la morsure l'étourdit ; semé, il ressort là où est sa flaque. En arène, le coup reçu rend [[state:sensible|sensible]] pendant 5 s.",
+      "states": [
+        "sensible"
+      ]
     },
     {
       "id": "meute",

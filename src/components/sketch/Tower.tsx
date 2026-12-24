@@ -2,7 +2,7 @@
 import { tower } from '../../lib/data';
 import { pen } from './pen';
 
-const INK = '#1c1714', RED = '#9c1a22', BIOME: Record<string, string> = { Caverne: '#8d8069', Aride: '#c4a672', Neige: '#e9e4d8', Marecage: '#8d927a', Foret: '#8f9466' };
+const INK = '#1c1714', RED = '#9c1a22', BIOME: Record<string, string> = { Caverne: '#8d8069', Aride: '#c4a672', Neige: '#e9e4d8', Marecage: '#8d927a', Foret: '#8f9466', Montagne: '#a39c90', Canyon: '#b9825e', Koka: '#8c7a72', Marin: '#93aab0', Tombeau: '#77736e', Mairie: '#b59a78', Arcanique: '#9488a6', Volcan: '#99604f', Temple: '#cbbd98', Verre: '#a9bdb8' };
 const BOSS = new Set(['etage-05', 'etage-10', 'etage-15', 'etage-20']);
 const H = 38, BASE = 900, W = 520;
 

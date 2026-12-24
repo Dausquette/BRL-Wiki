@@ -15,7 +15,10 @@
     "Elle n'enchaîne jamais plus de deux sorts : après chacun, elle reste un moment sans en lancer et ne se retourne pas pendant sa récupération."
   ],
   "model": "apotre-mante",
-  "states": [],
+  "states": [
+    "amorphe",
+    "malchanceux"
+  ],
   "moves": [
     {
       "id": "faux",
@@ -36,8 +39,10 @@
       "sources": [
         "MeleeAttacks/Enemy_MantisApostle_Combo4"
       ],
-      "description": "Le quatrième coup, plus lent et plus fort. Il ne l'étourdit que si toute la série a été parée.",
-      "states": []
+      "description": "Le quatrième coup, plus lent et plus fort. Il ne l'étourdit que si toute la série a été parée. En arène, le coup reçu rend [[state:malchanceux|malchanceux]] pendant 10 s.",
+      "states": [
+        "malchanceux"
+      ]
     },
     {
       "id": "faux-jaillissantes",
@@ -47,8 +52,10 @@
       "sources": [
         "MobSpells/MantisApostle_ScytheLine"
       ],
-      "description": "Elle plante ses faux : cinq cercles rouges apparaissent en ligne droite, puis une faux d'os géante en jaillit l'un après l'autre. Elle reste ensuite plantée.",
-      "states": []
+      "description": "Elle plante ses faux : cinq cercles rouges apparaissent en ligne droite, puis une faux d'os géante en jaillit l'un après l'autre. Elle reste ensuite plantée. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 30 % plus lentes pendant 5 s.",
+      "states": [
+        "amorphe"
+      ]
     },
     {
       "id": "croissant-et-bond",

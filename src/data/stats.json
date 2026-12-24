@@ -82,7 +82,7 @@
     "family": "Attaque et dégâts",
     "base": "jusqu'à +50 % d'Attaque",
     "bounds": "0 à 100 %",
-    "summary": "Plus la vie de Guts baisse, plus son Attaque monte.",
+    "summary": "Passif propre à Guts : plus sa vie baisse, plus son Attaque monte. Aucune bénédiction n'y touche.",
     "formula": [
       "S'ajoute à la somme des % de l'Attaque (pas de la Puissance)."
     ]
@@ -140,17 +140,6 @@
     "summary": "Largeur et rayon des zones de coup.",
     "formula": [
       "Chaos : +30 % pendant l'attente de l'épée de Damoclès."
-    ]
-  },
-  {
-    "id": "push",
-    "name": "Recul des ennemis et dégâts de poussée",
-    "family": "Attaque et dégâts",
-    "base": "aucun",
-    "bounds": "",
-    "summary": "Repousse la cible et la blesse.",
-    "formula": [
-      "Même recul pour tous les ennemis, sans règle de poids. Prévu aussi pour le passif de Serpico."
     ]
   },
   {
@@ -230,7 +219,7 @@
     "family": "Vie et défense",
     "base": "×1",
     "bounds": "à fixer",
-    "summary": "Renforce tous les soins reçus.",
+    "summary": "Renforce les soins reçus, sauf la poussière de fée.",
     "formula": [
       "Soin × (1 + bonus). Le Démon la baisse de 10 % par rang."
     ]
@@ -276,7 +265,7 @@
     "bounds": "0 à 100 %",
     "summary": "Poussière gagnée à chaque étage.",
     "formula": [
-      "Propre au mode arène."
+      "Propre au mode arène. Aucun bonus n'y touche, pas même l'efficacité des soins."
     ]
   },
   {
@@ -620,7 +609,7 @@
     "family": "Fatigue des ennemis",
     "base": "20 s",
     "bounds": "0 à 60 s",
-    "summary": "Entrave : l'ennemi perd 80 % d'armure.",
+    "summary": "Entrave : l'ennemi perd 80 % d'armure. Aucun bonus n'y touche.",
     "formula": [
       "Un ennemi à 100 d'armure prend environ 1,8 fois plus de dégâts."
     ]
@@ -689,7 +678,7 @@
   },
   {
     "id": "tree",
-    "name": "Fragments divins",
+    "name": "Fragments de sortilège",
     "family": "Or et tirage",
     "base": "0 au départ, 150 or pièce",
     "bounds": "84 : 4 voies de 15 et 4 voies de 6",
@@ -704,30 +693,18 @@
     "family": "Or et tirage",
     "base": "4",
     "bounds": "0 à 20",
-    "summary": "Vies partagées par l'équipe.",
+    "summary": "Vies partagées par l'équipe. Aucun bonus n'y touche.",
     "formula": []
   },
   {
-    "id": "pdmg",
-    "name": "Dégâts du sort projectile",
-    "family": "Sort projectile",
-    "base": "10 + 50 % Attaque par carreau",
-    "bounds": "",
-    "summary": "Force de chaque projectile.",
+    "id": "sdmg",
+    "name": "Dégâts des sorts offensifs",
+    "family": "Attaque et dégâts",
+    "base": "0 %",
+    "bounds": "à fixer",
+    "summary": "Renforce à la fois le coup lourd, le sort projectile et le sort de contrôle.",
     "formula": [
-      "Un ajout en % de la stat la plus haute (Attaque ou Puissance) se met sur la base du tir : ni charge ni sweet spot ne le multiplient."
-    ]
-  },
-  {
-    "id": "cdmg",
-    "name": "Dégâts du sort de contrôle",
-    "family": "Sort de contrôle",
-    "base": "15 + 80 % Puissance",
-    "bounds": "",
-    "summary": "Force de la décharge du canon.",
-    "formula": [
-      "Doublés à pleine charge.",
-      "Un ajout en % de la stat la plus haute (Attaque ou Puissance) se met en plus : ni charge ni sweet spot ne le multiplient."
+      "S'ajoute aux autres bonus en %. Aucun objet ne renforce les dégâts d'un seul sort : c'est le rôle de l'arbre."
     ]
   }
 ]

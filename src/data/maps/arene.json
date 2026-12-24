@@ -21,11 +21,11 @@
     },
     {
       "title": "Étage gagné",
-      "text": "La porte s'ouvre, les héros à terre se relèvent à 50 % de leur vie (même sans vie restante) et plus rien ne blesse. Chaque joueur reçoit une poussière de fée qui rend 30 % de sa vie."
+      "text": "La porte s'ouvre, les héros à terre se relèvent à 50 % de leur vie (même sans vie restante) et plus rien ne blesse. Chaque joueur reçoit une poussière de fée qui rend 30 % de sa vie. Aucun bonus n'augmente ce soin."
     },
     {
       "title": "Vies partagées",
-      "text": "4 vies pour le groupe. Un allié peut relever un héros à terre sans en dépenser. Sinon il revient seul au bout de 30 secondes, ou aussitôt par un double appui sur Esquive, pour une vie. Sans vie et tout le groupe à terre : retour à l'étage 1, tout est perdu."
+      "text": "4 vies pour le groupe. Un allié peut relever un héros à terre sans en dépenser. Sinon il revient seul au bout de 30 secondes, ou aussitôt par un double appui sur Esquive, pour une vie. Sans vie et tout le groupe à terre : retour à l'étage 1, tout est perdu. Aucun bonus n'en ajoute."
     },
     {
       "title": "Jauge d'or",
@@ -33,7 +33,7 @@
     },
     {
       "title": "Bonus entre les salles",
-      "text": "Un personnage sort de la porte et propose à chacun trois passifs, puis trois compétences bonus, puis trois objets : on en prend un de chaque. Passer la porte sans choisir tire au hasard."
+      "text": "Un personnage sort de la porte et propose à chacun trois passifs, puis trois compétences bonus, puis trois objets : on en prend un de chaque. Passer la porte sans choisir tire au hasard. Après l'étage 8, Flora propose à la place un compagnon."
     },
     {
       "title": "Marchand",
@@ -53,7 +53,11 @@
     },
     {
       "title": "Fatigue et épuisement",
-      "text": "Les ennemis ont une jauge de fatigue, remplie surtout par les parades et un peu par les coups. Pleine, l'ennemi est épuisé 20 secondes : armure réduite de 80 %, vitesse réduite de 25 %, récupération et recharges plus longues."
+      "text": "Les ennemis ont une jauge de fatigue, remplie surtout par les parades et un peu par les coups. Pleine, l'ennemi est épuisé 20 secondes : armure réduite de 80 %, vitesse réduite de 25 %, récupération et recharges plus longues. Aucun bonus n'allonge l'épuisement."
+    },
+    {
+      "title": "Entraves",
+      "text": "Certaines attaques gênent le héros touché : ralenti, [[state:amorphe|amorphe]], réduit au [[state:silence|silence]], [[state:sensible|sensible]], [[state:malchanceux|malchanceux]] ou [[state:demuni|démuni]]. Parer ou esquiver le coup les évite. Une même entrave ne se cumule pas. En cours d'ajout."
     },
     {
       "title": "Armure",
@@ -91,54 +95,39 @@
     },
     {
       "label": "Décors",
-      "value": "Caverne, terres arides, neige, marécage, forêt, salles de pierre et étoile volcanique"
+      "value": "Caverne, montagne, neige, marécage, forêt, canyon, rues de Koka, bord de mer, tombeau, mairie, terres arides, salle des arcanes, volcan, temple, salle de verre et étoile volcanique"
     }
   ],
   "npcs": [
     {
       "id": "godo",
       "name": "Godo",
-      "role": "Accueille le groupe sur le palier ; peut aussi remettre les bonus."
+      "role": "Accueille le groupe au départ, avant l'étage 1."
     },
     {
       "id": "kristof",
       "name": "Kristof",
-      "role": "Présent sur certains paliers ; peut remettre les bonus."
-    },
-    {
-      "id": "vargas",
-      "name": "Vargas",
-      "role": "Présent sur certains paliers ; peut remettre les bonus."
-    },
-    {
-      "id": "jordius",
-      "name": "Jordius",
-      "role": "Présent sur certains paliers ; peut remettre les bonus."
+      "role": "Après l'étage 1 ; remet les bonus."
     },
     {
       "id": "rafuke",
       "name": "Rafuké",
-      "role": "Présent sur un palier ; peut remettre les bonus."
+      "role": "Le soigneur de la taverne de Koka, après l'étage 5, une partie sur deux."
     },
     {
-      "id": "marin",
-      "name": "Le marin",
-      "role": "Présent sur un palier ; peut remettre les bonus."
+      "id": "habitants",
+      "name": "Les habitants de Koka",
+      "role": "Voyageur, moine, bourgmestre, enfants des rues… Sur la plupart des paliers, l'un des deux personnages prévus est tiré à chaque partie et remet les bonus."
     },
     {
-      "id": "paysan",
-      "name": "Un paysan",
-      "role": "Présent sur certains paliers ; peut remettre les bonus."
-    },
-    {
-      "id": "fermier",
-      "name": "Un fermier",
-      "role": "Peut remettre les bonus."
+      "id": "flora",
+      "name": "Flora",
+      "role": "Dans une salle magique, après l'étage 8 : elle propose à chaque joueur 2 compagnons, on en garde un."
     },
     {
       "id": "marchand",
       "name": "Le marchand",
-      "role": "Tient boutique avec sa carriole tous les trois étages."
+      "role": "Tient boutique tous les trois étages. D'autres marchands de Koka prennent sa place aux étages 6, 9, 12 et 15."
     }
   ],
   "floorNotes": {

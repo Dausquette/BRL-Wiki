@@ -27,7 +27,8 @@
       "kind": "zone",
       "parry": "unparryable",
       "sources": [
-        "GhoulHealSpells/Vomit"
+        "GhoulHealSpells/Vomit",
+        "GhoulHealSpells/Arena_Vomit"
       ],
       "description": "Elle crache en cloche vers ses alliés blessés (ou vers un héros sinon) ; un disque rouge marque le point de chute. La flaque soigne les ennemis et les ralentit fortement, et blesse et ralentit les héros qui s'y trouvent. Elle a deux charges et garde la dernière pour soigner.",
       "states": [
@@ -51,7 +52,8 @@
       "kind": "zone",
       "parry": "unparryable",
       "sources": [
-        "GhoulHealSpells/Spray"
+        "GhoulHealSpells/Spray",
+        "GhoulHealSpells/Arena_Spray"
       ],
       "description": "Un large cône marqué en rouge, puis un torrent qui balaie devant elle par à-coups successifs. Le premier contact empoisonne et rend vulnérable.",
       "states": [

@@ -703,7 +703,7 @@
         },
         {
           "id": "tree",
-          "name": "Fragments divins",
+          "name": "Fragments de sortilège",
           "summary": "Points de l'arbre de compétences.",
           "guts": "0 au départ, 150 or pièce",
           "status": "draft"
@@ -937,6 +937,11 @@
       "text": "Un effet posé par les objets et l'arbre de compétences. Quatre états différents en même temps déclenchent le [[state:courroux]]."
     },
     {
+      "id": "fragment-de-sortilege",
+      "name": "Fragment de sortilège",
+      "text": "Un point de l'arbre de compétences. Il s'achète en arène, et la bénédiction du Voleur en donne un tous les 2 rangs."
+    },
+    {
       "id": "frenesie-du-fauve",
       "name": "Frénésie du fauve",
       "text": "Le sort ultimate de Guts. Tant qu'elle dure, il est Enragé. Voir ses [[stat:ensbonus|bonus]] et sa [[stat:ult|durée]]."
@@ -975,6 +980,16 @@
       "id": "ruee",
       "name": "Ruée",
       "text": "Une attaque lancée pendant une esquive : légère, lourde, ou tourbillon si on maintient l'attaque légère."
+    },
+    {
+      "id": "sorts-offensifs",
+      "name": "Sorts offensifs",
+      "text": "Le coup lourd, le sort projectile et le sort de contrôle. Un seul objet augmente leurs [[stat:sdmg|dégâts]], les trois à la fois. Les autres changent leur taille, leur nombre de projectiles ou leur préparation, jamais la recharge ni les dégâts d'un seul sort. Leurs charges en plus viennent de l'arbre ou d'une ligne légendaire."
+    },
+    {
+      "id": "aucun-bonus",
+      "name": "Stats sans bonus",
+      "text": "Trois valeurs de l'arène ne montent jamais, ni par un objet, ni par une bénédiction : le soin de la [[stat:dust|poussière de fée]], les [[stat:lives|vies du groupe]] et la [[stat:fatd|durée de l'épuisement]]."
     },
     {
       "id": "sweet-spot",

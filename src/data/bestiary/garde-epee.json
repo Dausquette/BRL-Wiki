@@ -15,7 +15,9 @@
     "Il frappe puis recule face à sa cible, avant de revenir dès que son coup est prêt. Au premier coup qu'il reçoit, il lève son écu."
   ],
   "model": "garde-epee",
-  "states": [],
+  "states": [
+    "malchanceux"
+  ],
   "moves": [
     {
       "id": "coup-d-epee",
@@ -25,8 +27,10 @@
       "sources": [
         "MeleeAttacks/Enemy_GuardSword_Slash"
       ],
-      "description": "Un coup d'épée parable, sans marque au sol. Juste après, il recule de quelques mètres.",
-      "states": []
+      "description": "Un coup d'épée parable, sans marque au sol. Juste après, il recule de quelques mètres. En arène, le coup reçu rend [[state:malchanceux|malchanceux]] pendant 8 s.",
+      "states": [
+        "malchanceux"
+      ]
     },
     {
       "id": "blindage",

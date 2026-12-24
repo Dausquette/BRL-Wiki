@@ -15,7 +15,9 @@
     "Entre deux sorts d'attaque, il lui faut d'abord un combo ou un temps de répit."
   ],
   "model": "moine-oublie",
-  "states": [],
+  "states": [
+    "amorphe"
+  ],
   "moves": [
     {
       "id": "encensoir",
@@ -59,8 +61,10 @@
       "sources": [
         "MobSpells/ForgottenMonk_Waves"
       ],
-      "description": "L'encensoir s'écrase et deux ondes de terre se propagent jusqu'à 16 m ; quatre, plus rapides, quand il est sous 40 % de vie. Une esquive au moment où le front arrive permet de le traverser.",
-      "states": []
+      "description": "L'encensoir s'écrase et deux ondes de terre se propagent jusqu'à 16 m ; quatre, plus rapides, quand il est sous 40 % de vie. Une esquive au moment où le front arrive permet de le traverser. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 25 % plus lentes pendant 4 s.",
+      "states": [
+        "amorphe"
+      ]
     },
     {
       "id": "meditation",
@@ -80,7 +84,8 @@
   ],
   "notes": [
     "Rencontré dans la tour d'arène, où l'épuisement interrompt aussi sa prière.",
-    "Équilibrage de la prière encore à vérifier en jeu."
+    "Équilibrage de la prière encore à vérifier en jeu.",
+    "En arène, son encens fait baisser de 3 % par seconde la [[stat:fat|fatigue]] de ses alliés à moins de 6 m."
   ],
   "related": [
     "mob:apotre-mante",

@@ -15,7 +15,9 @@
     "Les gardes sont paisibles tant qu'on ne les provoque pas. Une fois provoqués, ils poursuivent le héros mais ne s'éloignent jamais beaucoup de leur poste."
   ],
   "model": "garde-lancier",
-  "states": [],
+  "states": [
+    "sensible"
+  ],
   "moves": [
     {
       "id": "estoc",
@@ -25,8 +27,10 @@
       "sources": [
         "MeleeAttacks/Enemy_GuardLance_Thrust"
       ],
-      "description": "Il pousse sa lance à deux mains droit devant lui, loin en avant. La préparation est courte, la récupération longue.",
-      "states": []
+      "description": "Il pousse sa lance à deux mains droit devant lui, loin en avant. La préparation est courte, la récupération longue. En arène, le coup reçu rend [[state:sensible|sensible]] pendant 4 s.",
+      "states": [
+        "sensible"
+      ]
     },
     {
       "id": "motivation",

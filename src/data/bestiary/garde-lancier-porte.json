@@ -29,7 +29,7 @@
       "sources": [
         "MeleeAttacks/Enemy_GuardLanceGate_Thrust"
       ],
-      "description": "Le même estoc à deux mains que le lancier, plus rapide, plus puissant et sur une bande plus longue et plus large. En arène, le coup reçu rend [[state:demuni|démuni]] pendant 3 s, et rend [[state:amorphe|amorphe]] : attaques 25 % plus lentes pendant 3 s.",
+      "description": "Le même estoc à deux mains que le lancier, plus rapide, plus puissant et sur une bande plus longue et plus large. En arène, le coup reçu inflige [[state:demuni|Détresse]] pendant 3 s, et rend [[state:amorphe|amorphe]] : attaques 25 % plus lentes pendant 3 s.",
       "states": [
         "demuni",
         "amorphe"

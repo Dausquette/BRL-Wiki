@@ -49,7 +49,7 @@
       "sources": [
         "MeleeAttacks/Enemy_Ghoul_Tongue"
       ],
-      "description": "Après deux séries de griffes, elle monte, rejette la tête en arrière et convulse, puis projette sa langue très loin en ligne droite. Une ligne de mire grise qui clignote l'annonce. Une parade l'étourdit. En arène, le coup reçu rend [[state:sensible|sensible]] pendant 3 s.",
+      "description": "Après deux séries de griffes, elle monte, rejette la tête en arrière et convulse, puis projette sa langue très loin en ligne droite. Une ligne de mire grise qui clignote l'annonce. Une parade l'étourdit. En arène, le coup reçu inflige [[state:sensible|Brèche]] pendant 5 s.",
       "states": [
         "sensible"
       ]

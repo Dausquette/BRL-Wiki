@@ -27,7 +27,7 @@
       "sources": [
         "RangedAttacks/Enemy_Shooter_Shot"
       ],
-      "description": "Une ligne de mire au sol suit sa cible puis se fige juste avant le tir. La flèche accélère en vol et retombe au bout de sa course. En arène, le coup reçu rend [[state:sensible|sensible]] pendant 2 s.",
+      "description": "Une ligne de mire au sol suit sa cible puis se fige juste avant le tir. La flèche accélère en vol et retombe au bout de sa course. En arène, le coup reçu inflige [[state:sensible|Brèche]] pendant 2 s.",
       "states": [
         "sensible"
       ]

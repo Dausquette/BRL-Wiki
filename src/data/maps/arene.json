@@ -57,7 +57,7 @@
     },
     {
       "title": "Entraves",
-      "text": "Certaines attaques gênent le héros touché : ralenti, étourdi, [[state:amorphe|amorphe]], [[state:eblouissement|aveuglé]], réduit au [[state:silence|silence]], [[state:sensible|sensible]], [[state:malchanceux|malchanceux]] ou [[state:demuni|démuni]]. Parer ou esquiver le coup les évite. Plus l'ennemi est fort, plus elles durent. Une même entrave ne se cumule pas. En cours d'ajout."
+      "text": "Certaines attaques gênent le héros touché : ralenti, étourdi, [[state:amorphe|amorphe]], [[state:eblouissement|aveuglé]], réduit au [[state:silence|silence]], ou frappé de [[state:sensible|Brèche]], d'[[state:malchanceux|Infortune]] ou de [[state:demuni|Détresse]]. Parer ou esquiver le coup les évite. Plus l'ennemi est fort, plus elles durent. Une même entrave ne se cumule pas."
     },
     {
       "title": "Armure",

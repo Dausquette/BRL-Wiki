@@ -19,7 +19,8 @@
     "ralentissement",
     "empoisonnement",
     "vulnerable",
-    "amorphe"
+    "amorphe",
+    "demuni"
   ],
   "moves": [
     {
@@ -31,10 +32,11 @@
         "GhoulHealSpells/Vomit",
         "GhoulHealSpells/Arena_Vomit"
       ],
-      "description": "Elle crache en cloche vers ses alliés blessés (ou vers un héros sinon) ; un disque rouge marque le point de chute. La flaque soigne les ennemis et les ralentit fortement, et blesse et ralentit les héros qui s'y trouvent. Elle a deux charges et garde la dernière pour soigner. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 20 % plus lentes pendant 3 s.",
+      "description": "Elle crache en cloche vers ses alliés blessés (ou vers un héros sinon) ; un disque rouge marque le point de chute. La flaque soigne les ennemis et les ralentit fortement, et blesse et ralentit les héros qui s'y trouvent. Elle a deux charges et garde la dernière pour soigner. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 20 % plus lentes pendant 4 s, et inflige [[state:demuni|Détresse]] pendant 4 s.",
       "states": [
         "ralentissement",
-        "amorphe"
+        "amorphe",
+        "demuni"
       ]
     },
     {

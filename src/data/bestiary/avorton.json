@@ -41,7 +41,7 @@
       "sources": [
         "AvortonSpells/Zone"
       ],
-      "description": "Un disque rouge apparaît devant elle, puis un sceau violet glisse au sol à la poursuite de sa cible et la blesse tant qu'elle reste dedans. L'avorton reste figé tant qu'elle le guide. En arène, sa zone rend [[state:demuni|démuni]] tant que vous y restez.",
+      "description": "Un disque rouge apparaît devant elle, puis un sceau violet glisse au sol à la poursuite de sa cible et la blesse tant qu'elle reste dedans. L'avorton reste figé tant qu'elle le guide. En arène, sa zone inflige [[state:demuni|Détresse]] tant que vous y restez.",
       "states": [
         "demuni"
       ]

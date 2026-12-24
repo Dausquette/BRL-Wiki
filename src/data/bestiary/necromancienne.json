@@ -80,7 +80,7 @@
       "sources": [
         "NecromancerSpells/Laser"
       ],
-      "description": "Son sceptre s'envole et un rayon très long balaie un large arc, de sa gauche à sa droite. Une ligne rouge montre d'où il part. En arène, le coup reçu rend [[state:malchanceux|malchanceux]] pendant 12 s.",
+      "description": "Son sceptre s'envole et un rayon très long balaie un large arc, de sa gauche à sa droite. Une ligne rouge montre d'où il part. En arène, le coup reçu inflige [[state:malchanceux|Infortune]] pendant 12 s.",
       "states": [
         "malchanceux"
       ],

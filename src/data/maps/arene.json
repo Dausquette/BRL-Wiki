@@ -21,7 +21,7 @@
     },
     {
       "title": "Étage gagné",
-      "text": "La porte s'ouvre, les héros à terre se relèvent à 50 % de leur vie (même sans vie restante) et plus rien ne blesse. Chaque joueur reçoit une poussière de fée qui rend 30 % de sa vie. Aucun bonus n'augmente ce soin."
+      "text": "La porte s'ouvre, les héros à terre se relèvent à 50 % de leur vie (même sans vie restante) et plus rien ne blesse. Chaque joueur reçoit une poussière de fée qui rend 30 % de sa vie. L'[[stat:heal|efficacité des soins]] augmente ce soin."
     },
     {
       "title": "Vies partagées",

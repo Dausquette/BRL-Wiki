@@ -74,6 +74,7 @@ function Blessings({ focus }: { focus?: string }) {
             <span className="sigil">{b.image ? <img src={`./${b.image}`} alt="" /> : <Icon name={`bless-${b.id}`} size={60} />}</span>
             <h2>{b.name}</h2>
             <p className="kind">{b.group} <StatusTag status={b.status} /></p>
+            {b.summary && <p>{b.summary}</p>}
             {b.lines.length ? <dl className="ledger">{b.lines.map(l => { const bad = l.label.startsWith('Durée des états subis') || l.label.startsWith('Prix') || l.label.startsWith('Préparation') || l.label.startsWith('Recharge') || l.label.startsWith('Dégâts reçus') ? l.perRank > 0 : l.perRank < 0; return <div key={l.label}><dt>{l.stat ? <EntryLink to={`stat:${l.stat}`}>{l.label}</EntryLink> : l.label}</dt><dd className={bad ? 'neg' : undefined}>{bonus(l, Math.min(rank, b.maxRank))}</dd></div>; })}</dl> : <p className="aside">Contenu à définir.</p>}
           </article>
         ))}

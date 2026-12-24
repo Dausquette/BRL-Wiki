@@ -15,7 +15,7 @@
       {
         "stat": "critd",
         "label": "Dégâts critiques",
-        "perRank": 0.065,
+        "perRank": 0.07,
         "unit": "×"
       },
       {
@@ -36,7 +36,7 @@
       {
         "stat": "att",
         "label": "Attaque",
-        "perRank": 6.5,
+        "perRank": 5,
         "unit": ""
       },
       {
@@ -69,7 +69,7 @@
       {
         "stat": "cdr",
         "label": "CDR",
-        "perRank": 3,
+        "perRank": 2.5,
         "unit": "%"
       },
       {
@@ -140,7 +140,7 @@
       },
       {
         "stat": "bufd",
-        "label": "Durée des buffs",
+        "label": "Durée des buffs (sauf boucliers)",
         "perRank": 5,
         "unit": "%"
       }
@@ -210,7 +210,7 @@
       {
         "stat": "elite",
         "label": "Dégâts contre élites, apôtres, boss",
-        "perRank": 6,
+        "perRank": 5,
         "unit": "%"
       },
       {
@@ -223,12 +223,6 @@
         "stat": "dr",
         "label": "Dégâts reçus des apôtres (hors armure)",
         "perRank": -2,
-        "unit": "%"
-      },
-      {
-        "stat": "ten",
-        "label": "Ténacité",
-        "perRank": 3,
         "unit": "%"
       }
     ]
@@ -252,6 +246,7 @@
         "perRank": -10,
         "unit": "%"
       }
-    ]
+    ],
+    "summary": "À chaque rang, au hasard : 6 stats de bénédiction montent de 2 rangs et 3 autres baissent d'un rang."
   }
 ]

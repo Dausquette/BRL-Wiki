@@ -210,7 +210,8 @@
           "serpico": "30 % de la vie max",
           "bounds": "",
           "formula": [
-            "Une poussière par joueur après chaque étage gagné, à ramasser avant de partir."
+            "Une poussière par joueur après chaque étage gagné, à ramasser avant de partir.",
+            "L'[[stat:heal|efficacité des soins]] l'augmente, comme tous les soins."
           ]
         }
       ],
@@ -678,7 +679,8 @@
           "name": "Prix des objets",
           "summary": "Prix chez le marchand, tous les 3 étages.",
           "guts": "Commun : 250 à 350 or",
-          "status": "draft"
+          "status": "draft",
+          "bounds": "Réductions : 35 % au plus"
         },
         {
           "id": "luck",
@@ -989,7 +991,7 @@
     {
       "id": "aucun-bonus",
       "name": "Stats sans bonus",
-      "text": "Trois valeurs de l'arène ne montent jamais, ni par un objet, ni par une bénédiction : le soin de la [[stat:dust|poussière de fée]], les [[stat:lives|vies du groupe]] et la [[stat:fatd|durée de l'épuisement]]."
+      "text": "Trois valeurs de l'arène n'ont aucun bonus à elles, ni par un objet, ni par une bénédiction : le soin de la [[stat:dust|poussière de fée]], les [[stat:lives|vies du groupe]] et la [[stat:fatd|durée de l'épuisement]]. L'[[stat:heal|efficacité des soins]] compte quand même pour la poussière, comme pour tous les soins."
     },
     {
       "id": "sweet-spot",

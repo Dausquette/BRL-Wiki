@@ -73,7 +73,7 @@
     "summary": "Multiplicateur d'un coup critique.",
     "formula": [
       "Appliqué en dernier, juste avant l'armure.",
-      "Avec l'Assassin : 1,5 + 0,065 × rang, soit ×2,02 au rang 8."
+      "Avec l'Assassin : 1,5 + 0,07 × rang, soit ×2,06 au rang 8."
     ]
   },
   {
@@ -219,9 +219,9 @@
     "family": "Vie et défense",
     "base": "×1",
     "bounds": "à fixer",
-    "summary": "Renforce les soins reçus, sauf la poussière de fée.",
+    "summary": "Renforce tous les soins reçus, en combat ou non.",
     "formula": [
-      "Soin × (1 + bonus). Le Démon la baisse de 10 % par rang."
+      "Soin × (1 + bonus). Elle compte pour la poudre et la poussière d'elfe, la poussière de fée, la parade parfaite et les soins des objets. L'Elfe la monte de 6 % par rang, le Démon la baisse de 10 %."
     ]
   },
   {
@@ -265,7 +265,7 @@
     "bounds": "0 à 100 %",
     "summary": "Poussière gagnée à chaque étage.",
     "formula": [
-      "Propre au mode arène. Aucun bonus n'y touche, pas même l'efficacité des soins."
+      "Propre au mode arène. Aucun bonus ne change ces 30 %, mais l'efficacité des soins compte, comme pour tous les soins."
     ]
   },
   {
@@ -288,7 +288,7 @@
     "summary": "Raccourcit la recharge des sorts, sauf les charges de projectiles.",
     "formula": [
       "Recharge = recharge de base × (1 − CDR), en dernier.",
-      "Sorcier rang 8 : 24 %. Le jeu de base garde son plafond de 25 %.",
+      "Sorcier rang 8 : 20 %. Le jeu de base garde son plafond de 25 %.",
       "Elle joue sur tous les sorts, esquive et ultime compris, même au-delà de 40 %."
     ]
   },
@@ -632,10 +632,11 @@
     "name": "Prix des objets",
     "family": "Or et tirage",
     "base": "Commun : 250 à 350 or",
-    "bounds": "",
+    "bounds": "réductions : 35 % au plus",
     "summary": "Achat, revente.",
     "formula": [
       "Rare = Commun × 1,75, arrondi à la dizaine. Épique = Commun × 3. Le Légendaire n'est jamais en vente.",
+      "Réductions : Voleur au rang 8, 25 % ; Objet de prix Légendaire, 10 %. Ensemble, pile le plafond.",
       "Revente : 70 % du prix payé chez le marchand, 40 % au PNJ."
     ]
   },

@@ -680,10 +680,10 @@
       {
         "stat": "price",
         "values": [
-          "−4 %",
+          "−3 %",
+          "−5 %",
           "−7 %",
-          "−11 %",
-          "−15 %"
+          "−10 %"
         ]
       },
       {
@@ -1502,7 +1502,7 @@
     "family": "Défense",
     "status": "wip",
     "effect": "Donne de l'armure et de la vitesse de déplacement.",
-    "legendary": "Une esquive te donne pendant 3 s un bouclier égal à 1,5 fois ton armure totale. Recharge 10 s ; il ne se cumule pas et une autre esquive ne le prolonge pas.",
+    "legendary": "Une esquive te donne pendant 3 s un bouclier égal à ton armure totale. Recharge 10 s ; il ne se cumule pas et une autre esquive ne le prolonge pas.",
     "price": "300",
     "stats": [
       "armor",

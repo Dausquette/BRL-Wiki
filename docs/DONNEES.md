@@ -9,7 +9,7 @@ Tout le contenu est dans `src/data/`. Aucun texte de jeu n'est écrit dans le co
 | `maps/<id>.json` | une carte : croquis, points d'intérêt, étages |
 | `skilltrees/<héros>.json` | l'arbre d'un héros |
 | `items.json`, `blessings.json` | objets, bénédictions |
-| `companions.json` | compagnons : règles, niveaux, une entrée par compagnon |
+| `companions.json` | compagnons : règles, niveaux, une entrée par compagnon. Avec `actions` (niveau, genre, nom, description, chiffres, précisions), le compagnon a sa fiche complète : `model` ou `models` (ou `image`), `health` (vie par niveau), `facts`, `look`, `tips` |
 | `heroes/a-venir.json` | héros annoncés : kit décidé, synergies, compagnon |
 | `states.json`, `stats.json` | états ; stats citées par les objets et l'arbre |
 | `data.json` | l'onglet Data : stats actives en jeu, calcul des dégâts, temps de combat, glossaire |

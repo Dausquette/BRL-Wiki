@@ -73,7 +73,7 @@ for (const [f, m] of maps) for (const p of m.pois ?? []) {
   if (!(p.x >= 0 && p.x <= 100 && p.y >= 0 && p.y <= 100)) errors.push(`${f} : ${p.id} hors du croquis (x et y entre 0 et 100)`);
 }
 for (const i of items) { i.states?.forEach(x => ref(`items.json ${i.id}`, 'state', x)); i.stats?.forEach(x => ref(`items.json ${i.id}`, 'stat', x)); model(`items.json ${i.id}`, i.model); image('items.json', i.image); }
-for (const c of companions.companions) c.stats.forEach(s => ref('companions.json', 'stat', s));
+for (const c of companions.companions) { c.stats.forEach(s => ref('companions.json', 'stat', s)); [c.model, ...(c.models ?? []).map(m => m.id)].forEach(m => model('companions.json', m)); image('companions.json', c.image); }
 upcoming.forEach(h => h.companion && ref('heroes/a-venir.json', 'companion', h.companion));
 for (const b of blessings) { b.lines.forEach(l => l.stat && ref(`blessings.json ${b.id}`, 'stat', l.stat)); image('blessings.json', b.image); }
 for (const [f, nodes] of trees) { const hero = f.split('/')[1].replace('.json', ''); for (const n of nodes) { ref(f, 'spell', `${hero}.${n.spell}`); n.paths.forEach(p => p.state && ref(f, 'state', p.state)); n.stats.forEach(s => ref(f, 'stat', s)); } }

@@ -56,6 +56,12 @@
  "garde-lancier": {
   "size": 808736
  },
+ "golem-de-terre-niveau-1": {
+  "size": 528872
+ },
+ "golem-de-terre": {
+  "size": 668368
+ },
  "goule-soigneuse": {
   "size": 629928
  },

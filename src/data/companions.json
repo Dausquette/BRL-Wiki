@@ -12,44 +12,50 @@
     },
     {
       "title": "Ce qu'il apporte",
-      "text": "Chaque compagnon a un passif bien à lui et augmente 2 stats. Au niveau 4, il pose aussi un état. Il doit aider sans devenir trop fort."
+      "text": "Son attaque légère pose un état bien à lui dès le niveau 1. Il a aussi deux sorts, l'un pour attaquer, l'autre utilitaire, et deux passifs. Il doit aider sans devenir trop fort."
     },
     {
       "title": "Le faire grandir",
       "text": "Il a 5 niveaux. On le monte avec la [[item:sucrerie-elfique|sucrerie elfique]] en Aventure et le [[item:c-panier|panier garni du compagnon]] en Arène."
+    },
+    {
+      "title": "Au combat",
+      "text": "Il vise le dernier ennemi que son maître a frappé, sinon le plus proche. Il ne subit aucune entrave et réapparaît près de son maître à chaque changement de salle, ou dès qu'il s'en éloigne de plus de 25 m."
+    },
+    {
+      "title": "À terre",
+      "text": "Personne ne peut le relever : il revient avec toute sa vie après 60 s de combat. Hors combat, ce temps et ses recharges ne passent pas."
     }
   ],
   "levels": [
     {
       "level": 1,
-      "power": 20,
+      "gain": "Attaque légère et état",
       "cost": 0
     },
     {
       "level": 2,
-      "power": 40,
+      "gain": "État renforcé",
       "cost": 1
     },
     {
       "level": 3,
-      "power": 60,
+      "gain": "Premier sort",
       "cost": 2
     },
     {
       "level": 4,
-      "power": 80,
+      "gain": "Passif qui protège ou aide son maître et ses alliés",
       "cost": 3
     },
     {
       "level": 5,
-      "power": 100,
+      "gain": "Second sort",
       "cost": 4
     }
   ],
-  "levelsNote": "Puissance en part de son maximum. Ces valeurs sont à confirmer : elles seront revues si le compagnon devient trop fort.",
-  "notes": [
-    "Aucun objet, sort ou état ne devient plus fort selon le niveau du compagnon."
-  ],
+  "levelsNote": "Chaque niveau donne aussi de la vie. Le nombre de friandises par niveau est à confirmer.",
+  "notes": [],
   "planned": 5,
   "companions": [
     {
@@ -111,14 +117,220 @@
       "id": "golem",
       "name": "Golem de terre",
       "kind": "Golem",
-      "status": "draft",
+      "status": "wip",
       "icon": "bouclier",
       "description": [
-        "Le golem de Flora. Son rôle exact reste à définir."
+        "Façonné par Flora dans la terre et les racines, ce petit golem de 1,25 m combat à côté de son maître. Il empoisonne, renverse les groupes, puis dresse un arbre astral que son maître abat sur l'ennemi. C'est le compagnon qui a le plus de vie."
       ],
       "passive": "",
       "stats": [],
-      "state": "empoisonnement"
+      "state": "empoisonnement",
+      "model": "golem-de-terre",
+      "models": [
+        {
+          "id": "golem-de-terre",
+          "label": "Niveau 5"
+        },
+        {
+          "id": "golem-de-terre-niveau-1",
+          "label": "Niveau 1"
+        }
+      ],
+      "health": [
+        130,
+        160,
+        190,
+        220,
+        250
+      ],
+      "facts": [
+        {
+          "label": "Vitesse",
+          "value": "380 cm/s"
+        },
+        {
+          "label": "Entraves",
+          "value": "Aucune"
+        }
+      ],
+      "actions": [
+        {
+          "id": "marteau",
+          "level": 1,
+          "kind": "Attaque légère",
+          "name": "Marteau de terre",
+          "icon": "kind-melee",
+          "description": "Sa main devient une tête de marteau, qu'il abat par-dessus sur un seul ennemi.",
+          "figures": [
+            {
+              "label": "Dégâts",
+              "value": "12 + 10 % Attaque + 20 % Puissance"
+            },
+            {
+              "label": "Portée",
+              "value": "2 m"
+            },
+            {
+              "label": "Temps jusqu'à l'impact",
+              "value": "46 images (0,77 s)"
+            },
+            {
+              "label": "Recharge",
+              "value": "4,5 s"
+            }
+          ],
+          "details": []
+        },
+        {
+          "id": "empoisonnement",
+          "level": 1,
+          "kind": "État",
+          "name": "Empoisonnement",
+          "icon": "empoisonnement",
+          "description": "Son marteau pose l'[[state:empoisonnement|Empoisonnement]] une fois toutes les 40 s.",
+          "figures": [
+            {
+              "label": "Dégâts par seconde",
+              "value": "2 + 10 % Puissance"
+            },
+            {
+              "label": "Durée",
+              "value": "8 s"
+            },
+            {
+              "label": "Recharge",
+              "value": "40 s"
+            }
+          ],
+          "details": [
+            "Tant qu'il est empoisonné, l'ennemi met 1 s de plus (60 images) à se remettre après chacune de ses attaques."
+          ]
+        },
+        {
+          "id": "terre-nourriciere",
+          "level": 2,
+          "kind": "Passif",
+          "name": "Terre nourricière",
+          "icon": "sort-soutien",
+          "description": "L'Empoisonnement posé par le Golem ou par son maître dure plus longtemps et fait plus mal.",
+          "figures": [
+            {
+              "label": "Durée",
+              "value": "+2 s"
+            },
+            {
+              "label": "Dégâts du poison",
+              "value": "+50 %"
+            }
+          ],
+          "details": [
+            "Seuls les dégâts du poison augmentent."
+          ]
+        },
+        {
+          "id": "onde",
+          "level": 3,
+          "kind": "Sort d'attaque",
+          "name": "Onde de terre",
+          "icon": "kind-zone",
+          "description": "Il saute et frappe le sol des deux masses : une onde file droit devant et la terre jaillit sur son passage.",
+          "figures": [
+            {
+              "label": "Dégâts",
+              "value": "25 + 100 % Puissance"
+            },
+            {
+              "label": "Zone",
+              "value": "20 m sur 4 m"
+            },
+            {
+              "label": "Vitesse",
+              "value": "1 400 cm/s"
+            },
+            {
+              "label": "Temps jusqu'à l'impact",
+              "value": "42 images (0,7 s)"
+            },
+            {
+              "label": "Recharge",
+              "value": "37 s"
+            }
+          ],
+          "details": [
+            "Ennemis des tiers 1 à 4 : attaque interrompue, recul de 2 m, soulevés à 1 m du sol et [[state:etourdissement|étourdis]] 2 s (120 images).",
+            "Un boss ne prend que les dégâts.",
+            "Un mur arrête l'onde. Il la lance sur une cible à 15 m au plus."
+          ]
+        },
+        {
+          "id": "garde-de-flora",
+          "level": 4,
+          "kind": "Passif",
+          "name": "Garde de Flora",
+          "icon": "bouclier",
+          "description": "Tant qu'il est debout, les apôtres et les boss font moins mal à son maître et aux alliés de son maître.",
+          "figures": [
+            {
+              "label": "Dégâts reçus, maître",
+              "value": "−15 %"
+            },
+            {
+              "label": "Dégâts reçus, alliés",
+              "value": "−5 %"
+            }
+          ],
+          "details": [
+            "Deux Golems ne s'additionnent pas."
+          ]
+        },
+        {
+          "id": "arbre",
+          "level": 5,
+          "kind": "Sort utilitaire",
+          "name": "Arbre astral",
+          "icon": "astral",
+          "description": "Il lève les bras et un arbre de lumière sort de terre. Son maître le frappe trois fois : l'arbre est coupé et tombe sur l'ennemi.",
+          "figures": [
+            {
+              "label": "Dégâts",
+              "value": "88 + 100 % Attaque + 200 % Puissance"
+            },
+            {
+              "label": "Préparation",
+              "value": "300 images (5 s)"
+            },
+            {
+              "label": "Chute",
+              "value": "76 images (1,27 s)"
+            },
+            {
+              "label": "Onde de la chute",
+              "value": "10 m de rayon"
+            },
+            {
+              "label": "Bouclier",
+              "value": "10 % de la vie max, 8 s"
+            },
+            {
+              "label": "Recharge",
+              "value": "120 s"
+            }
+          ],
+          "details": [
+            "Seul son maître peut frapper l'arbre. Comptent les coups légers et les sorts différents, jamais les dégâts sur la durée.",
+            "Les dégâts touchent le long du tronc (6 m sur 4 m) et dans l'onde autour de sa couronne.",
+            "Les héros et les compagnons pris dans cette zone reçoivent le bouclier.",
+            "Sans ses trois coups, l'arbre disparaît au bout de 15 s."
+          ]
+        }
+      ],
+      "tips": [
+        "Garder un coup léger et deux sorts différents pour abattre l'arbre dès qu'il est sorti.",
+        "Rester près de l'arbre à sa chute : le bouclier vaut aussi pour son maître.",
+        "Frapper en premier l'ennemi à empoisonner : le Golem suit la cible de son maître.",
+        "La Puissance du maître renforce son poison, son onde et son arbre."
+      ],
+      "look": "Terre sèche et claire, parcourue de runes vertes. Il se couvre de feuillage et de runes à chaque niveau, jusqu'à la spirale du dos et la couronne de fougères du niveau 5."
     }
   ]
 }

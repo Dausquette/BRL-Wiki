@@ -27,11 +27,17 @@ export interface UpcomingHero {
   id: string; name: string; era: string; role: string; signature: string; kitTitle?: string; kit: { title: string; text: string }[];
   synergies: { name: string; text: string }[]; companion?: string; predisposedStates?: string[];
 }
+/** Une action d'un compagnon : ce que son niveau ouvre, avec ses chiffres. */
+export interface CompanionAction {
+  id: string; level: number; kind: string; name: string; icon: string; description: string; figures: { label: string; value: string }[]; details: string[];
+}
 export interface Companion {
   id: string; name: string; kind: string; status: Status; icon: string; description: string[]; state?: string; passive: string; stats: string[]; notes?: string[];
+  /** Fiche complète : présente dès que son kit est décidé. */
+  model?: string; models?: ModelRef[]; image?: string; health?: number[]; facts?: { label: string; value: string }[]; actions?: CompanionAction[]; tips?: string[]; look?: string;
 }
 export interface CompanionInfo {
-  status: Status; lead: string; rules: { title: string; text: string }[]; levels: { level: number; power: number; cost: number }[]; levelsNote: string;
+  status: Status; lead: string; rules: { title: string; text: string }[]; levels: { level: number; gain: string; cost: number }[]; levelsNote: string;
   notes: string[]; planned: number; companions: Companion[];
 }
 export interface State {

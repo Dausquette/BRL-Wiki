@@ -17,11 +17,17 @@
  "chevreuil": {
   "size": 521796
  },
+ "chien-de-chasse": {
+  "size": 360996
+ },
  "clef-du-donjon": {
   "size": 339744
  },
  "cobra": {
   "size": 500364
+ },
+ "commandant-komodo": {
+  "size": 1549968
  },
  "comte-apotre": {
   "size": 1180484
@@ -42,7 +48,7 @@
   "size": 638724
  },
  "garde-arbaletrier": {
-  "size": 777624
+  "size": 652004
  },
  "garde-epee": {
   "size": 714640
@@ -61,6 +67,9 @@
  },
  "golem-de-terre": {
   "size": 668368
+ },
+ "goule-charognard": {
+  "size": 586764
  },
  "goule-soigneuse": {
   "size": 629928
@@ -109,6 +118,9 @@
  },
  "sir-bayrou": {
   "size": 2381304
+ },
+ "soldat-reptile": {
+  "size": 800988
  },
  "sucrerie-elfique": {
   "size": 29308

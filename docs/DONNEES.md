@@ -61,6 +61,7 @@ Les liens de retour (« Infligé par… ») sont calculés seuls.
   "tips": ["Conseil tiré du comportement réel."],
   "notes": ["À savoir, ou point encore ouvert."],
   "related": ["mob:goule-soigneuse"],
+  "kana": { "text": "クイチギル", "meaning": "Je te déchire !" }, // réplique du jeu, facultative
   "places": ["monde-1.elfes-captifs"]
 }
 ```

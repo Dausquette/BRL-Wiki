@@ -11,12 +11,13 @@
   "family": "Humains",
   "tagline": "Un pauvre hère à la serpe qui cache bien pire.",
   "description": [
-    "Un paysan rongé du marécage, armé d'une serpe. Il n'a qu'un coup, et paraît inoffensif.",
+    "Un paysan rongé du marécage, armé d'une serpe. Il paraît inoffensif, jusqu'à ce qu'il bondisse.",
     "Vaincu, il ne meurt pas : des pattes d'insecte lui percent les flancs et l'[[mob:apotre-mante]] éclate hors de lui."
   ],
   "model": "paysan-goule",
   "states": [
-    "eblouissement"
+    "eblouissement",
+    "amorphe"
   ],
   "moves": [
     {
@@ -33,6 +34,19 @@
       ]
     },
     {
+      "id": "bond",
+      "name": "Bond",
+      "kind": "dash",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_GhoulPeasant_Leap"
+      ],
+      "description": "Un bond de 6 m sur sa proie, avec 8 s de recharge. Une parade l'étourdit. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 20 % plus lentes pendant 3 s.",
+      "states": [
+        "amorphe"
+      ]
+    },
+    {
       "id": "transformation",
       "name": "Métamorphose",
       "kind": "passive",
@@ -42,7 +56,7 @@
     }
   ],
   "tips": [
-    "Parez la serpe pour l'étourdir.",
+    "Parez la serpe ou le bond pour l'étourdir.",
     "Avant de l'achever, soyez prêt pour l'apôtre."
   ],
   "notes": [
@@ -51,5 +65,9 @@
   ],
   "related": [
     "mob:apotre-mante"
-  ]
+  ],
+  "kana": {
+    "text": "ハラヘッタ",
+    "meaning": "J'ai faim…"
+  }
 }

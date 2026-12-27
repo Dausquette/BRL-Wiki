@@ -236,17 +236,6 @@
     ]
   },
   {
-    "id": "bufd",
-    "name": "Durée des buffs",
-    "family": "Vie et défense",
-    "base": "×1",
-    "bounds": "à fixer",
-    "summary": "Allonge les bonus qu'on se donne ou qu'un allié nous donne : bouclier, stat…",
-    "formula": [
-      "Durée × (1 + bonus)."
-    ]
-  },
-  {
     "id": "iframe",
     "name": "Invulnérabilité après un coup reçu",
     "family": "Vie et défense",
@@ -254,7 +243,8 @@
     "bounds": "0 à 60 images",
     "summary": "Court répit après un coup encaissé.",
     "formula": [
-      "Ne joue pas contre un ennemi ordinaire."
+      "Ne joue pas contre un ennemi ordinaire.",
+      "Jamais sur un objet ni une bénédiction. Réservée aux sorts : un sort de Schierke, peut-être un compagnon."
     ]
   },
   {
@@ -296,11 +286,13 @@
     "id": "ssw",
     "name": "Fenêtre du sweet spot",
     "family": "Sweet spot",
-    "base": "5 images",
-    "bounds": "3 à 7 images",
+    "base": "8 images (0,13 s)",
+    "bounds": "3 à 8 images",
     "summary": "Durée de la zone verte des jauges.",
     "formula": [
-      "Temps fixe, jamais changé par la cadence. +3 images demande de monter la borne à 8."
+      "Temps fixe, jamais changé par la cadence.",
+      "Aucun objet ni bénédiction ne l'augmente.",
+      "La même pour tous les héros, à 2 images près."
     ]
   },
   {
@@ -308,21 +300,11 @@
     "name": "Multiplicateur du sweet spot",
     "family": "Sweet spot",
     "base": "×1,5",
-    "bounds": "×1,25 à ×3",
+    "bounds": "×2,5 au plus dans la tour",
     "summary": "Bonus d'un coup relâché dans le vert.",
     "formula": [
-      "Multiplie la part de stat du coup, pas sa base. Vaut pour le coup lourd, le canon, le 4e coup léger et le tourbillon. L'arbalète n'en a pas."
-    ]
-  },
-  {
-    "id": "rst",
-    "name": "Coup de rage",
-    "family": "Passif",
-    "base": "×1,5 à ×2,5, 3 charges, 10 s",
-    "bounds": "jusqu'à ×3,5",
-    "summary": "Coups renforcés par la rage.",
-    "formula": [
-      "Multiplicateur final, selon la jauge vidée."
+      "Multiplie la part de stat du coup, pas sa base. Vaut pour le coup lourd, le canon, le 4e coup léger et le tourbillon. L'arbalète n'en a pas.",
+      "Il faut les quatre bonus réunis : Pierre runique de Godo, Masque de Femto, objet du sweet spot et Vengeur. Le jeu de base garde ×3."
     ]
   },
   {
@@ -410,7 +392,7 @@
     "name": "Charges du sort projectile",
     "family": "Sort projectile",
     "base": "3 carreaux",
-    "bounds": "3 à 10",
+    "bounds": "sans limite ; 11 atteints au plus",
     "summary": "Nombre de tirs en réserve.",
     "formula": [
       "Chaque carreau revient en 45 s, sur son propre minuteur."
@@ -464,11 +446,13 @@
     "id": "pw",
     "name": "Fenêtre de parade",
     "family": "Sort de parade",
-    "base": "6 images avant, 7 après",
+    "base": "7 images avant, 8 après (0,25 s)",
     "bounds": "0 à 15 images",
     "summary": "Temps où la parade réussit.",
     "formula": [
-      "Parade parfaite (arène) : 5 images."
+      "Parade parfaite (arène) : 5 images.",
+      "Aucun objet ni bénédiction ne l'augmente.",
+      "La même pour tous les héros, à 2 images près."
     ]
   },
   {
@@ -527,11 +511,12 @@
     "id": "dch",
     "name": "Charges d'esquive",
     "family": "Sort d'esquive",
-    "base": "2 en arène",
+    "base": "1 en arène",
     "bounds": "1 à 5",
     "summary": "Esquives en réserve.",
     "formula": [
-      "Une parade réussie en rend une."
+      "Une parade réussie en rend une.",
+      "La seconde s'obtient dans l'arbre de compétences."
     ]
   },
   {
@@ -587,7 +572,7 @@
     "family": "Sort ultimate",
     "base": "20 s, recharge 90 s",
     "bounds": "",
-    "summary": "Ultime de Guts, mécanique à refondre. Seul sort débloqué à un niveau.",
+    "summary": "Ultime de Guts, à refaire. Il se prend à partir du niveau 5.",
     "formula": [
       "+50 % d'Attaque et de Puissance, ×1,2 en déplacement, ×1,25 en cadence."
     ]
@@ -598,7 +583,7 @@
     "family": "Fatigue des ennemis",
     "base": "1 à 10 % par coup, 40 % par parade",
     "bounds": "",
-    "summary": "Remplit la jauge d'épuisement.",
+    "summary": "Remplit la jauge d'épuisement. Aucune fatigue pendant les 10 s qui suivent un épuisement.",
     "formula": [
       "Selon les dégâts du coup, 10 % atteint à 25 dégâts."
     ]
@@ -607,24 +592,27 @@
     "id": "fatd",
     "name": "Durée de l'épuisement",
     "family": "Fatigue des ennemis",
-    "base": "20 s",
+    "base": "20 s (10 s pour un boss)",
     "bounds": "0 à 60 s",
-    "summary": "Entrave : l'ennemi perd 80 % d'armure. Aucun bonus n'y touche.",
+    "summary": "Entrave : l'ennemi perd une part de son armure, 80 % pour un ennemi ordinaire, 60 % pour un élite, 40 % pour un apôtre ou la nécromancienne. Le baron Serpent, Sir Bayrou et le comte s'épuisent aussi, mais 10 s seulement : 40 % d'armure en moins, vitesse à −30 %, regagnée de 3 % par seconde ; la ténacité et la réduction des effets n'y changent rien. Pour les autres ennemis, la vitesse de déplacement tombe à −60 %, puis revient de 3 % par seconde : elle est pleine à la fin des 20 s. Ensuite, 10 s d'immunité : il ne gagne aucune fatigue. Aucun bonus n'y touche.",
     "formula": [
-      "Un ennemi à 100 d'armure prend environ 1,8 fois plus de dégâts."
+      "Ennemi ordinaire à 100 d'armure : il subit 1,76 fois plus de dégâts.",
+      "Élite à 100 d'armure : 1,52 fois plus.",
+      "Apôtre à 50 d'armure : 1,16 fois plus."
     ]
   },
   {
     "id": "gold",
     "name": "Or gagné",
     "family": "Or et tirage",
-    "base": "(50 × vague + part de l'étage) × jauge ; à passer à 80",
+    "base": "(80 × vague + 30 × étage) × jauge",
     "bounds": "",
     "summary": "Or reçu à chaque vague. Bonus et bourse personnels.",
     "formula": [
       "Or de la vague : le même pour tout le groupe, selon la jauge.",
       "Or reçu = or de la vague × (1 + somme de tes bonus d'or). Chacun a sa bourse.",
-      "La jauge part de 100 % et se vide pendant la vague : finir vite paie plus."
+      "La jauge part de 100 % et se vide pendant la vague : finir vite paie plus.",
+      "Une vague finie rapporte au moins un tiers de son or, même jauge vide. Chacun commence avec 250 or."
     ]
   },
   {
@@ -632,12 +620,14 @@
     "name": "Prix des objets",
     "family": "Or et tirage",
     "base": "Commun : 250 à 350 or",
-    "bounds": "réductions : 35 % au plus",
+    "bounds": "réductions : 50 % au plus",
     "summary": "Achat, revente.",
     "formula": [
       "Rare = Commun × 1,75, arrondi à la dizaine. Épique = Commun × 3. Le Légendaire n'est jamais en vente.",
-      "Réductions : Voleur au rang 8, 25 % ; Objet de prix Légendaire, 10 %. Ensemble, pile le plafond.",
-      "Revente : 70 % du prix payé chez le marchand, 40 % au PNJ."
+      "Les réductions ne valent que pour les objets : jamais les consommables, les relances ni Godo.",
+      "Voleur au rang 8 : 25 %. Testament d'Anathème Légendaire : 20 %. Ensemble 45 %, sous le plafond de 50 %.",
+      "Revente : 70 % du prix payé chez le marchand, 40 % au PNJ.",
+      "Objets magnifiques (Uniques, Malins, Mythiques) : de 1 500 à 1 750 or."
     ]
   },
   {
@@ -674,15 +664,16 @@
     "bounds": "pas de plafond",
     "summary": "Relancent les cartes proposées.",
     "formula": [
-      "Un objet refusé ne revient pas pendant les 2 premiers dés. Relancer un coffre magnifique coûte le double."
+      "Un objet refusé ne revient pas pendant les 2 premiers dés. Relancer un coffre magnifique coûte le double.",
+      "Sans dé, une relance coûte 100 or, puis ×1,25 à chaque fois : 100, 125, 156, 195, 244…"
     ]
   },
   {
     "id": "tree",
     "name": "Fragments de sortilège",
     "family": "Or et tirage",
-    "base": "0 au départ, 150 or pièce",
-    "bounds": "84 : 4 voies de 15 et 4 voies de 6",
+    "base": "4 au départ, 150 or pièce",
+    "bounds": "58 pour tout l'arbre, dont 4 donnés",
     "summary": "Points de l'arbre.",
     "formula": [
       "Tous les 6 points : un état prédisposé plus fort, ou 2 Dés du destin, ou 1 charge de bénédiction."
@@ -694,7 +685,7 @@
     "family": "Or et tirage",
     "base": "4",
     "bounds": "0 à 20",
-    "summary": "Vies partagées par l'équipe. Aucun bonus n'y touche.",
+    "summary": "Vies partagées par l'équipe. Aucun bonus n'y touche, sauf l'Intervention du Skull Knight : achetée, ou gratuite avec le Fléau des apôtres Légendaire.",
     "formula": []
   },
   {
@@ -706,6 +697,72 @@
     "summary": "Renforce à la fois le coup lourd, le sort projectile et le sort de contrôle.",
     "formula": [
       "S'ajoute aux autres bonus en %. Aucun objet ne renforce les dégâts d'un seul sort : c'est le rôle de l'arbre."
+    ]
+  },
+  {
+    "id": "ccdr",
+    "name": "CDR du compagnon",
+    "family": "Compagnon",
+    "base": "0 %",
+    "bounds": "60 % au plus",
+    "summary": "Raccourcit la recharge des deux sorts du compagnon et de l'état qu'il pose.",
+    "formula": [
+      "Recharge du compagnon × (1 − CDR du compagnon). Elle est à part de la CDR du héros et de son plafond.",
+      "Elfe au rang 8 : −24 %. Un état toutes les 10 s revient alors toutes les 7,6 s."
+    ]
+  },
+  {
+    "id": "cdmg",
+    "name": "Dégâts du compagnon",
+    "family": "Compagnon",
+    "base": "×1",
+    "bounds": "à fixer",
+    "summary": "Renforce le sort d'attaque du compagnon et l'état qu'il pose.",
+    "formula": [
+      "Dégâts × (1 + bonus), ceux de l'état qu'il pose compris.",
+      "Elfe au rang 8 : +40 %."
+    ]
+  },
+  {
+    "id": "clcd",
+    "name": "Recharge du coup léger du compagnon",
+    "family": "Compagnon",
+    "base": "3,5 s (Golem)",
+    "bounds": "à fixer",
+    "summary": "Le compagnon frappe plus souvent.",
+    "formula": [
+      "À part de la CDR du compagnon, qui raccourcit ses deux sorts et son état."
+    ]
+  },
+  {
+    "id": "cms",
+    "name": "Vitesse du compagnon",
+    "family": "Compagnon",
+    "base": "380 cm/s (Golem)",
+    "bounds": "à fixer",
+    "summary": "Vitesse de déplacement en combat.",
+    "formula": []
+  },
+  {
+    "id": "chp",
+    "name": "PV du compagnon",
+    "family": "Compagnon",
+    "base": "130, puis +30 par niveau (Golem)",
+    "bounds": "à fixer",
+    "summary": "Vie du compagnon.",
+    "formula": [
+      "Golem au niveau 5 : 250 PV."
+    ]
+  },
+  {
+    "id": "cst",
+    "name": "Durée de l'état du compagnon",
+    "family": "Compagnon",
+    "base": "10 s au niveau 2 (Golem)",
+    "bounds": "à fixer",
+    "summary": "Allonge l'état que pose le compagnon.",
+    "formula": [
+      "Le Golem pose son état toutes les 40 s."
     ]
   }
 ]

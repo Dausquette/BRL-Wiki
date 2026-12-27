@@ -54,5 +54,9 @@
   "places": [
     "monde-1.ville-du-comte",
     "monde-1.chateau-du-comte"
-  ]
+  ],
+  "kana": {
+    "text": "キリステロ",
+    "meaning": "Taillez-le en pièces !"
+  }
 }

@@ -6,10 +6,10 @@
   "status": "wip",
   "role": "Duelliste mobile",
   "era": "Post-Éclipse",
-  "tagline": "Une rapière précise, des pas vifs et, bientôt, la force du vent.",
+  "tagline": "Une rapière précise, des pas vifs et la force du vent.",
   "description": [
     "Serpico combat à la rapière, en frappant d'estoc et en se replaçant sans cesse.",
-    "Son kit est provisoire : plusieurs compétences sont encore empruntées à [[hero:guts]] ou restent à concevoir. Un mode à l'épée de vent est prévu."
+    "Son kit avance : le mode vent, son coup lourd et un premier sort sont en jeu. Sa parade et son esquive sont encore empruntées à [[hero:guts]], le reste est à concevoir."
   ],
   "model": "serpico",
   "models": [
@@ -20,7 +20,7 @@
   ],
   "gauge": {
     "name": "Charges de vent",
-    "status": "soon"
+    "status": "wip"
   },
   "predisposedStates": [
     "tornade",
@@ -31,12 +31,16 @@
     {
       "id": "passif",
       "slot": "Passif",
-      "name": "À venir",
+      "name": "Mode vent",
       "icon": "passif",
-      "status": "draft",
+      "status": "wip",
       "sources": [],
-      "description": "Son passif n'est pas encore conçu.",
-      "details": [],
+      "description": "Serpico change d'arme pour l'épée de vent. Ses coups portent alors le vent, et certains dépensent ses charges.",
+      "details": [
+        "Aucune charge au départ, 5 au plus.",
+        "Une parade réussie, ou une esquive qui évite vraiment un coup, en donne une.",
+        "Il court 25 % plus vite en mode vent."
+      ],
       "states": []
     },
     {
@@ -50,12 +54,17 @@
         "MeleeAttacks/Serpico_Light_2",
         "MeleeAttacks/Serpico_Light_3",
         "MeleeAttacks/Serpico_Light_4",
-        "MeleeAttacks/Serpico_DashLight"
+        "MeleeAttacks/Serpico_DashLight",
+        "MeleeAttacks/Serpico_LightWind_1",
+        "MeleeAttacks/Serpico_LightWind_2",
+        "MeleeAttacks/Serpico_LightWind_3",
+        "MeleeAttacks/Serpico_LightWind_4"
       ],
       "description": "Au clic : deux estocs puis une entaille en arc. En maintenant la touche, une fente remplace l'entaille : relâchée dans le vert, sweet spot, avec plus de dégâts et de portée.",
       "details": [
         "Les estocs touchent une bande étroite devant lui : la visée compte.",
-        "Esquive puis attaque légère : Estoc fuyant, une fente, un estoc et un recul. Il est vulnérable pendant le recul."
+        "Esquive puis attaque légère : Estoc fuyant, une fente, un estoc et un recul. Il est vulnérable pendant le recul.",
+        "En mode vent, le combo devient des rafales."
       ],
       "states": [],
       "kana": {
@@ -66,31 +75,48 @@
     {
       "id": "coup-lourd",
       "slot": "Coup lourd",
-      "name": "Coup lourd et Feinte",
+      "name": "Fente parfaite et Lame tranchante",
       "icon": "coup-lourd",
       "status": "wip",
       "sources": [
-        "MeleeAttacks/Guts_Heavy",
+        "MeleeAttacks/Serpico_Heavy",
+        "MeleeAttacks/Serpico_HeavyWind",
         "MeleeAttacks/Serpico_DashHeavy"
       ],
-      "description": "Le coup lourd chargé est encore celui de Guts. Sa ruée lourde lui est propre : Feinte et contre-pied.",
+      "description": "À la rapière, une fente chargée ; relâchée dans le vert, elle rend l'ennemi [[state:vulnerable|vulnérable]]. En mode vent, la Lame tranchante la remplace, pour une charge.",
       "details": [
+        "Recharge de 4 s.",
         "Esquive puis coup lourd : élan vers l'ennemi le plus proche de la visée, temps marqué, passage invulnérable sur son flanc, puis estoc.",
         "Le flanc suit le côté vers lequel vous vous déplacez ; sinon, la droite.",
         "Sans cible, une simple fente droite, sans invulnérabilité."
       ],
-      "states": []
+      "states": [
+        "vulnerable"
+      ],
+      "kana": {
+        "text": "モラッタ",
+        "meaning": "Je t'ai eu !"
+      }
     },
     {
       "id": "sort-projectile",
       "slot": "Sort projectile",
-      "name": "À venir",
+      "name": "Pas de côté et Lame de vent",
       "icon": "sort-projectile",
-      "status": "draft",
-      "sources": [],
-      "description": "Pas encore conçu.",
-      "details": [],
-      "states": []
+      "status": "wip",
+      "sources": [
+        "MeleeAttacks/Serpico_Skill1",
+        "MeleeAttacks/Serpico_Skill1Wind"
+      ],
+      "description": "À la rapière, un pas de côté puis un estoc, qui sert aussi de contre. En mode vent, il envoie une lame de vent.",
+      "details": [
+        "Recharge de 8 s."
+      ],
+      "states": [],
+      "kana": {
+        "text": "スキダ",
+        "meaning": "Ouverture !"
+      }
     },
     {
       "id": "sort-de-controle",
@@ -160,6 +186,10 @@
       "text": "Ses estocs et sa fente frappent en bande étroite : visez l'ennemi, ne balayez pas."
     },
     {
+      "title": "Gagnez le vent",
+      "text": "Parez ou esquivez au bon moment : chaque réussite donne une charge, à dépenser en mode vent."
+    },
+    {
       "title": "Fente au sweet spot",
       "text": "Maintenez la touche et relâchez dans le vert pour le coup le plus fort et le plus long."
     },
@@ -177,7 +207,6 @@
     }
   ],
   "notes": [
-    "Son état spécial sera [[state:tornade]], dont l'effet reste à définir.",
-    "Le mode à l'épée de vent et ses charges de vent ne sont pas encore en jeu."
+    "Son état spécial sera [[state:tornade]], dont l'effet reste à définir."
   ]
 }

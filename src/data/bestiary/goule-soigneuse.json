@@ -17,10 +17,10 @@
   "model": "goule-soigneuse",
   "states": [
     "ralentissement",
-    "empoisonnement",
-    "vulnerable",
     "amorphe",
-    "demuni"
+    "demuni",
+    "empoisonnement",
+    "vulnerable"
   ],
   "moves": [
     {
@@ -59,7 +59,7 @@
         "GhoulHealSpells/Spray",
         "GhoulHealSpells/Arena_Spray"
       ],
-      "description": "Un large cône marqué en rouge, puis un torrent qui balaie devant elle par à-coups successifs. Le premier contact empoisonne et rend vulnérable.",
+      "description": "Un large cône de 9 m marqué en rouge, puis un torrent qui balaie devant elle par à-coups successifs. Le premier contact empoisonne et rend vulnérable.",
       "states": [
         "empoisonnement",
         "vulnerable"
@@ -75,5 +75,9 @@
   "related": [
     "mob:goule-volante"
   ],
-  "places": []
+  "places": [],
+  "kana": {
+    "text": "オエエエ",
+    "meaning": "Beuuurk !"
+  }
 }

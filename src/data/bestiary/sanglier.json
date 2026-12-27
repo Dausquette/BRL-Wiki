@@ -12,7 +12,8 @@
   "tagline": "Les cinq sangliers qui protègent Sir Bayrou tant qu'ils vivent.",
   "description": [
     "[[mob:sir-bayrou]] appelle sa harde de cinq sangliers au début de son combat. Tant qu'il en reste un, il est très difficile à abattre : chaque sanglier mort ouvre une brèche.",
-    "Ils chargent par vagues, puis rôdent autour du cercle en fuyant les héros. Laissés tranquilles loin du centre, ils se couchent et reprennent des forces. La tour d'arène en aligne aussi, seuls."
+    "Ils chargent par vagues, puis rôdent autour du cercle en fuyant les héros. Laissés tranquilles loin du centre, ils se couchent et reprennent des forces. La tour d'arène en aligne aussi, seuls.",
+    "Hors de l'appel, ces cinq-là vivent dans le village de Bayrout, une nappe sur le dos, choyés par ses habitants. On ne peut pas les toucher avant le combat."
   ],
   "model": "sanglier",
   "states": [
@@ -28,7 +29,7 @@
       "sources": [
         "MeleeAttacks/Enemy_Boar_Charge"
       ],
-      "description": "Il recule en suivant sa cible, gratte le sol, puis fonce en ligne droite jusqu'au premier obstacle. La bande au sol clignote en rouge avec des hures, mais la charge se pare : la parade l'étourdit. Non parée, elle étourdit le héros une seconde. La préparation raccourcit à chaque sanglier mort. En arène, le coup reçu ralentit de 30 % pendant 2,5 s.",
+      "description": "Dans la harde, il recule d'abord pour prendre du champ ; seul, il charge d'où il est. Il gratte le sol, puis fonce en ligne droite jusqu'au premier obstacle. La bande au sol clignote en rouge avec des hures, mais la charge se pare : la parade l'étourdit. Non parée, elle étourdit le héros une seconde. La préparation raccourcit à chaque sanglier mort. En arène, le coup reçu ralentit de 30 % pendant 2,5 s.",
       "states": [
         "etourdissement",
         "ralentissement"
@@ -62,5 +63,9 @@
   ],
   "summonedBy": [
     "mob:sir-bayrou"
-  ]
+  ],
+  "kana": {
+    "text": "ブヒイイ",
+    "meaning": "Grouiiik !"
+  }
 }

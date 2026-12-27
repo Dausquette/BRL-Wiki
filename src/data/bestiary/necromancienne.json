@@ -17,9 +17,9 @@
   "model": "necromancienne",
   "states": [
     "silence",
+    "eblouissement",
     "etourdissement",
-    "vulnerable",
-    "malchanceux"
+    "vulnerable"
   ],
   "moves": [
     {
@@ -80,9 +80,9 @@
       "sources": [
         "NecromancerSpells/Laser"
       ],
-      "description": "Son sceptre s'envole et un rayon très long balaie un large arc, de sa gauche à sa droite. Une ligne rouge montre d'où il part. En arène, le coup reçu inflige [[state:malchanceux|Infortune]] pendant 12 s.",
+      "description": "Son sceptre s'envole et un rayon très long balaie un large arc, de sa gauche à sa droite. Une ligne rouge montre d'où il part. En arène, le coup reçu [[state:eblouissement|aveugle]] pendant 0,5 s.",
       "states": [
-        "malchanceux"
+        "eblouissement"
       ],
       "phase": "Sorts"
     },
@@ -94,10 +94,11 @@
       "sources": [
         "NecromancerSpells/Cage"
       ],
-      "description": "Un immense sceau apparaît autour de sa cible, avec un petit cercle sûr. Un mur se resserre vers ce cercle : il étourdit et rend vulnérable ceux qu'il traverse, puis tout le sceau explose. Sortir du grand cercle coûte très cher.",
+      "description": "Un immense sceau apparaît autour de sa cible, avec un petit cercle sûr. Un mur se resserre vers ce cercle : il étourdit et rend vulnérable ceux qu'il traverse, puis tout le sceau explose. Sortir du grand cercle coûte très cher. En arène, la première onde [[state:eblouissement|aveugle]] pendant 0,5 s.",
       "states": [
         "etourdissement",
-        "vulnerable"
+        "vulnerable",
+        "eblouissement"
       ],
       "phase": "Sorts"
     },
@@ -164,5 +165,9 @@
     "mob:fantome",
     "mob:goule-soigneuse"
   ],
-  "places": []
+  "places": [],
+  "kana": {
+    "text": "シネエエ",
+    "meaning": "Meuuurs !"
+  }
 }

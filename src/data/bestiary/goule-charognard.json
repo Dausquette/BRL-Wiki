@@ -1,0 +1,109 @@
+{
+  "id": "goule-charognard",
+  "gameId": "Enemy_HyenaGhoul",
+  "name": "Goule charognard",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 1,
+  "worlds": [
+    1
+  ],
+  "family": "Goules",
+  "tagline": "Mi-homme mi-hyène : elle griffe, saisit, jette, puis détale.",
+  "description": [
+    "Très voûtée, les bras jusqu'aux genoux et 2,10 m debout : c'est la plus forte des ennemis de tier 1. Elle frappe vite, puis disparaît le temps de reprendre son souffle.",
+    "Quand ses attaques se rechargent, elle fuit ou rôde autour de vous, prête à revenir."
+  ],
+  "model": "goule-charognard",
+  "states": [
+    "malchanceux",
+    "ralentissement",
+    "etourdissement"
+  ],
+  "moves": [
+    {
+      "id": "premiere-griffe",
+      "name": "Première griffe",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_HyenaGhoul_Claw1"
+      ],
+      "description": "Le premier de deux coups de griffes, donné en avançant. La parade le dévie.",
+      "states": []
+    },
+    {
+      "id": "seconde-griffe",
+      "name": "Seconde griffe",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_HyenaGhoul_Claw2"
+      ],
+      "description": "Elle suit aussitôt la première. La goule n'est étourdie que si les deux ont été parées.",
+      "states": []
+    },
+    {
+      "id": "bond",
+      "name": "Bond",
+      "kind": "dash",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_HyenaGhoul_Pounce"
+      ],
+      "description": "Elle se ramasse sans bouger, puis franchit 4 m d'un trait, griffes en avant. Une marque grise montre où elle passe. Un pas de côté suffit, une parade l'étourdit.",
+      "states": []
+    },
+    {
+      "id": "griffes-armees",
+      "name": "Griffes armées",
+      "kind": "support",
+      "sources": [
+        "MobSpells/HyenaGhoul_Snatch"
+      ],
+      "description": "Ses griffes luisent d'ambre, sans limite de temps. La prochaine qui vous blesse vous saisit. Parée ou donnée dans le vide, elle est perdue.",
+      "states": []
+    },
+    {
+      "id": "saisie",
+      "name": "Saisie et lancer",
+      "kind": "melee",
+      "sources": [
+        "MobSpells/HyenaGhoul_Toss"
+      ],
+      "description": "Elle vous hisse au-dessus de sa tête, vous griffe et vous jette à 5 m, vers un autre ennemi ou contre un mur. À l'arrivée, vous êtes ralenti de 25 % pendant 1,5 s ; contre un mur, le choc blesse et étourdit 1,5 s. En arène, la prise inflige [[state:malchanceux|Infortune]] pendant 6 s.",
+      "states": [
+        "malchanceux",
+        "ralentissement",
+        "etourdissement"
+      ]
+    },
+    {
+      "id": "fuite",
+      "name": "Fuite en zigzag",
+      "kind": "dash",
+      "sources": [
+        "MobSpells/HyenaGhoul_Flee"
+      ],
+      "description": "Quand toutes ses attaques se rechargent, elle s'éloigne en trois bonds de 3,50 m, déviés d'un côté puis de l'autre. Elle n'est pas invincible pendant sa fuite.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Griffes couleur d'ambre : parez ou esquivez le prochain coup, c'est lui qui saisit.",
+    "Parez les deux griffes pour l'étourdir.",
+    "Évitez de la combattre dos à un mur : être jeté contre lui fait le plus mal.",
+    "Frappez-la pendant qu'elle fuit, elle ne se protège pas."
+  ],
+  "notes": [
+    "En extérieur, elle va par deux, dans la prairie et sur la terre brûlée."
+  ],
+  "related": [
+    "mob:goule-volante",
+    "mob:goule-soigneuse"
+  ],
+  "kana": {
+    "text": "ニククレ",
+    "meaning": "File ta viande !"
+  }
+}

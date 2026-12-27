@@ -18,9 +18,21 @@
   "model": "garde-lancier",
   "states": [
     "demuni",
-    "amorphe"
+    "amorphe",
+    "ralentissement"
   ],
   "moves": [
+    {
+      "id": "fauchage",
+      "name": "Fauchage de la garde royale",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_GuardLanceGate_Sweep"
+      ],
+      "description": "Le même balayage de 120° que le lancier, plus rapide et deux fois plus fort. L'estoc suit aussitôt. Il n'est étourdi que si les deux coups sont parés.",
+      "states": []
+    },
     {
       "id": "estoc",
       "name": "Estoc de la garde royale",
@@ -29,10 +41,24 @@
       "sources": [
         "MeleeAttacks/Enemy_GuardLanceGate_Thrust"
       ],
-      "description": "Le même estoc à deux mains que le lancier, plus rapide, plus puissant et sur une bande plus longue et plus large. En arène, le coup reçu inflige [[state:demuni|Détresse]] pendant 3 s, et rend [[state:amorphe|amorphe]] : attaques 25 % plus lentes pendant 3 s.",
+      "description": "Le second coup : le même estoc à deux mains que le lancier, plus rapide, plus puissant et sur une bande plus longue et plus large. En arène, le coup reçu inflige [[state:demuni|Détresse]] pendant 3 s, et rend [[state:amorphe|amorphe]] : attaques 25 % plus lentes pendant 3 s.",
       "states": [
         "demuni",
         "amorphe"
+      ]
+    },
+    {
+      "id": "lance-jetee",
+      "name": "Lance jetée",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": [
+        "MobSpells/GuardLanceGate_LanceThrow",
+        "MobSpells/GuardLanceGate_LanceTear"
+      ],
+      "description": "Il jette sa lance jusqu'à 7 m. Esquivée, elle se plante au sol et il court la ramasser. Sinon elle reste dans le corps du héros : 1 % de sa vie max par seconde pendant 4 s et 30 % de ralentissement pendant 3 s. Il accourt alors l'arracher, ce qui coûte 10 % de la vie max.",
+      "states": [
+        "ralentissement"
       ]
     },
     {
@@ -48,8 +74,9 @@
   ],
   "tips": [
     "Ne le traitez pas comme un lancier ordinaire : son estoc arrive plus tôt et porte plus loin.",
-    "La [[spell:guts.sort-de-parade|parade]] l'étourdit et donne le temps de riposter.",
-    "Ils sont deux : provoquer l'un près de l'autre les lance tous les deux."
+    "Paré sur ses deux coups, il est étourdi : c'est le moment de riposter.",
+    "Ils sont deux : provoquer l'un près de l'autre les lance tous les deux.",
+    "Esquivez la lance jetée : désarmé, il ne pense plus qu'à la reprendre."
   ],
   "notes": [
     "Dans la tour d'arène, ses dégâts sont nettement réduits."
@@ -71,5 +98,9 @@
       "id": "garde-lancier-porte",
       "label": "Élite"
     }
-  ]
+  ],
+  "kana": {
+    "text": "トオサヌ",
+    "meaning": "On ne passe pas !"
+  }
 }

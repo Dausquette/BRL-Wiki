@@ -112,7 +112,7 @@ const LABEL: Record<string, string> = {
 const NPC: Record<string, string> = {
   Encapuchonne: 'Encapuchonné', Rafuke: 'Rafuké', Commere: 'Commère', MarchandBleu: 'Marchand de Koka', MarchandCapuche: 'Marchand encapuchonné', MarchandPanier: 'Marchande au panier',
   MarchandMagique: 'Marchand magique', GarconPauvre: 'Garçon pauvre', FillePauvre: 'Fillette pauvre', Penitent: 'Pénitent', GarconEgare: 'Garçon égaré', FilleEgaree: 'Fillette égarée',
-  GarconVillage: 'Garçon de Koka', FilleVillage: 'Fillette de Koka', Eveque: 'Évêque',
+  GarconVillage: 'Garçon de Koka', FilleVillage: 'Fillette de Koka', Eveque: 'Évêque', Menagere: 'Ménagère',
 };
 /** « A + B » dans la table : l'un des deux, tiré à chaque partie. */
 const landing = (npc: string) => npc.split('+').map(n => NPC[n.trim()] ?? n.trim()).join(' ou ');

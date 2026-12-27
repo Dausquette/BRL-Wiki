@@ -11,7 +11,7 @@
   "family": "Humains",
   "tagline": "Un veneur sans meute, dont la mort libère le fauve.",
   "description": [
-    "Manteau de veneur et peau de loup noire en capuche. Il frappe des griffes de près et lance ses bolas de loin.",
+    "Manteau de veneur et peau de loup noire en capuche. Il court vite, frappe des griffes de près, et lance de loin ses bolas ou un chien d'ombre.",
     "Vaincu, il ne meurt pas : son ombre l'avale et le [[mob:fauve-corrompu]] en jaillit."
   ],
   "model": "chasseur",
@@ -27,7 +27,7 @@
       "sources": [
         "MeleeAttacks/Enemy_Hunter_Claw1"
       ],
-      "description": "Le premier des deux coups, marqué au sol en gris. La parade le dévie.",
+      "description": "Le premier de deux coups très rapprochés, sans marque au sol : lisez le geste. La parade le dévie.",
       "states": []
     },
     {
@@ -49,10 +49,21 @@
       "sources": [
         "MobSpells/Hunter_Bolas"
       ],
-      "description": "Il les fait tournoyer puis les lance le long d'une ligne grise. Elles s'enroulent autour des jambes et ralentissent de moitié le déplacement pendant 2 secondes. Parées, elles tombent au sol.",
+      "description": "Il les fait tournoyer puis les lance le long d'une ligne grise. Elles touchent sur 60 cm de large, s'enroulent autour des jambes et ralentissent de moitié le déplacement pendant 2 secondes. Parées, elles tombent au sol.",
       "states": [
         "ralentissement"
       ]
+    },
+    {
+      "id": "chien-d-ombre",
+      "name": "Chien d'ombre",
+      "kind": "ranged",
+      "parry": "deflect",
+      "sources": [
+        "MobSpells/Hunter_ShadowHound"
+      ],
+      "description": "Il lâche un chien d'ombre qui court droit devant lui sur 12 m. On peut le parer.",
+      "states": []
     },
     {
       "id": "transformation",
@@ -65,7 +76,7 @@
   ],
   "tips": [
     "Parez les deux griffes pour l'étourdir.",
-    "Parez, esquivez ou abritez-vous des bolas.",
+    "Parez, esquivez ou abritez-vous des bolas et du chien.",
     "Gardez vos forces : sa mort n'est que la moitié du combat."
   ],
   "notes": [
@@ -75,5 +86,9 @@
   "related": [
     "mob:fauve-corrompu",
     "mob:egorgeur"
-  ]
+  ],
+  "kana": {
+    "text": "シトメルゾ",
+    "meaning": "Je vais t'abattre !"
+  }
 }

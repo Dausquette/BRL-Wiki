@@ -1,0 +1,105 @@
+{
+  "id": "commandant-komodo",
+  "gameId": "Enemy_Komodo",
+  "name": "Commandant Komodo",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 2,
+  "worlds": [
+    1
+  ],
+  "family": "Reptiles",
+  "tagline": "Un grand lézard en cotte de mailles, dont la mort met au monde trois petits.",
+  "description": [
+    "L'évolution du [[mob:soldat-reptile]] : un reptile de 2,45 m, debout, avec un bouclier au crâne de sanglier et un marteau à pointe de corne. C'est le plus fort des ennemis de tier 2.",
+    "Il alterne son marteau, sa queue et sa garde, et cherche toujours à vous envoyer contre un mur."
+  ],
+  "model": "commandant-komodo",
+  "states": [],
+  "moves": [
+    {
+      "id": "marteau",
+      "name": "Marteau",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_Komodo_Smash1"
+      ],
+      "description": "Le premier de trois coups. Aucune marque au sol : lisez le geste. La parade le dévie.",
+      "states": []
+    },
+    {
+      "id": "coup-de-bouclier",
+      "name": "Coup de bouclier",
+      "kind": "melee",
+      "parry": "deflect",
+      "sources": [
+        "MeleeAttacks/Enemy_Komodo_Bash"
+      ],
+      "description": "Le deuxième coup, le plus rapide. La parade le dévie.",
+      "states": []
+    },
+    {
+      "id": "marteau-a-deux-mains",
+      "name": "Marteau à deux mains",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Komodo_Smash2"
+      ],
+      "description": "Le dernier coup, le plus lourd. Il n'est étourdi que si les trois ont été parés.",
+      "states": []
+    },
+    {
+      "id": "coup-de-queue",
+      "name": "Coup de queue",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Komodo_Tail",
+        "MobSpells/Komodo_Tail"
+      ],
+      "description": "Il tourne autour de vous pendant une seconde au plus, puis balaie un demi-cercle gris vers le mur le plus proche. Touché, vous êtes projeté à 6 m ; contre un mur, étourdi 2 s. Paré, il est étourdi et personne ne vole.",
+      "states": [
+        "etourdissement"
+      ]
+    },
+    {
+      "id": "garde-aux-cornes",
+      "name": "Garde aux cornes",
+      "kind": "zone",
+      "parry": "unparryable",
+      "sources": [
+        "MobSpells/Komodo_Guard"
+      ],
+      "description": "Il plante son bouclier, se couvre d'un voile d'or et monte à 250 d'armure. Trois vagues de huit cornes partent en étoile jusqu'à 9 m, une par seconde, décalées à chaque fois. Sous 40 % de sa vie : cinq vagues, 50 % plus rapides. En arène, une corne inflige [[state:malchanceux|Infortune]] pendant 8 s.",
+      "states": [
+        "malchanceux"
+      ]
+    },
+    {
+      "id": "couvee",
+      "name": "La couvée",
+      "kind": "summon",
+      "sources": [],
+      "description": "À sa mort, son squelette s'arrache de sa peau, s'effondre en trois tas d'os, et un petit [[mob:soldat-reptile|soldat reptile]] jaillit de chacun. Deux fois plus petits, avec moitié moins de vie et de dégâts, ils courent 25 % plus vite et attaquent presque sans pause.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Voile d'or : cessez de frapper, éloignez-vous et glissez-vous entre les cornes.",
+    "Bougez à chaque vague : la suivante passe là où vous étiez à l'abri.",
+    "Restez loin des murs, ou parez sa queue.",
+    "Gardez une esquive pour sa mort : ses petits se jettent sur vous."
+  ],
+  "notes": [
+    "Il ne se rencontre que dans la tour d'arène."
+  ],
+  "related": [
+    "mob:soldat-reptile"
+  ],
+  "kana": {
+    "text": "ツブス",
+    "meaning": "Écraser !"
+  }
+}

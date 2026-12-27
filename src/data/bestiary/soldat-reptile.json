@@ -1,0 +1,70 @@
+{
+  "id": "soldat-reptile",
+  "gameId": "Enemy_Iguana",
+  "name": "Soldat reptile",
+  "status": "ready",
+  "rank": "normal",
+  "tier": 1,
+  "worlds": [
+    1
+  ],
+  "family": "Reptiles",
+  "tagline": "Un homme-iguane accroupi, au piolet qui revient toujours dans sa main.",
+  "description": [
+    "Accroupi comme un crapaud, mains au sol et tête haute, il tient un piolet taillé dans une défense de sanglier. Il marche debout et court à quatre pattes.",
+    "Il est dangereux à toutes les distances : le piolet de près, le boomerang de loin, la gueule entre les deux."
+  ],
+  "model": "soldat-reptile",
+  "states": [],
+  "moves": [
+    {
+      "id": "coup-de-piolet",
+      "name": "Coup de piolet",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Iguana_Strike"
+      ],
+      "description": "Un coup sec, vite parti. Une parade l'étourdit. Sans son piolet, il griffe avec les mêmes temps et les mêmes dégâts.",
+      "states": []
+    },
+    {
+      "id": "piolet-boomerang",
+      "name": "Piolet boomerang",
+      "kind": "ranged",
+      "parry": "stun",
+      "sources": [
+        "MobSpells/Iguana_Throw"
+      ],
+      "description": "Il lance son piolet jusqu'à 7 m, le long d'une ligne grise. Il blesse à l'aller, puis encore au retour. Paré, il se perd : le soldat est étourdi, même de loin, et reste sans piolet jusqu'à la fin de la recharge.",
+      "states": []
+    },
+    {
+      "id": "saisie-et-morsures",
+      "name": "Saisie et morsures",
+      "kind": "dash",
+      "parry": "unparryable",
+      "sources": [
+        "MobSpells/Iguana_Grab"
+      ],
+      "description": "Il se dresse, vous suit du regard, puis bondit dans un cône rouge de 5 m et 60°. Le héros pris est mordu trois fois, et chaque morsure rend au soldat 6 % de sa vie. Un allié qui le frappe lui fait lâcher prise. S'il ne prend personne, il retombe à plat ventre et met 1,6 s à se relever.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Sortez du cône rouge : à plat ventre, il est à votre merci.",
+    "Parez le piolet en vol : il est étourdi et désarmé.",
+    "Un allié est saisi ? Frappez le soldat pour le libérer."
+  ],
+  "notes": [
+    "En extérieur, on le trouve par groupes de deux ou trois, dans le marécage et sur la pierre volcanique.",
+    "Après une prise, aucun soldat reptile ne peut vous saisir pendant 2 s."
+  ],
+  "related": [
+    "mob:commandant-komodo"
+  ],
+  "kana": {
+    "text": "ガブッ",
+    "meaning": "Gnap !"
+  }
+}

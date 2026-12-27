@@ -11,7 +11,7 @@
   "MaxRage": 100,
   "MaxCrossbowBolts": 3,
   "CrossbowBoltReloadTime": 45,
-  "SweetSpotWindowFrames": 5,
+  "SweetSpotWindowFrames": 8,
   "SweetSpotMultiplier": 1.5,
   "LowHealthDamageBonus": 0.5,
   "RiposteBonus": 0
@@ -124,10 +124,40 @@
   "MaxWalkSpeed": 650,
   "EffectResistance": 0
  },
+ "Enemy_Lizard": {
+  "MaxHealth": 5,
+  "Armor": 0,
+  "MaxWalkSpeed": 275,
+  "EffectResistance": 0
+ },
+ "Enemy_LizardBlack": {
+  "MaxHealth": 5,
+  "Armor": 0,
+  "MaxWalkSpeed": 320,
+  "EffectResistance": 0
+ },
  "Enemy_Wolf": {
   "MaxHealth": 100,
   "Armor": 0,
   "MaxWalkSpeed": 620,
+  "EffectResistance": 0
+ },
+ "Enemy_Hound": {
+  "MaxHealth": 50,
+  "Armor": 0,
+  "MaxWalkSpeed": 560,
+  "EffectResistance": 0
+ },
+ "Enemy_WildBoar": {
+  "MaxHealth": 130,
+  "Armor": 2,
+  "MaxWalkSpeed": 560,
+  "EffectResistance": 0
+ },
+ "Enemy_WildPiglet": {
+  "MaxHealth": 30,
+  "Armor": 0,
+  "MaxWalkSpeed": 480,
   "EffectResistance": 0
  },
  "Enemy_Crow": {
@@ -219,7 +249,7 @@
   "MaxRage": 100,
   "MaxCrossbowBolts": 5,
   "CrossbowBoltReloadTime": 8,
-  "SweetSpotWindowFrames": 5,
+  "SweetSpotWindowFrames": 8,
   "SweetSpotMultiplier": 1.5,
   "LowHealthDamageBonus": 0.25,
   "RiposteBonus": 0.25
@@ -236,7 +266,7 @@
   "MaxRage": 0,
   "MaxCrossbowBolts": 0,
   "CrossbowBoltReloadTime": 45,
-  "SweetSpotWindowFrames": 3,
+  "SweetSpotWindowFrames": 8,
   "SweetSpotMultiplier": 1.5,
   "LowHealthDamageBonus": 0.5,
   "RiposteBonus": 0.1
@@ -304,7 +334,7 @@
  "Enemy_Hunter": {
   "MaxHealth": 200,
   "Armor": 0,
-  "MaxWalkSpeed": 400,
+  "MaxWalkSpeed": 660,
   "EffectResistance": 0
  },
  "Enemy_CorruptedBeast": {
@@ -330,5 +360,23 @@
   "Armor": 75,
   "MaxWalkSpeed": 420,
   "EffectResistance": 0.3
+ },
+ "Enemy_HyenaGhoul": {
+  "MaxHealth": 200,
+  "Armor": 0,
+  "MaxWalkSpeed": 460,
+  "EffectResistance": 0
+ },
+ "Enemy_Iguana": {
+  "MaxHealth": 150,
+  "Armor": 0,
+  "MaxWalkSpeed": 380,
+  "EffectResistance": 0
+ },
+ "Enemy_Komodo": {
+  "MaxHealth": 600,
+  "Armor": 10,
+  "MaxWalkSpeed": 430,
+  "EffectResistance": 0.1
  }
 }

@@ -13,123 +13,254 @@
   ],
   "model": "guts",
   "models": [
-    { "id": "guts", "label": "Chevalier noir" },
-    { "id": "guts-armure", "label": "Armure du fauve" }
+    {
+      "id": "guts",
+      "label": "Chevalier noir"
+    },
+    {
+      "id": "guts-armure",
+      "label": "Armure du fauve"
+    }
   ],
-  "projectile": { "name": "Carreaux", "stat": "ech" },
-  "gauge": { "name": "Rage", "stat": "rsize" },
-  "predisposedStates": ["brulure", "saignement", "chaos"],
+  "projectile": {
+    "name": "Carreaux",
+    "stat": "ech"
+  },
+  "gauge": {
+    "name": "Rage",
+    "stat": "rsize"
+  },
+  "predisposedStates": [
+    "brulure",
+    "saignement",
+    "chaos"
+  ],
   "spells": [
     {
-      "id": "passif", "slot": "Passif", "name": "Rage", "icon": "passif", "status": "ready", "sources": [],
+      "id": "passif",
+      "slot": "Passif",
+      "name": "Rage",
+      "icon": "passif",
+      "status": "ready",
+      "sources": [],
       "description": "Plus sa vie est basse, plus Guts frappe fort : son [[stat:att|Attaque]] monte jusqu'à +50 %. Sa jauge de rage se remplit en combattant.",
       "details": [
         "La rage monte quand il touche, réussit un sweet spot ou une parade, et quand il encaisse un coup.",
-        "Après 15 secondes sans gain, la jauge redescend."
+        "Après 15 secondes sans gain, la jauge redescend.",
+        "En arène, ce bonus de vie basse viendra de l'arbre : voie du Chaos au rang 1. La voie de Rage donnera des dégâts selon la jauge."
       ],
       "states": []
     },
     {
-      "id": "coup-leger", "slot": "Coup léger", "name": "Combo d'épée géante", "icon": "coup-leger", "status": "ready",
-      "sources": ["MeleeAttacks/Guts_Light_1", "MeleeAttacks/Guts_Light_2", "MeleeAttacks/Guts_Light_3", "MeleeAttacks/Guts_Light_4", "MeleeAttacks/Guts_DashLight", "MeleeAttacks/Guts_DashLight_PreSpin", "MeleeAttacks/Guts_DashLight_Spin"],
+      "id": "coup-leger",
+      "slot": "Coup léger",
+      "name": "Combo d'épée géante",
+      "icon": "coup-leger",
+      "status": "ready",
+      "sources": [
+        "MeleeAttacks/Guts_Light_1",
+        "MeleeAttacks/Guts_Light_2",
+        "MeleeAttacks/Guts_Light_3",
+        "MeleeAttacks/Guts_Light_4",
+        "MeleeAttacks/Guts_DashLight",
+        "MeleeAttacks/Guts_DashLight_PreSpin",
+        "MeleeAttacks/Guts_DashLight_Spin"
+      ],
       "description": "Au clic, trois coups d'épée. En maintenant la touche, un quatrième coup chargé s'ajoute : relâché dans le vert de la jauge, c'est un sweet spot.",
       "details": [
         "Arrêter le combo ou le mener à son troisième coup au clic impose un court retour en garde.",
         "Relâcher trop tôt le quatrième coup l'annule et bloque brièvement l'attaque légère.",
-        "Après une esquive : un clic bref donne une ruée légère, la touche maintenue un coup suivi d'un tourbillon."
+        "Après une esquive : un clic bref donne une ruée légère, la touche maintenue un coup suivi d'un tourbillon.",
+        "Au quatrième coup et au tourbillon, seul le sweet spot augmente les dégâts : charger plus longtemps n'ajoute rien."
       ],
       "states": [],
-      "kana": { "text": "クタバレ", "meaning": "Crève !" }
+      "kana": {
+        "text": "クタバレ",
+        "meaning": "Crève !"
+      }
     },
     {
-      "id": "coup-lourd", "slot": "Coup lourd", "name": "Coup lourd chargé", "icon": "coup-lourd", "status": "ready",
-      "sources": ["MeleeAttacks/Guts_Heavy", "MeleeAttacks/Guts_DashHeavy"],
+      "id": "coup-lourd",
+      "slot": "Coup lourd",
+      "name": "Coup lourd chargé",
+      "icon": "coup-lourd",
+      "status": "ready",
+      "sources": [
+        "MeleeAttacks/Guts_Heavy",
+        "MeleeAttacks/Guts_DashHeavy"
+      ],
       "description": "Une frappe lente et puissante. Maintenir charge le coup et agrandit la zone ; relâché dans le vert, sweet spot.",
       "details": [
         "La frappe prolonge une faille devant lui, plus longue avec la charge.",
         "Il avance très lentement pendant le coup.",
-        "Esquive puis coup lourd : ruée lourde, sans charge, qui consomme la recharge du coup lourd."
+        "Esquive puis coup lourd : ruée lourde, sans charge, qui consomme la recharge du coup lourd.",
+        "Décidé pour l'arène : lui seul gagnera des dégâts avec le temps de charge, par une voie de son arbre."
       ],
       "states": [],
-      "kana": { "text": "ウザイ", "meaning": "Tu me saoules !" }
+      "kana": {
+        "text": "ウザイ",
+        "meaning": "Tu me saoules !"
+      }
     },
     {
-      "id": "sort-projectile", "slot": "Sort projectile", "name": "Arbalète", "icon": "sort-projectile", "status": "ready",
-      "sources": ["RangedAttacks/Guts_Crossbow"],
+      "id": "sort-projectile",
+      "slot": "Sort projectile",
+      "name": "Arbalète",
+      "icon": "sort-projectile",
+      "status": "ready",
+      "sources": [
+        "RangedAttacks/Guts_Crossbow"
+      ],
       "description": "Un carreau tiré à distance, visée libre tant que la touche est tenue. Il [[state:ralentissement|ralentit]] l'ennemi touché de 25 %.",
       "details": [
-        "3 carreaux, chacun rechargé séparément ; à zéro, impossible de tirer.",
-        "Il peut marcher en visant."
+        "3 carreaux, chacun rechargé séparément ; à zéro, impossible de tirer. La réduction de recharge n'y change rien.",
+        "Il peut marcher en visant.",
+        "Jusqu'à 11 carreaux en arène : 4 de plus par l'arbre, 4 par la [[item:bandouliere]].",
+        "Décidé pour l'arène : l'arbalète ou le canon, jamais les deux. Le choix se fait dans l'[[node:guts.sort-projectile|arbre]], sur la même touche (A)."
       ],
-      "states": ["ralentissement"]
+      "states": [
+        "ralentissement"
+      ],
+      "kana": {
+        "text": "トドメダ",
+        "meaning": "Pour t'achever !"
+      }
     },
     {
-      "id": "sort-de-controle", "slot": "Sort de contrôle", "name": "Canon", "icon": "sort-de-controle", "status": "ready",
-      "sources": ["ConeAttacks/Guts_Cannon"],
+      "id": "sort-de-controle",
+      "slot": "Sort de contrôle",
+      "name": "Canon",
+      "icon": "sort-de-controle",
+      "status": "ready",
+      "sources": [
+        "ConeAttacks/Guts_Cannon"
+      ],
       "description": "Le canon du bras crache un cône de flammes à courte portée. Il dépend de la [[stat:pow|Puissance]] et [[state:ralentissement|ralentit]] les ennemis de 25 à 50 % selon la charge.",
       "details": [
         "Maintenir charge le tir et allonge le cône ; relâché dans le vert, sweet spot.",
-        "Le ralentissement est plus faible sur les boss."
+        "Le ralentissement est plus faible sur les boss.",
+        "Décidé, pas encore en jeu : un seul tir rapide et puissant, sans dégâts répétés, pour 50 de rage. Charger longtemps augmentera la portée ; le sweet spot, les dégâts et la portée.",
+        "En arène, il se choisit à la place de l'arbalète dans l'[[node:guts.sort-projectile|arbre]]."
       ],
-      "states": ["ralentissement"],
-      "kana": { "text": "モエロ", "meaning": "Brûle !" }
+      "states": [
+        "ralentissement"
+      ],
+      "kana": {
+        "text": "モエロ",
+        "meaning": "Brûle !"
+      }
     },
     {
-      "id": "sort-de-parade", "slot": "Sort de parade", "name": "Parade", "icon": "sort-de-parade", "status": "ready",
-      "sources": ["Parries/Guts_Parry"],
+      "id": "sort-de-parade",
+      "slot": "Sort de parade",
+      "name": "Parade",
+      "icon": "sort-de-parade",
+      "status": "ready",
+      "sources": [
+        "Parries/Guts_Parry"
+      ],
       "description": "Pressée juste avant, pendant ou juste après l'impact, elle annule le coup et [[state:etourdissement|étourdit]] l'attaquant ou dévie son attaque.",
       "details": [
         "Réussie, elle rend Guts invulnérable un court instant. La [[stat:rip|riposte]] (+10 % d'[[stat:att|Attaque]] et de [[stat:pow|Puissance]]) sera un bonus de son arbre, pas encore en jeu.",
         "Ratée, elle le bloque un instant et passe en recharge. Réussie, elle n'a pas de recharge.",
         "Plusieurs coups parés d'une même série allongent l'étourdissement."
       ],
-      "states": ["etourdissement"],
-      "kana": { "text": "オソイ", "meaning": "Trop lent !" }
+      "states": [
+        "etourdissement"
+      ],
+      "kana": {
+        "text": "オソイ",
+        "meaning": "Trop lent !"
+      }
     },
     {
-      "id": "sort-d-esquive", "slot": "Sort d'esquive", "name": "Esquive et ruées", "icon": "sort-d-esquive", "status": "ready",
-      "sources": ["Dodges/Guts_Dodge"],
+      "id": "sort-d-esquive",
+      "slot": "Sort d'esquive",
+      "name": "Esquive et ruées",
+      "icon": "sort-d-esquive",
+      "status": "ready",
+      "sources": [
+        "Dodges/Guts_Dodge"
+      ],
       "description": "Un élan vers la direction du déplacement, invincible du début à la fin, qui traverse les ennemis.",
       "details": [
         "En fin d'esquive, une attaque lance une ruée.",
         "Elle annule n'importe quelle attaque."
       ],
       "states": [],
-      "kana": { "text": "ジャマダ", "meaning": "Vous gênez !" }
+      "kana": {
+        "text": "ジャマダ",
+        "meaning": "Vous gênez !"
+      }
     },
     {
-      "id": "sort-soutien", "slot": "Sort soutien", "name": "Courage", "icon": "sort-soutien", "status": "ready",
-      "sources": ["Courages/Guts_Courage"],
+      "id": "sort-soutien",
+      "slot": "Sort soutien",
+      "name": "Courage",
+      "icon": "sort-soutien",
+      "status": "ready",
+      "sources": [
+        "Courages/Guts_Courage"
+      ],
       "description": "Un cri qui vide la jauge de rage (au moins 20) et donne un bouclier, d'autant plus grand que la jauge était pleine, jusqu'à 20 % de la vie maximale.",
       "details": [
         "Avec un allié à portée, Guts garde 70 % du bouclier et chaque allié en reçoit 50 %.",
         "Les compagnons du groupe comptent comme alliés.",
         "La recharge ne commence qu'à la fin du bouclier.",
-        "Indisponible pendant la Frénésie : la même touche donne alors le coup de rage."
+        "Indisponible pendant la Frénésie.",
+        "Touche E. Le bouclier est rouge et noir."
       ],
       "states": [],
-      "kana": { "text": "ツヅケ", "meaning": "Avec moi !" }
+      "kana": {
+        "text": "ツヅケ",
+        "meaning": "Avec moi !"
+      }
     },
     {
-      "id": "sort-ultimate", "slot": "Sort ultimate", "name": "Frénésie du fauve", "icon": "sort-ultimate", "status": "wip",
-      "sources": ["Rages/Guts_Rage"],
+      "id": "sort-ultimate",
+      "slot": "Sort ultimate",
+      "name": "Frénésie du fauve",
+      "icon": "sort-ultimate",
+      "status": "wip",
+      "sources": [
+        "Rages/Guts_Rage"
+      ],
       "description": "Jauge pleine, Guts enfile l'armure : +50 % d'[[stat:att|Attaque]] et de [[stat:pow|Puissance]], +20 % de vitesse de déplacement et +25 % de vitesse d'attaque. En contrepartie, il est [[state:vulnerable|vulnérable]] et ne peut plus parer.",
       "details": [
-        "Le coup de rage vide la jauge et donne 3 charges, à utiliser en 10 secondes : chaque attaque en consomme une, de x1,5 à x2,5 selon la rage dépensée.",
         "La jauge remonte deux fois plus vite pendant la Frénésie.",
-        "Il est invincible pendant la transformation et un court instant après."
+        "Il est invincible pendant la transformation et un court instant après.",
+        "Le coup de rage est supprimé et la Frénésie sera refaite. En arène, elle se prend à partir du niveau 5."
       ],
-      "states": [],
-      "kana": { "text": "ガアアア", "meaning": "Rugissement de bête" }
+      "states": []
     }
   ],
   "gameplay": [
-    { "title": "Visez le sweet spot", "text": "Coup léger chargé, coup lourd, tourbillon et canon se relâchent dans le vert de la jauge : dégâts accrus et un peu de rage en plus." },
-    { "title": "Annulez à tout moment", "text": "L'esquive et la parade coupent n'importe quelle attaque. Coupée avant l'impact, elle ne frappe pas, sauf le quatrième coup chargé relâché après la ligne jaune, qui part aussitôt." },
-    { "title": "Parez pour riposter", "text": "Une parade réussie laisse l'attaquant à découvert et permet d'enchaîner les parades sans recharge." },
-    { "title": "Épée en main", "text": "L'épée sortie le ralentit de 13 %. Elle retourne seule dans son dos après 3 secondes sans servir." },
-    { "title": "Blessé, mais dangereux", "text": "Son passif le renforce à mesure que sa vie baisse." },
-    { "title": "Que faire de la rage", "text": "La dépenser en Courage pour protéger le groupe, ou la garder pleine pour la Frénésie." }
+    {
+      "title": "Visez le sweet spot",
+      "text": "Coup léger chargé, coup lourd, tourbillon et canon se relâchent dans le vert de la jauge : dégâts accrus et un peu de rage en plus."
+    },
+    {
+      "title": "Annulez à tout moment",
+      "text": "L'esquive et la parade coupent n'importe quelle attaque. Coupée avant l'impact, elle ne frappe pas, sauf le quatrième coup chargé relâché après la ligne jaune, qui part aussitôt."
+    },
+    {
+      "title": "Parez pour riposter",
+      "text": "Une parade réussie laisse l'attaquant à découvert et permet d'enchaîner les parades sans recharge."
+    },
+    {
+      "title": "Épée en main",
+      "text": "L'épée sortie le ralentit de 13 %. Elle retourne seule dans son dos après 3 secondes sans servir."
+    },
+    {
+      "title": "Blessé, mais dangereux",
+      "text": "Son passif le renforce à mesure que sa vie baisse."
+    },
+    {
+      "title": "Que faire de la rage",
+      "text": "La dépenser en Courage pour protéger le groupe, ou la garder pleine pour la Frénésie."
+    }
   ],
-  "notes": ["Les états auxquels Guts est prédisposé ne sont pas encore appliqués par ses coups."]
+  "notes": [
+    "Les états auxquels Guts est prédisposé ne sont pas encore appliqués par ses coups."
+  ]
 }

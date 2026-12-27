@@ -7,7 +7,7 @@
    "waves": [],
    "coop": null,
    "boss": null,
-   "npc": "Godo",
+   "npc": "Voyageur",
    "biome": null,
    "room": null
   },
@@ -31,13 +31,13 @@
    "number": 2,
    "title": "La bande de trolls",
    "waves": [
-    "Shooter + Ghost",
+    "Iguana + Ghost",
     "TrollTrident + TrollRock",
     "TrollAxe + TrollRock > Elite:TrollAxe"
    ],
    "coop": "TrollAxe + Elite:TrollTrident + Ghost",
    "boss": null,
-   "npc": "Voyageur + Encapuchonne",
+   "npc": "Encapuchonne",
    "biome": "Montagne",
    "room": null
   },
@@ -47,7 +47,7 @@
    "title": "La meute",
    "waves": [
     "Wolf x2",
-    "SkeletonSword + Avorton",
+    "HyenaGhoul + Avorton",
     "Elite:Wolf + Horde:Wolf x2"
    ],
    "coop": "Wolf + Elite:SkeletonSword + Wolf",
@@ -89,9 +89,9 @@
    "number": 6,
    "title": "La charge des sangliers",
    "waves": [
-    "Boar + GuardFootman",
+    "Boar x2 + GuardFootman",
     "GuardLance + GuardCrossbow",
-    "Boar + Elite:GuardFootman > Boar"
+    "Boar x2 + Elite:GuardFootman > Boar x2"
    ],
    "coop": "GuardFootman + Elite:GuardLance + Boar",
    "boss": null,
@@ -104,7 +104,7 @@
    "number": 7,
    "title": "Le retour des trolls",
    "waves": [
-    "Boar + GuardCrossbow",
+    "Komodo",
     "Elite:GuardAxe + Ghost",
     "Elite:TrollAxe + Horde:TrollTrident + Horde:TrollRock"
    ],
@@ -133,7 +133,7 @@
    "title": "Le chef des brigands",
    "waves": [
     "Cutthroat + GuardFootman",
-    "GhoulHeal + Ghoul",
+    "GhoulHeal + Iguana",
     "BrigandChief + GuardFootman"
    ],
    "coop": "GuardFootman + Elite:GuardFootman + Ghoul",
@@ -147,7 +147,7 @@
    "number": 10,
    "title": "Sir Bayrou",
    "waves": [
-    "BayrouApostle"
+    "SirBayrou"
    ],
    "coop": null,
    "boss": null,
@@ -175,7 +175,7 @@
    "number": 12,
    "title": "Les portiers",
    "waves": [
-    "GuardFootman > Elite:GuardLanceGate",
+    "Boar x3 > Elite:GuardLanceGate",
     "Elite:GuardFootman + GuardAxe",
     "GuardLanceGate + Elite:GuardSword"
    ],
@@ -190,7 +190,7 @@
    "number": 13,
    "title": "Le nid des goules",
    "waves": [
-    "Elite:Ghost + Ghoul x2",
+    "Elite:HyenaGhoul + Ghoul",
     "GhoulHeal + Ghoul",
     "Elite:Ghoul + Horde:Ghoul x2 > GhoulHeal"
    ],
@@ -220,7 +220,7 @@
    "waves": [],
    "coop": null,
    "boss": "Baron Serpent",
-   "npc": "MarchandMagique",
+   "npc": "Marchand",
    "biome": null,
    "room": null
   },
@@ -229,8 +229,8 @@
    "number": 16,
    "title": "Les sorciers",
    "waves": [
-    "Elite:Ghoul + Avorton",
-    "Elite:SkeletonSword + GhoulHeal",
+    "Komodo + Avorton",
+    "Elite:Avorton + GhoulHeal",
     "ForgottenMonk + Avorton"
    ],
    "coop": "SkeletonSword + Elite:SkeletonSword + Avorton",
@@ -244,7 +244,7 @@
    "number": 17,
    "title": "Élites et capitaines",
    "waves": [
-    "Cutthroat > BrigandChief",
+    "Boar x3 > BrigandChief",
     "GhoulHeal + Elite:Ghoul",
     "Elite:GuardLance + Elite:GuardCrossbow"
    ],
@@ -291,9 +291,156 @@
    "waves": [],
    "coop": null,
    "boss": "Le comte",
-   "npc": null,
+   "npc": "Vargas",
    "biome": null,
    "room": null
+  },
+  {
+   "id": "etage-21",
+   "number": 21,
+   "title": "Les crocs de la forêt",
+   "waves": [
+    "Wolf x2 + HyenaGhoul",
+    "Elite:Wolf + Iguana",
+    "Elite:HyenaGhoul + Horde:Wolf x2"
+   ],
+   "coop": "Wolf + Elite:Iguana + HyenaGhoul",
+   "boss": null,
+   "npc": "Marchand",
+   "biome": "Foret",
+   "room": null
+  },
+  {
+   "id": "etage-22",
+   "number": 22,
+   "title": "Les damnés",
+   "waves": [
+    "Shooter x2 + SkeletonSword",
+    "Elite:Ghost + ForgottenMonk",
+    "Elite:Shooter + Elite:Avorton + SkeletonSword"
+   ],
+   "coop": "SkeletonSword + Elite:Ghost + Shooter",
+   "boss": null,
+   "npc": "Jordius",
+   "biome": "Tombeau",
+   "room": null
+  },
+  {
+   "id": "etage-23",
+   "number": 23,
+   "title": "La nécromancienne revient",
+   "waves": [
+    "Necromancer"
+   ],
+   "coop": null,
+   "boss": null,
+   "npc": "Cueilleuse + Paysan",
+   "biome": null,
+   "room": "Etoile"
+  },
+  {
+   "id": "etage-24",
+   "number": 24,
+   "title": "La harde et la garde",
+   "waves": [
+    "Boar x3",
+    "Elite:GuardAxe + GuardCrossbow",
+    "GuardLanceGate + Elite:GuardCrossbow + GuardSword"
+   ],
+   "coop": "GuardFootman + Elite:GuardLance + Boar",
+   "boss": null,
+   "npc": "Marchand",
+   "biome": "Montagne",
+   "room": null
+  },
+  {
+   "id": "etage-25",
+   "number": 25,
+   "title": "La mante et le fauve",
+   "waves": [
+    "GhoulPeasant",
+    "Hunter"
+   ],
+   "coop": null,
+   "boss": null,
+   "npc": "Marin + Citadine",
+   "biome": "Aride",
+   "room": null
+  },
+  {
+   "id": "etage-26",
+   "number": 26,
+   "title": "Le commandant et sa troupe",
+   "waves": [
+    "Iguana x2 + HyenaGhoul",
+    "Elite:Iguana + Komodo",
+    "Elite:Komodo + Elite:Iguana"
+   ],
+   "coop": "Iguana + Elite:HyenaGhoul + Iguana",
+   "boss": null,
+   "npc": "Fermier + Menagere",
+   "biome": "Canyon",
+   "room": null
+  },
+  {
+   "id": "etage-27",
+   "number": 27,
+   "title": "La caverne des trolls",
+   "waves": [
+    "TrollAxe + TrollTrident + TrollRock",
+    "Elite:TrollTrident + Elite:TrollRock",
+    "Elite:TrollAxe + TrollTrident > Elite:TrollTrident + GhoulHeal"
+   ],
+   "coop": "TrollAxe + Elite:TrollRock + TrollTrident",
+   "boss": null,
+   "npc": "Marchand",
+   "biome": "Caverne",
+   "room": null
+  },
+  {
+   "id": "etage-28",
+   "number": 28,
+   "title": "Les capitaines",
+   "waves": [
+    "Cutthroat + GuardSword",
+    "Elite:BrigandChief + GuardCrossbow",
+    "Elite:Cutthroat + Elite:GuardSword"
+   ],
+   "coop": "GuardSword + Elite:GuardCrossbow + GuardAxe",
+   "boss": null,
+   "npc": "Bourgeoise + Demoiselle",
+   "biome": "Koka",
+   "room": null
+  },
+  {
+   "id": "etage-29",
+   "number": 29,
+   "title": "Les portes du sommet",
+   "waves": [
+    "ForgottenMonk + Komodo",
+    "Elite:GuardLance + Elite:GuardCrossbow + GhoulHeal",
+    "Elite:GuardLanceGate + Elite:ForgottenMonk"
+   ],
+   "coop": "SkeletonSword + Elite:GuardLance + GuardAxe",
+   "boss": null,
+   "npc": "Citadin + Journalier",
+   "biome": "Volcan",
+   "room": null
+  },
+  {
+   "id": "etage-30",
+   "number": 30,
+   "title": "Les trois apôtres",
+   "waves": [
+    "Necromancer",
+    "GhoulPeasant",
+    "Hunter"
+   ],
+   "coop": null,
+   "boss": null,
+   "npc": null,
+   "biome": null,
+   "room": "Etoile"
   }
  ],
  "tiers": {
@@ -305,9 +452,13 @@
   "Enemy_Shooter": 1,
   "Enemy_Elf": 1,
   "Enemy_Wolf": 1,
+  "Enemy_Hound": 1,
+  "Enemy_HyenaGhoul": 1,
+  "Enemy_Iguana": 1,
   "Enemy_SkeletonSword": 1,
   "Enemy_Ghoul": 2,
   "Enemy_Avorton": 2,
+  "Enemy_Komodo": 2,
   "Enemy_Heavy": 2,
   "Enemy_GuardFootman": 2,
   "Enemy_GuardCrossbow": 2,

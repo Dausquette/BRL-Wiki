@@ -66,5 +66,9 @@
   "related": [
     "mob:necromancienne"
   ],
-  "places": []
+  "places": [],
+  "kana": {
+    "text": "ノロワレロ",
+    "meaning": "Sois maudit !"
+  }
 }

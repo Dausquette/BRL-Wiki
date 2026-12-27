@@ -12,6 +12,8 @@ export interface Mob {
   id: string; gameId?: string; name: string; status: Status; rank: string; eliteOf?: string; summonedBy?: string[]; tier?: number; worlds: number[]; family: string;
   tagline: string; description: string[]; model?: string; models?: ModelRef[]; modelNote?: string; forms?: ModelRef[]; image?: string; states: string[]; moves: Move[];
   tips?: string[]; notes?: string[]; related?: string[]; places?: string[]; lore?: string | string[];
+  /** Réplique de l'ennemi, en katakana comme en jeu. */
+  kana?: { text: string; meaning: string };
 }
 export interface Spell {
   id: string; slot: string; name: string; icon: string; status: Status; sources: string[]; description: string;

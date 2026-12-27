@@ -8,15 +8,23 @@
     },
     {
       "title": "Où le trouver",
-      "text": "En Aventure, à un [[poi:monde-1.meditation|lieu de méditation]], une porte vers le monde astral. Aucun combat : il suffit d'avoir atteint le niveau 5. En Arène, Flora les présente dans une salle magique, à l'étage où le groupe passe niveau 5."
+      "text": "En Aventure, à un [[poi:monde-1.meditation|lieu de méditation]], une porte vers le monde astral. Aucun combat : il suffit d'avoir atteint le niveau 5. En Arène, Flora les présente dans une salle à elle, entre l'étage 8 et le village."
     },
     {
       "title": "Ce qu'il apporte",
-      "text": "Son attaque légère pose un état bien à lui dès le niveau 1. Il a aussi deux sorts, l'un pour attaquer, l'autre utilitaire, et deux passifs. Il doit aider sans devenir trop fort."
+      "text": "Dès le niveau 1, son attaque légère pose un état bien à lui, toutes les 35 à 40 s selon le compagnon. Il a aussi deux sorts, l'un pour attaquer, l'autre utilitaire, et deux passifs. Il doit aider sans devenir trop fort."
     },
     {
       "title": "Le faire grandir",
       "text": "Il a 5 niveaux. On le monte avec la [[item:sucrerie-elfique|sucrerie elfique]] en Aventure et le [[item:c-panier|panier garni du compagnon]] en Arène."
+    },
+    {
+      "title": "L'ultime sur ordre",
+      "text": "Le sort du niveau 5 ne part jamais tout seul. Quand il est prêt, cela se voit sur le compagnon et sur sa barre de vie : son maître va à lui et appuie sur Interagir (F)."
+    },
+    {
+      "title": "Points de vie au départ",
+      "text": "Golem de terre 130, Isma 110, Salamandre 100, Ivalera 90, Puck 80."
     },
     {
       "title": "Au combat",
@@ -25,6 +33,14 @@
     {
       "title": "À terre",
       "text": "Personne ne peut le relever : il revient avec toute sa vie après 60 s de combat. Hors combat, ce temps et ses recharges ne passent pas."
+    },
+    {
+      "title": "En changer",
+      "text": "Le marchand de l'arène vend un [[item:c-compagnon|nouveau compagnon]] pour 2 000 or. Il remplace l'ancien, dont les bonus sont perdus."
+    },
+    {
+      "title": "À l'étude",
+      "text": "Dans chaque compagnon, choisir entre deux voies qui décideraient de l'état qu'il inflige."
     }
   ],
   "levels": [
@@ -65,7 +81,9 @@
       "status": "draft",
       "icon": "bless-elfe",
       "description": [
-        "L'elfe qui accompagne [[hero:guts|Guts]]. C'est un compagnon, pas un héros jouable."
+        "L'elfe qui accompagne [[hero:guts|Guts]]. C'est un compagnon, pas un héros jouable.",
+        "80 points de vie au départ.",
+        "Au niveau 4 : quand un allié ou le Skull Knight relève son maître, Puck lui rend 20 % de vie max en plus, et 10 % aux alliés."
       ],
       "passive": "",
       "stats": [],
@@ -81,7 +99,8 @@
       "status": "draft",
       "icon": "bless-elfe",
       "description": [
-        "L'elfe de [[hero:schierke|Schierke]]. Son rôle exact reste à définir."
+        "L'elfe de [[hero:schierke|Schierke]]. Son rôle exact reste à définir.",
+        "90 points de vie au départ."
       ],
       "passive": "",
       "stats": [],
@@ -94,7 +113,8 @@
       "status": "draft",
       "icon": "gel",
       "description": [
-        "Son rôle exact reste à définir."
+        "Elle se bat avec une canne à pêche, un trident et un harpon : elle change d'arme selon le sort. Le reste de son rôle est à définir.",
+        "110 points de vie au départ."
       ],
       "state": "gel",
       "passive": "",
@@ -107,7 +127,8 @@
       "status": "draft",
       "icon": "brulure",
       "description": [
-        "Son rôle exact reste à définir."
+        "Son rôle exact reste à définir.",
+        "100 points de vie au départ."
       ],
       "state": "brulure",
       "passive": "",
@@ -120,7 +141,8 @@
       "status": "wip",
       "icon": "bouclier",
       "description": [
-        "Façonné par Flora dans la terre et les racines, ce petit golem de 1,25 m combat à côté de son maître. Il empoisonne, renverse les groupes, puis dresse un arbre astral que son maître abat sur l'ennemi. C'est le compagnon qui a le plus de vie."
+        "Façonné par Flora dans la terre et les racines, ce petit golem de 1,25 m combat à côté de son maître. Il empoisonne, renverse les groupes, puis dresse un arbre astral que son maître abat sur l'ennemi. C'est le compagnon qui a le plus de vie.",
+        "Il commence chaque combat ses sorts prêts, lance son onde dès qu'il le peut, puis enchaîne ses coups de marteau."
       ],
       "passive": "",
       "stats": [],
@@ -176,7 +198,7 @@
             },
             {
               "label": "Recharge",
-              "value": "4,5 s"
+              "value": "3,5 s"
             }
           ],
           "details": []
@@ -203,7 +225,8 @@
             }
           ],
           "details": [
-            "Tant qu'il est empoisonné, l'ennemi met 1 s de plus (60 images) à se remettre après chacune de ses attaques."
+            "Tant qu'il est empoisonné, l'ennemi met 1 s de plus (60 images) à se remettre après chacune de ses attaques.",
+            "À l'étude, pour une élite, un apôtre ou un boss : 0,5 s de plus (30 images) au lieu d'une seconde."
           ]
         },
         {
@@ -212,7 +235,7 @@
           "kind": "Passif",
           "name": "Terre nourricière",
           "icon": "sort-soutien",
-          "description": "L'Empoisonnement posé par le Golem ou par son maître dure plus longtemps et fait plus mal.",
+          "description": "L'Empoisonnement posé par le Golem ou par son maître dure plus longtemps et fait plus mal, et la terre soigne le Golem.",
           "figures": [
             {
               "label": "Durée",
@@ -221,6 +244,10 @@
             {
               "label": "Dégâts du poison",
               "value": "+50 %"
+            },
+            {
+              "label": "Vie rendue au Golem",
+              "value": "2 % par seconde"
             }
           ],
           "details": [
@@ -289,7 +316,7 @@
           "kind": "Sort utilitaire",
           "name": "Arbre astral",
           "icon": "astral",
-          "description": "Il lève les bras et un arbre de lumière sort de terre. Son maître le frappe trois fois : l'arbre est coupé et tombe sur l'ennemi.",
+          "description": "Sur l'ordre de son maître (Interagir, F), il lève les bras et un arbre de lumière de 6 m sort de terre. Son maître le frappe trois fois : l'arbre est coupé et tombe sur l'ennemi.",
           "figures": [
             {
               "label": "Dégâts",
@@ -320,7 +347,8 @@
             "Seul son maître peut frapper l'arbre. Comptent les coups légers et les sorts différents, jamais les dégâts sur la durée.",
             "Les dégâts touchent le long du tronc (6 m sur 4 m) et dans l'onde autour de sa couronne.",
             "Les héros et les compagnons pris dans cette zone reçoivent le bouclier.",
-            "Sans ses trois coups, l'arbre disparaît au bout de 15 s."
+            "Sans ses trois coups, l'arbre disparaît au bout de 15 s.",
+            "Au troisième coup, une onde de runes vertes et bleues s'ouvre et le sol fleurit."
           ]
         }
       ],
@@ -330,7 +358,7 @@
         "Frapper en premier l'ennemi à empoisonner : le Golem suit la cible de son maître.",
         "La Puissance du maître renforce son poison, son onde et son arbre."
       ],
-      "look": "Terre sèche et claire, parcourue de runes vertes. Il se couvre de feuillage et de runes à chaque niveau, jusqu'à la spirale du dos et la couronne de fougères du niveau 5."
+      "look": "Terre sèche et claire, parcourue de runes vertes qui battent. Six feuilles au niveau 1, les yeux allumés au niveau 2, les triangles du torse et une cape d'épaules au niveau 3, une ceinture de feuilles au niveau 4, la spirale du dos et la couronne de fougères au niveau 5."
     }
   ]
 }

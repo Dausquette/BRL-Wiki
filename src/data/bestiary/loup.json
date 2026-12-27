@@ -52,5 +52,9 @@
   "related": [
     "mob:chevreuil"
   ],
-  "places": []
+  "places": [],
+  "kana": {
+    "text": "ガルルル",
+    "meaning": "Grrrr !"
+  }
 }

@@ -5,10 +5,10 @@
   "name": "La tour de l'arène",
   "status": "wip",
   "statusLabel": "En cours de création",
-  "tagline": "Vingt étages de combats en salle, seul ou à quatre, avec des vies partagées.",
+  "tagline": "Trente étages de combats en salle, en trois actes, seul ou à quatre, avec des vies partagées.",
   "description": [
-    "Un mode de test à part : on gravit une tour étage par étage, trois vagues d'ennemis par salle, et l'on choisit des bonus entre deux combats. Ses règles ne changent rien à l'aventure.",
-    "Les bonus et les objets sont encore des emplacements vides, et les combats contre le baron Serpent et le comte ne sont pas encore en place."
+    "Un mode à part : on gravit une tour étage par étage, trois vagues d'ennemis par salle, et l'on choisit des bonus entre deux combats. Ses règles ne changent rien à l'aventure.",
+    "Entre deux étages, le groupe souffle dans un village japonais, où attendent les marchands. Les étages 21 à 30 sont en place mais pas encore équilibrés, et les combats contre le baron Serpent et le comte sont à venir."
   ],
   "rules": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "title": "Vagues",
-      "text": "Trois vagues par étage. En solo, jamais plus de 3 ennemis en même temps jusqu'à l'étage 10, 4 ensuite (hors invocations). Un renfort peut surgir sans prévenir, et les élites sont fréquents."
+      "text": "Trois vagues par étage. En solo, jamais plus de 3 ennemis en même temps jusqu'à l'étage 10, 4 ensuite (hors invocations). Un renfort peut surgir sans prévenir, et les élites sont fréquents. Au village, une bannière par vague montre les ennemis de l'étage à venir, élites cerclés de rouge et renforts compris."
     },
     {
       "title": "Étage gagné",
@@ -25,23 +25,35 @@
     },
     {
       "title": "Vies partagées",
-      "text": "4 vies pour le groupe. Un allié peut relever un héros à terre sans en dépenser. Sinon il revient seul au bout de 30 secondes, ou aussitôt par un double appui sur Esquive, pour une vie. Sans vie et tout le groupe à terre : retour à l'étage 1, tout est perdu. Aucun bonus n'en ajoute."
+      "text": "4 vies pour le groupe. Un allié peut relever un héros à terre sans en dépenser : il revient avec un tiers de sa vie. Sinon il revient seul au bout de 30 secondes, ou aussitôt par un double appui sur Esquive, pour une vie. Sans vie et tout le groupe à terre : retour à l'étage 1, tout est perdu. Aucun bonus n'en ajoute, sauf l'intervention du Skull Knight."
     },
     {
       "title": "Jauge d'or",
-      "text": "Une jauge part de 100 % à chaque vague et se vide plus ou moins vite selon la vie des ennemis. Plus la vague tombe vite, plus chaque joueur gagne d'or (la somme entière, sans partage). Pas de jauge contre un boss."
+      "text": "Une jauge part de 100 % à chaque vague et se vide plus ou moins vite selon la vie des ennemis. Plus la vague tombe vite, plus chaque joueur gagne d'or (la somme entière, sans partage). Une vague finie rapporte toujours au moins un tiers de son or. Pas de jauge contre un boss. Voir l'[[stat:gold|or gagné]]."
     },
     {
       "title": "Bonus entre les salles",
-      "text": "Un personnage sort de la porte et propose à chacun trois passifs, puis trois compétences bonus, puis trois objets : on en prend un de chaque. Passer la porte sans choisir tire au hasard. Après l'étage 8, Flora propose à la place un compagnon."
+      "text": "Un personnage sort de la porte et propose à chacun des bonus : on en prend un de chaque. Passer la porte sans choisir tire au hasard. Il propose 3 objets, 4 à partir de l'étage 10 et 5 à partir de l'étage 20, tous différents. Après l'étage 8, Flora propose un compagnon dans sa salle."
     },
     {
-      "title": "Marchand",
-      "text": "Après les étages 3, 6, 9, 12, 15 et 18, il propose 4 objets, les mêmes pour tous."
+      "title": "Marchands",
+      "text": "Après chaque étage, au village, deux marchands : celui des objets, avec sa charrette et sa mule, et le marchand magique, caché sous son voile, qui vend les consommables. On ne le voit qu'à moins de 5 m. Le premier propose 3 objets, puis 4 dès l'étage 9 et 5 dès l'étage 19."
+    },
+    {
+      "title": "La forge de Godo",
+      "text": "Une salle de plus après les étages 9, 18 et 27, avant le village. À chaque visite, Godo offre une force : +5 % de l'Attaque ou de la Puissance du moment, gardés jusqu'à la fin. On peut en payer deux autres : 250 or, puis le double à chaque force déjà payée. Dehors, dans un pré de nuit, 40 épées sont plantées sur une colline pour les morts de la bande du Faucon."
+    },
+    {
+      "title": "Le portail astral",
+      "text": "Au village, près de la sortie, aux étages 11 et 22 seulement : un combat facultatif, tiré au hasard, pour un coffre d'objets magnifiques."
     },
     {
       "title": "Élites et hordes",
-      "text": "Les élites sont bien plus grands, plus résistants, frappent plus fort et de plus loin. Les hordes ont moins de vie."
+      "text": "Les élites sont bien plus grands, plus résistants, frappent plus fort et de plus loin, avec des recharges 25 % plus courtes. Un même ennemi des tiers 1 à 3 est élite trois fois au plus par partie. Les hordes ont moins de vie."
+    },
+    {
+      "title": "Boss",
+      "text": "Un boss se bat toujours d'abord sous sa forme humaine, puis sous sa forme d'apôtre."
     },
     {
       "title": "Montée en difficulté",
@@ -53,7 +65,7 @@
     },
     {
       "title": "Fatigue et épuisement",
-      "text": "Les ennemis ont une jauge de fatigue, remplie surtout par les parades et un peu par les coups. Pleine, l'ennemi est épuisé 20 secondes : armure réduite de 80 %, vitesse réduite de 25 %, récupération et recharges plus longues. Aucun bonus n'allonge l'épuisement."
+      "text": "Les ennemis ont une jauge de fatigue, remplie surtout par les parades et un peu par les coups. Pleine, l'ennemi est [[state:epuisement|épuisé]] 20 secondes : 80 % d'armure en moins, 60 % pour un élite, 40 % pour un apôtre. Sa vitesse tombe de 60 % puis revient peu à peu. Un boss n'est épuisé que 10 secondes. Aucun bonus n'allonge l'épuisement."
     },
     {
       "title": "Entraves",
@@ -69,13 +81,49 @@
     },
     {
       "title": "Héros",
-      "text": "Deux charges d'esquive avec leur propre recharge, dont une rendue par une parade réussie. La recharge après une parade ratée est plus courte, celle du coup lourd plus longue. Une parade parfaite, juste avant l'impact, rend 5 points de vie."
+      "text": "Une seule charge d'esquive, rendue aussi par une parade réussie ; la seconde viendra de l'arbre de compétences. La recharge après une parade ratée est plus courte, celle du coup lourd plus longue. Une parade parfaite, juste avant l'impact, rend 5 points de vie."
+    },
+    {
+      "title": "Recharges figées",
+      "text": "Hors combat, les recharges s'arrêtent : sorts, coup lourd, ultime et carreaux. Elles repartent au combat suivant. L'esquive, la parade et le coup léger se rechargent toujours."
+    },
+    {
+      "title": "Portes",
+      "text": "Chaque salle a une porte à son image : gothique au château, glace et neige, orgues de basalte au volcan, épave au bord de mer, runes chez les sorciers… Elle annonce la salle suivante."
+    },
+    {
+      "title": "Le village japonais",
+      "text": "Un village vallonné sous les cerisiers en fleur : maisons aux tuiles vert bleu, étang à carpes, jardins. Une fois sur deux, il y fait nuit. Au loin, le mont Fuji."
+    },
+    {
+      "title": "L'entrée et le sanctuaire",
+      "text": "Une porte en haut de l'escalier d'eau, gardée par deux chevaliers de pierre. Des toriis rouges, de bois verni et de pierre blanche ; des étals d'amulettes et de parchemins devant le grand temple."
+    },
+    {
+      "title": "Le jardin aux bonsaïs",
+      "text": "Un chemin de pierres plates et de mousse, bordé de treize statues de sages moussues, et un petit bassin à deux étages avec nénuphars et grenouille. Près de la sortie, une petite fontaine au penseur."
+    },
+    {
+      "title": "La grande tombe",
+      "text": "Un cimetière de dix tombes et vingt statues moussues. À la grande tombe, chaque joueur lit son nombre de morts, en arène et en aventure."
+    },
+    {
+      "title": "Le château",
+      "text": "Une terrasse avec une fontaine au cheval cabré et une porte dorée, une tour carrée à créneaux où l'on monte par le chemin de ronde, et un grand salon au sol en damier. Le temple et le salon sont encore vides."
+    },
+    {
+      "title": "Se recueillir",
+      "text": "Avec la touche Interagir, le héros monte sur la rambarde, adossé au pot de fleurs, face à la lune ou au mont Fuji."
+    },
+    {
+      "title": "Les salles à venir",
+      "text": "Dix-sept salles toutes différentes sont en préparation : volcan, verre, arcanes, temple, neige, caverne à stalagmites, marécage, jungle maya, cimetière, mine abandonnée, plage à l'épave, bibliothèque, abysse, terrasse de château, Éclipse, toits de cathédrale sous l'orage et canyons. La [[mob:necromancienne]] aura la sienne, ronde, sur un abîme."
     }
   ],
   "facts": [
     {
       "label": "Étages",
-      "value": "20, plus le palier d'entrée"
+      "value": "30 en trois actes de dix, plus le palier d'entrée"
     },
     {
       "label": "Joueurs",
@@ -91,18 +139,27 @@
     },
     {
       "label": "Boss",
-      "value": "Nécromancienne (5), Sir Bayrou apôtre (10) ; baron Serpent (15) et comte (20) à venir"
+      "value": "Nécromancienne (5, 23 et 30), Sir Bayrou (10) ; baron Serpent (15) et comte (20) à venir"
     },
     {
       "label": "Décors",
       "value": "Caverne, montagne, neige, marécage, forêt, canyon, rues de Koka, bord de mer, tombeau, mairie, terres arides, salle des arcanes, volcan, temple, salle de verre et étoile volcanique"
+    },
+    {
+      "label": "Forge de Godo",
+      "value": "Après les étages 9, 18 et 27"
     }
   ],
   "npcs": [
     {
+      "id": "voyageur",
+      "name": "Le voyageur",
+      "role": "Accueille le groupe au départ, avant l'étage 1."
+    },
+    {
       "id": "godo",
       "name": "Godo",
-      "role": "Accueille le groupe au départ, avant l'étage 1."
+      "role": "Dans sa forge, avec Rickert, après les étages 9, 18 et 27."
     },
     {
       "id": "kristof",
@@ -117,26 +174,39 @@
     {
       "id": "habitants",
       "name": "Les habitants de Koka",
-      "role": "Voyageur, moine, bourgmestre, enfants des rues… Sur la plupart des paliers, l'un des deux personnages prévus est tiré à chaque partie et remet les bonus."
+      "role": "Voyageur, moine, bourgmestre, enfants des rues… Sur la plupart des paliers, l'un des deux personnages prévus est tiré à chaque partie et remet les bonus, puis vaque à ses occupations au village."
     },
     {
       "id": "flora",
       "name": "Flora",
-      "role": "Dans une salle magique, après l'étage 8 : elle propose à chaque joueur 2 compagnons, on en garde un."
+      "role": "Dans une salle à elle, entre l'étage 8 et le village : elle propose à chaque joueur 2 compagnons, on en garde un."
     },
     {
       "id": "marchand",
-      "name": "Le marchand",
-      "role": "Tient boutique tous les trois étages. D'autres marchands de Koka prennent sa place aux étages 6, 9, 12 et 15."
+      "name": "Les marchands",
+      "role": "Au village, après chaque étage : l'un vend des objets, l'autre des consommables. Celui-ci ne propose jamais un consommable inutilisable tout de suite."
+    },
+    {
+      "id": "vargas",
+      "name": "Vargas",
+      "role": "Après l'étage 20, une fois le comte vaincu."
     }
   ],
   "floorNotes": {
-    "etage-05": "La [[mob:necromancienne]], seule dans une grande salle en étoile de roche volcanique.",
+    "etage-05": "La [[mob:necromancienne]], seule. Une grande salle ronde sur un abîme, aux dalles fendues de failles violettes, lui est préparée.",
     "etage-08": "Un [[mob:paysan-goule]] seul, qui devient l'[[mob:apotre-mante]].",
-    "etage-10": "[[mob:sir-bayrou-apotre]] seul, directement sous sa forme d'apôtre.",
+    "etage-10": "[[mob:sir-bayrou]], d'abord sous sa forme humaine, puis en [[mob:sir-bayrou-apotre|apôtre]].",
     "etage-14": "Un [[mob:chasseur]] seul, qui devient le [[mob:fauve-corrompu]].",
     "etage-15": "[[mob:baron-serpent]] : combat à venir, l'étage est pour l'instant passé sans récompense.",
-    "etage-20": "[[mob:comte]] : combat à venir, l'étage est pour l'instant passé sans récompense."
+    "etage-20": "[[mob:comte]] : combat à venir, l'étage est pour l'instant passé sans récompense.",
+    "etage-07": "Le [[mob:commandant-komodo]] ouvre l'étage à lui seul : à sa mort, trois petits soldats reptiles prennent la suite.",
+    "etage-09": "Palier suivant : la forge de Godo, puis le village.",
+    "etage-18": "Palier suivant : la forge de Godo, puis le village.",
+    "etage-23": "La [[mob:necromancienne]] revient, dans la même salle.",
+    "etage-25": "Le [[mob:paysan-goule]] puis le [[mob:chasseur]], et ce qu'ils cachent.",
+    "etage-26": "Une plage est préparée pour cet étage : l'épave d'un navire sur un brise-lames, et la mer à l'est.",
+    "etage-27": "Palier suivant : la forge de Godo, puis le village.",
+    "etage-30": "Dernier étage : la [[mob:necromancienne]], l'[[mob:apotre-mante]] puis le [[mob:fauve-corrompu]]."
   },
   "sketch": {
     "kind": "tour",

@@ -139,7 +139,8 @@
     "duration": "5 s",
     "summary": "Se déclenche à 4 états différents en même temps.",
     "rules": [
-      "+50 % de fatigue, boucliers cassés, sweet spots +50 % pendant 10 s. Un état de plus : 150 % Attaque + 200 % Puissance. Puis 5 s sans état."
+      "+50 % de fatigue, boucliers cassés, sweet spots +50 % pendant 10 s. Un état de plus : 150 % Attaque + 200 % Puissance. Puis 5 s sans état.",
+      "Une trombe d'encre noire tombe du ciel, explose et recouvre l'ennemi de la tête aux pieds en 0,3 s."
     ],
     "color": "#c23a2a"
   },
@@ -153,8 +154,8 @@
     "rules": [
       "Sur un ennemi : surtout par une [[spell:guts.sort-de-parade|parade]] réussie sur un coup étourdissant ; parer plusieurs coups d'une même série l'allonge.",
       "Sur un héros : par certains coups, comme la charge du [[mob:sanglier]] ou le sceau de la [[mob:necromancienne]].",
+      "Un héros jeté contre un mur est étourdi aussi : 1,5 s par la [[mob:goule-charognard]], 2 s par le [[mob:commandant-komodo]].",
       "En [[map:arene|mode Arène]], par coup reçu : [[mob:troll-cailloux]] (crochet du droit) 0,4 s ; [[mob:moine-oublie]] (écrasement) 2 s.",
-      "En [[map:arene|mode Arène]], par coup reçu : [[mob:troll-cailloux]] (crochet du droit) 0,4 s ; [[mob:moine-oublie]] (écrasement) 0,5 s.",
       "Il interrompt un sort en préparation.",
       "La [[stat:res]] le raccourcit.",
       "En [[map:arene|mode Arène]], un héros étourdi ne peut pas l'être de nouveau pendant 3 s."
@@ -172,7 +173,7 @@
     "rules": [
       "Sur un ennemi : Guts ralentit de 25 % avec l'[[spell:guts.sort-projectile|arbalète]] pendant 1,5 s, 25 à 50 % avec le [[spell:guts.sort-de-controle|canon]] pendant 3 s.",
       "Sur un héros : par certaines créatures. La [[stat:ten]] en réduit la force.",
-      "En [[map:arene|mode Arène]], par coup reçu : [[mob:loup]] (morsure) 20 %, 1,5 s ; [[mob:mort-vivant-guerrier]] (coup d'épée) 20 %, 2 s ; [[mob:sanglier]] (charge) 30 %, 2,5 s ; [[mob:garde-fantassin]] (coup d'épée) 25 %, 2,5 s ; [[mob:apotre-mante]] (faux jaillissantes) 30 %, 5 s.",
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:loup]] (morsure) 20 %, 1,5 s ; [[mob:mort-vivant-guerrier]] (coup d'épée) 20 %, 2 s ; [[mob:sanglier]] (charge) 30 %, 2,5 s ; [[mob:garde-fantassin]] (coup d'épée) 25 %, 2,5 s ; [[mob:fauve-corrompu]] (coup de queue) 30 %, 5 s ; [[mob:apotre-mante]] (faux jaillissantes) 30 %, 5 s.",
       "Les ralentissements ne s'additionnent pas : seul le plus fort compte."
     ],
     "color": "#6f9fb8",
@@ -187,7 +188,7 @@
     "summary": "Le héros attaque moins vite.",
     "rules": [
       "Baisse la [[stat:aspd|vitesse d'attaque]] du héros de 10 à 30 %, en [[map:arene|mode Arène]] seulement.",
-      "En [[map:arene|mode Arène]], par coup reçu : [[mob:fantome]] (traversée) 10 %, 2 s ; [[mob:cobra]] (morsure en ruée) 15 %, 2,5 s ; [[mob:garde-lancier-porte]] (estoc de la garde royale) 25 %, 3 s ; [[mob:goule-soigneuse]] (crachat de vomi) 20 %, 4 s ; [[mob:apotre-mante]] (dernier coup de faux) 30 %, 6 s.",
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:fantome]] (traversée) 10 %, 2 s ; [[mob:cobra]] (morsure en ruée) 15 %, 2,5 s ; [[mob:paysan-goule]] (bond) 20 %, 3 s ; [[mob:garde-lancier-porte]] (estoc de la garde royale) 25 %, 3 s ; [[mob:goule-soigneuse]] (crachat de vomi) 20 %, 4 s ; [[mob:fauve-corrompu]] (gueules du sol) 25 %, 5 s ; [[mob:apotre-mante]] (dernier coup de faux) 30 %, 6 s.",
       "Elle ne se cumule pas : seule la plus forte compte."
     ],
     "color": "#a08fb0",
@@ -202,7 +203,7 @@
     "summary": "L'armure du héros est divisée par 2.",
     "rules": [
       "Des ennemis l'infligent, en [[map:arene|mode Arène]] seulement.",
-      "En [[map:arene|mode Arène]], par coup reçu : [[mob:mort-vivant-archer]] (tir à l'arc) 2 s ; [[mob:goule-volante]] (coup de langue) 5 s ; [[mob:egorgeur]] (coup à la gorge) 5 s ; [[mob:chef-des-brigands]] (bond en ciseau) 5 s."
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:mort-vivant-archer]] (tir à l'arc) 2 s ; [[mob:goule-volante]] (coup de langue) 5 s ; [[mob:egorgeur]] (coup à la gorge) 5 s ; [[mob:chef-des-brigands]] (bond en ciseau) 5 s ; [[mob:fauve-corrompu]] (ruée et morsure) 5 s."
     ],
     "color": "#c08a5a",
     "target": "heros"
@@ -212,11 +213,11 @@
     "name": "Infortune",
     "kind": "entrave",
     "status": "ready",
-    "duration": "10 à 12 s",
+    "duration": "6 à 12 s",
     "summary": "Les chances de critique du héros sont divisées par 4.",
     "rules": [
       "Des ennemis l'infligent, en [[map:arene|mode Arène]] seulement.",
-      "En [[map:arene|mode Arène]], par coup reçu : [[mob:chef-des-brigands]] (ciseau du serpent) 10 s ; [[mob:garde-lancier]] (estoc de lance) 10 s ; [[mob:necromancienne]] (laser) 12 s ; [[mob:apotre-mante]] (faux jaillissantes) 12 s."
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:goule-charognard]] (saisie) 6 s ; [[mob:commandant-komodo]] (garde aux cornes) 8 s ; [[mob:chef-des-brigands]] (ciseau du serpent) 10 s ; [[mob:garde-lancier]] (estoc de lance) 10 s ; [[mob:fauve-corrompu]] (griffe) 10 s ; [[mob:apotre-mante]] (faux jaillissantes) 12 s."
     ],
     "color": "#7f9a6a",
     "target": "heros"
@@ -230,7 +231,7 @@
     "summary": "L'Attaque et la Puissance du héros sont divisées par 3.",
     "rules": [
       "Des ennemis l'infligent, en [[map:arene|mode Arène]] seulement.",
-      "En [[map:arene|mode Arène]], par coup reçu : [[mob:troll-fourche]] (estoc de fourche) 3 s ; [[mob:avorton]] (zone mobile) tant que vous restez dedans ; [[mob:garde-lancier-porte]] (estoc de la garde royale) 3 s ; [[mob:goule-soigneuse]] (crachat de vomi) 4 s ; [[mob:fauve-corrompu]] (traque dans l'ombre) 4 s."
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:troll-fourche]] (estoc de fourche) 3 s ; [[mob:avorton]] (zone mobile) tant que vous restez dedans ; [[mob:garde-lancier-porte]] (estoc de la garde royale) 3 s ; [[mob:moine-oublie]] (lasso) 3 s ; [[mob:goule-soigneuse]] (crachat de vomi) 4 s ; [[mob:fauve-corrompu]] (plongée et croc) 4 s."
     ],
     "color": "#9a8f86",
     "target": "heros"
@@ -240,11 +241,12 @@
     "name": "Aveuglé",
     "kind": "entrave",
     "status": "ready",
-    "duration": "2 s",
-    "summary": "Un voile blanc cache la vue un court instant.",
+    "duration": "0,5 à 2 s",
+    "summary": "Comme une lampe torche en plein visage : un soleil pâle au milieu de l'écran, les bords noirs.",
     "rules": [
       "Seuls les ennemis l'infligent, jamais un héros. Il ne ralentit pas.",
-      "En [[map:arene|mode Arène]], par coup reçu : [[mob:paysan-goule]] (coup de serpe) 2 s.",
+      "Il recouvre toute l'interface, 2 s au plus selon qui le lance.",
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:paysan-goule]] (coup de serpe) 2 s ; [[mob:necromancienne]] (laser et première onde du sceau) 0,5 s.",
       "Ce sera aussi le cas des elfes hostiles, prévus au monde 2, sans signal : il doit surprendre."
     ],
     "color": "#f1e6b0",
@@ -267,15 +269,33 @@
     "target": "heros"
   },
   {
+    "id": "sceau",
+    "name": "Sort scellé",
+    "kind": "entrave",
+    "status": "ready",
+    "duration": "60 s",
+    "summary": "Un des sorts du héros est fermé pendant une minute.",
+    "rules": [
+      "Infligé par la [[mob:fauve-corrompu|meute d'ombres du fauve corrompu]], quand un de ses chiens touche.",
+      "Il ferme le coup lourd, le sort projectile ou le sort de contrôle : celui qui a le plus de points dans l'arbre de compétences.",
+      "Jamais l'esquive, la parade, le Courage, l'ultime ni le coup léger."
+    ],
+    "color": "#6d6a8f",
+    "target": "heros"
+  },
+  {
     "id": "epuisement",
     "name": "Épuisement",
     "kind": "entrave",
     "status": "ready",
-    "duration": "20 s",
-    "summary": "Un ennemi à bout de forces perd 80 % de son armure.",
+    "duration": "20 s, 10 s pour un boss",
+    "summary": "Un ennemi à bout de forces perd une grande part de son armure.",
     "rules": [
       "Propre au [[map:arene|mode Arène]] : la jauge de [[stat:fat]] d'un ennemi se remplit surtout avec les parades, un peu avec les coups.",
-      "Vitesse réduite de 25 %, récupération et recharges plus longues."
+      "Armure perdue : 80 % pour un ennemi ordinaire, 60 % pour un élite, 40 % pour un apôtre ou la [[mob:necromancienne]].",
+      "Vitesse de déplacement : −60 %, puis elle revient de 3 % par seconde et redevient pleine à la fin. Récupération et recharges plus longues.",
+      "[[mob:sir-bayrou|Sir Bayrou]], le [[mob:baron-serpent|baron Serpent]] et le [[mob:comte]] ne sont épuisés que 10 s : 40 % d'armure en moins et vitesse à −30 %.",
+      "Ensuite, 10 s pendant lesquelles l'ennemi ne gagne aucune fatigue."
     ],
     "color": "#b08a5e",
     "target": "ennemis"

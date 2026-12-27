@@ -1,0 +1,50 @@
+{
+  "id": "chien-de-chasse",
+  "gameId": "Enemy_Hound",
+  "name": "Chien de chasse",
+  "status": "ready",
+  "rank": "summon",
+  "tier": 1,
+  "worlds": [
+    1
+  ],
+  "family": "Gardes du comte",
+  "tagline": "Lâché par trois, il ne quitte plus jamais sa proie.",
+  "description": [
+    "L'[[mob:garde-arbaletrier|arbalétrier du comte]] en retient trois au bout de leurs laisses, puis les lâche une seule fois par combat.",
+    "Peu solide, mais rapide : il poursuit sa cible jusqu'au bout et n'a qu'une attaque."
+  ],
+  "model": "chien-de-chasse",
+  "states": [],
+  "summonedBy": [
+    "mob:garde-arbaletrier"
+  ],
+  "moves": [
+    {
+      "id": "morsure",
+      "name": "Bond et morsure",
+      "kind": "dash",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Hound_Bite"
+      ],
+      "description": "Il s'élance juste avant de mordre, sur une marque grise. Une parade l'étourdit.",
+      "states": []
+    }
+  ],
+  "tips": [
+    "Un combo léger suffit : débarrassez-vous des trois avant de revenir à leur maître.",
+    "Parez au départ du bond : la morsure tombe aussitôt."
+  ],
+  "notes": [
+    "Il a la même vie quel que soit le nombre de joueurs."
+  ],
+  "related": [
+    "mob:garde-arbaletrier",
+    "mob:loup"
+  ],
+  "kana": {
+    "text": "ガルルル",
+    "meaning": "Grrrr !"
+  }
+}

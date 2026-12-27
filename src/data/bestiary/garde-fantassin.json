@@ -9,9 +9,9 @@
     1
   ],
   "family": "Gardes de Koka",
-  "tagline": "Une épée courte, aucun sort, mais il ne fuit jamais.",
+  "tagline": "Une épée, un pommeau, aucun sort, mais il ne fuit jamais.",
   "description": [
-    "Le plus léger des gardes de Koka : tabard, camail et épée courte, sans écu. On le trouve dans les rondes du faubourg, devant la porte et à la taverne.",
+    "Le plus léger des gardes de Koka : tabard, camail et épée médiévale, tenue pointe en bas au repos, sans écu. On le trouve dans les rondes du faubourg, devant la porte et à la taverne.",
     "Entre deux coups, il reste en garde face à sa cible et ne recule que d'un pas quand on le serre de trop près."
   ],
   "model": "garde-fantassin",
@@ -31,10 +31,21 @@
       "states": [
         "ralentissement"
       ]
+    },
+    {
+      "id": "coup-de-pommeau",
+      "name": "Coup de pommeau",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_GuardFootman_Pommel"
+      ],
+      "description": "À moins de 1,50 m, il frappe du pommeau et vous repousse d'un mètre. Une parade l'étourdit. Recharge de 8 s.",
+      "states": []
     }
   ],
   "tips": [
-    "Parez son coup pour l'étourdir : il n'a rien d'autre.",
+    "Parez l'un ou l'autre de ses coups pour l'étourdir.",
     "En ville, frapper un seul garde attire toute sa ronde."
   ],
   "notes": [
@@ -46,5 +57,9 @@
   ],
   "places": [
     "monde-1.royaume-de-koka"
-  ]
+  ],
+  "kana": {
+    "text": "カカレ",
+    "meaning": "À l'attaque !"
+  }
 }

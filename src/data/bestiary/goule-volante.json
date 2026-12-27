@@ -59,8 +59,10 @@
       "name": "Crachat de vomi",
       "kind": "ranged",
       "parry": "unparryable",
-      "sources": [],
-      "description": "Elle crache un gros paquet de vomi qui se divise à 2,50 m en trois petits, dans un cône de 45°, jusqu'à 12 m. Le gros fait 16 dégâts, chaque petit 8. Préparation 42 images (0,7 s), récupération 36 images (0,6 s), recharge 10 s. Une esquive passe au travers.",
+      "sources": [
+        "MobSpells/Ghoul_Spit"
+      ],
+      "description": "Elle crache un gros paquet de vomi qui se divise à 2,50 m en trois petits, dans un cône de 45°, jusqu'à 12 m. Une esquive passe au travers.",
       "states": []
     }
   ],
@@ -82,7 +84,8 @@
     "monde-1.elfes-captifs",
     "monde-1.chateau-du-comte"
   ],
-  "notes": [
-    "Son crachat de vomi est en cours d'ajout : il n'est pas encore dans le jeu."
-  ]
+  "kana": {
+    "text": "キシャアア",
+    "meaning": "Kshaaa !"
+  }
 }

@@ -7,26 +7,35 @@
     "levels": 5,
     "paths": [
       {
-        "id": "etat",
+        "id": "chaos",
         "name": "Voie du Chaos",
         "state": "chaos",
-        "branches": 2
+        "branches": 5,
+        "steps": [
+          "Rang 1 : Onde (Attaque) ou Faille (Puissance)",
+          "Rang 2 : le coup lourd pose Chaos",
+          "Rang 3 : à définir",
+          "Rang 4 : un choix entre deux effets, à définir",
+          "Rang 5 : à définir"
+        ]
       },
       {
-        "id": "libre",
-        "name": "Voie sans état",
-        "branches": 2
+        "id": "degats",
+        "name": "Voie des Dégâts",
+        "branches": 5,
+        "steps": [
+          "Rang 1 : Onde (Attaque) ou Faille (Puissance)",
+          "Rang 2 : des dégâts en plus",
+          "Rang 3 : à définir",
+          "Rang 4 : un choix entre deux effets, à définir",
+          "Rang 5 : à définir"
+        ]
       }
     ],
     "upgrades": [
-      "Vortex de la faille : attire les ennemis (6 m, 1,5 s, moitié sur boss et élites)"
+      "Le coup lourd est le seul dont les dégâts monteront avec le temps de charge, par une de ses voies."
     ],
-    "ideas": [
-      "voie sans état : coup lourd étourdissant",
-      "double onde",
-      "faille persistante",
-      "faille coop"
-    ],
+    "ideas": [],
     "stats": [
       "heavy",
       "zone"
@@ -35,97 +44,91 @@
   },
   {
     "id": "sort-projectile",
-    "name": "Sort projectile",
+    "name": "Arbalète ou canon",
     "spell": "sort-projectile",
     "status": "draft",
     "levels": 5,
     "paths": [
       {
-        "id": "etat",
-        "name": "Voie de Saignement",
+        "id": "arbalete",
+        "name": "Arbalète",
         "state": "saignement",
-        "branches": 2
+        "branches": 5,
+        "steps": [
+          "Rang 1 : l'arbalète et ses 3 carreaux (Attaque)",
+          "Rang 2 : Saignement ou Dégâts",
+          "Rang 3 : à définir",
+          "Rang 4 : à définir",
+          "Rang 5 : à définir"
+        ]
       },
       {
-        "id": "libre",
-        "name": "Voie sans état",
-        "branches": 2
+        "id": "canon",
+        "name": "Canon",
+        "state": "brulure",
+        "branches": 5,
+        "steps": [
+          "Rang 1 : le canon, 50 de rage par tir (Puissance)",
+          "Rang 2 : Brûlure ou Dégâts",
+          "Rang 3 : à définir",
+          "Rang 4 : à définir",
+          "Rang 5 : à définir"
+        ]
       }
     ],
     "upgrades": [
-      "Voie sans état, niveau 4, partagé avec le sort d'esquive : chaque esquive tire un carreau"
-    ],
-    "ideas": [
-      "carreau plus gros et perçant",
-      "coefficient de dégâts par rang",
-      "dégâts selon la distance, avec plus de charges",
-      "double tir"
-    ],
-    "stats": [
-      "ech",
-      "enb"
-    ],
-    "shared": true
-  },
-  {
-    "id": "sort-de-parade",
-    "name": "Sort de parade",
-    "spell": "sort-de-parade",
-    "status": "draft",
-    "levels": 3,
-    "paths": [
-      {
-        "id": "etat",
-        "name": "Voie de Saignement",
-        "state": "saignement",
-        "branches": 0
-      },
-      {
-        "id": "libre",
-        "name": "Voie sans état",
-        "branches": 0
-      }
-    ],
-    "upgrades": [
-      "Premier bonus d'une des deux voies : la [[stat:rip|riposte]], +10 % d'Attaque et de Puissance pendant 5 s après une parade réussie. La voie reste à choisir."
+      "Un seul des deux sorts : on choisit au rang 1.",
+      "Voie des Dégâts, commune aux deux, rang 5, Alternance : l'autre sort prend la place quand il n'y a plus de carreaux, ou moins de 50 de rage.",
+      "Deux des rangs de l'arbalète donnent chacun 2 carreaux de plus.",
+      "Une entrave viendra renforcer le canon, sans doute l'étourdissement."
     ],
     "ideas": [],
     "stats": [
-      "rip"
+      "ech",
+      "enb",
+      "cch",
+      "range"
     ],
     "shared": false
   },
   {
-    "id": "sort-de-controle",
-    "name": "Sort de contrôle",
-    "spell": "sort-de-controle",
+    "id": "passif",
+    "name": "Passif et coup léger",
+    "spell": "passif",
     "status": "draft",
-    "levels": 5,
+    "levels": 3,
     "paths": [
       {
-        "id": "etat",
-        "name": "Voie de Brûlure",
-        "state": "brulure",
-        "branches": 2
+        "id": "chaos",
+        "name": "Voie du Chaos",
+        "state": "chaos",
+        "branches": 3,
+        "steps": [
+          "Rang 1 : plus la vie de Guts est basse, plus il frappe fort",
+          "Rang 2 : à définir",
+          "Rang 3 : un choix entre deux effets"
+        ]
       },
       {
-        "id": "libre",
-        "name": "Voie sans état",
-        "branches": 2
+        "id": "rage",
+        "name": "Voie de Rage",
+        "branches": 3,
+        "steps": [
+          "Rang 1 : plus Guts a de rage, plus il frappe fort, et +1 % de chance de critique par tranche de 20 de rage",
+          "Rang 2 : à définir",
+          "Rang 3 : un choix entre deux effets"
+        ]
       }
     ],
-    "upgrades": [],
-    "ideas": [
-      "ralentissement et fatigue",
-      "zone de feu 5 s",
-      "2 charges",
-      "angle et portée"
+    "upgrades": [
+      "Le coup léger s'améliore par cet arbre.",
+      "Sacrifice, au rang 3, demandera une condition particulière, à définir."
     ],
+    "ideas": [],
     "stats": [
-      "fat",
-      "czone",
-      "cch",
-      "range"
+      "low",
+      "light",
+      "crit"
     ],
     "shared": false
   },
@@ -137,62 +140,112 @@
     "levels": 3,
     "paths": [
       {
-        "id": "etat",
-        "name": "Voie de Brûlure",
-        "state": "brulure",
-        "branches": 0
+        "id": "premier",
+        "name": "Premier choix",
+        "branches": 3,
+        "steps": [
+          "Rang 1 : acquis dès le départ",
+          "Rang 2 : à définir",
+          "Rang 3 : premier effet, à définir"
+        ]
       },
       {
-        "id": "libre",
-        "name": "Voie sans état",
-        "branches": 0
+        "id": "second",
+        "name": "Second choix",
+        "branches": 3,
+        "steps": [
+          "Rang 1 : acquis dès le départ",
+          "Rang 2 : à définir",
+          "Rang 3 : second effet, à définir"
+        ]
       }
     ],
     "upgrades": [
-      "Voie Brûlure, niveau 3 : Trait de flamme, la ruée légère lance un trait de feu de 8 m (50 % Attaque et Brûlure)",
-      "Voie sans état, niveau 4, partagé avec le sort projectile : chaque esquive tire un carreau"
+      "La seconde charge d'esquive s'obtiendra dans l'arbre.",
+      "Rang optionnel : demande l'esquive au rang 2 et l'arbalète au rang 1."
     ],
-    "ideas": [
-      "2 charges (déjà en jeu)"
-    ],
+    "ideas": [],
     "stats": [
       "dch",
       "dashl"
     ],
-    "shared": true
+    "shared": false
   },
   {
-    "id": "passif",
-    "name": "Passif",
-    "spell": "passif",
+    "id": "sort-de-parade",
+    "name": "Sort de parade",
+    "spell": "sort-de-parade",
     "status": "draft",
-    "levels": 5,
+    "levels": 3,
     "paths": [
       {
-        "id": "etat",
-        "name": "Voie du Chaos",
-        "state": "chaos",
-        "branches": 0
+        "id": "premier",
+        "name": "Premier choix",
+        "branches": 3,
+        "steps": [
+          "Rang 1 : acquis dès le départ",
+          "Rang 2 : premier effet, à définir",
+          "Rang 3 : à définir"
+        ]
       },
       {
-        "id": "libre",
-        "name": "Voie de Rage",
-        "branches": 0
+        "id": "second",
+        "name": "Second choix",
+        "branches": 3,
+        "steps": [
+          "Rang 1 : acquis dès le départ",
+          "Rang 2 : second effet, à définir",
+          "Rang 3 : à définir"
+        ]
       }
     ],
     "upgrades": [
-      "Chaos, niveau 3 : Marque de la Bête, le coup léger pose Chaos",
-      "Chaos : Coup parfait, un sweet spot pose 2 cumuls et +0,5 au critique",
-      "Rage : Courage furieux, le Courage garde la moitié de la jauge"
+      "La [[stat:rip|riposte]] viendra de cet arbre : +10 % d'Attaque et de Puissance pendant 5 s après une parade réussie.",
+      "Rang optionnel : demande la parade au rang 2 et le canon au rang 1."
     ],
-    "ideas": [
-      "Rage : jauge plus grande",
-      "Rage : passif qui exploite la rage"
-    ],
+    "ideas": [],
     "stats": [
-      "critd",
-      "shield",
-      "rsize"
+      "rip"
+    ],
+    "shared": false
+  },
+  {
+    "id": "sort-soutien",
+    "name": "Sort soutien",
+    "spell": "sort-soutien",
+    "status": "draft",
+    "levels": 3,
+    "paths": [
+      {
+        "id": "premiere",
+        "name": "Première branche",
+        "branches": 3,
+        "steps": [
+          "Rang 1 : à définir",
+          "Rang 2 : à définir",
+          "Rang 3 : à définir"
+        ]
+      },
+      {
+        "id": "seconde",
+        "name": "Seconde branche",
+        "branches": 3,
+        "steps": [
+          "Rang 1 : à définir",
+          "Rang 2 : à définir",
+          "Rang 3 : à définir"
+        ]
+      }
+    ],
+    "upgrades": [
+      "Le Courage ne s'utilise qu'avec son rang 1.",
+      "Une seule des deux branches."
+    ],
+    "ideas": [],
+    "stats": [
+      "cour",
+      "ally",
+      "shield"
     ],
     "shared": false
   },
@@ -204,52 +257,34 @@
     "levels": 3,
     "paths": [
       {
-        "id": "etat",
-        "name": "Première voie",
-        "branches": 0
+        "id": "premiere",
+        "name": "Première branche",
+        "branches": 3,
+        "steps": [
+          "Rang 1 : à définir",
+          "Rang 2 : à définir",
+          "Rang 3 : à définir"
+        ]
       },
       {
-        "id": "libre",
-        "name": "Seconde voie",
-        "branches": 0
+        "id": "seconde",
+        "name": "Seconde branche",
+        "branches": 3,
+        "steps": [
+          "Rang 1 : à définir",
+          "Rang 2 : à définir",
+          "Rang 3 : à définir"
+        ]
       }
     ],
-    "upgrades": [],
-    "ideas": [
-      "refonte à venir : transformation plus rapide et moins longue",
-      "seul sort débloqué à un niveau, avec son arbre"
+    "upgrades": [
+      "Il se prend à partir du niveau 5.",
+      "Une seule des deux branches.",
+      "La Frénésie du fauve sera refaite."
     ],
-    "stats": [],
-    "shared": false
-  },
-  {
-    "id": "sort-soutien",
-    "name": "Sort soutien",
-    "spell": "sort-soutien",
-    "status": "draft",
-    "levels": 3,
-    "paths": [
-      {
-        "id": "etat",
-        "name": "Première voie",
-        "branches": 0
-      },
-      {
-        "id": "libre",
-        "name": "Seconde voie",
-        "branches": 0
-      }
-    ],
-    "upgrades": [],
-    "ideas": [
-      "zone de ralliement",
-      "bouclier et vitesse",
-      "bouclier qui grandit"
-    ],
+    "ideas": [],
     "stats": [
-      "cour",
-      "ally",
-      "shield"
+      "ult"
     ],
     "shared": false
   }

@@ -105,7 +105,8 @@
           "formula": [
             "La même pour toutes les jauges du héros.",
             "La zone verte commence toujours au même moment : seule sa fin bouge.",
-            "La vitesse d'attaque ne la change pas."
+            "La vitesse d'attaque ne la change pas.",
+            "Aucun objet ni aucune bénédiction ne l'agrandit."
           ],
           "common": true
         },
@@ -119,7 +120,8 @@
           "formula": [
             "Multiplie la part de stat du coup, à pleine charge. Pas ses dégâts de base.",
             "Concerne le 4e coup léger, le coup lourd, le tourbillon et le canon.",
-            "Un sweet spot réussi raccourcit aussi la récupération et rapporte de la rage à Guts."
+            "Un sweet spot réussi raccourcit aussi la récupération et rapporte de la rage à Guts.",
+            "En arène, ×2,5 au plus, tous bonus réunis."
           ],
           "common": true
         }
@@ -138,7 +140,8 @@
           "format": "num",
           "cap": "Health",
           "formula": [
-            "Chaque tranche complète de 25 de vie donne aussi 2,5 % de résistance aux effets."
+            "Chaque tranche complète de 25 de vie donne aussi 2,5 % de résistance aux effets.",
+            "Relevé par un allié, un héros revient avec un tiers de sa vie, en Aventure comme en Arène."
           ]
         },
         {
@@ -285,11 +288,12 @@
           "id": "dch",
           "name": "Charges d'esquive",
           "summary": "Nombre d'esquives en réserve.",
-          "guts": "2",
-          "serpico": "2",
+          "guts": "1",
+          "serpico": "1",
           "bounds": "1 à 5",
           "formula": [
-            "Une parade réussie rend une charge."
+            "Une parade réussie rend une charge.",
+            "La seconde s'obtiendra dans l'arbre de compétences."
           ]
         },
         {
@@ -337,10 +341,11 @@
           "id": "pw",
           "name": "Fenêtre de parade",
           "summary": "Temps autour de l'impact où la garde pare le coup.",
-          "guts": "6 images avant, 7 après (0,22 s)",
+          "guts": "7 images avant, 8 après (0,25 s)",
           "bounds": "0 à 15 images de chaque côté",
           "formula": [
-            "Les images après l'impact pardonnent une parade un peu tardive."
+            "Les images après l'impact pardonnent une parade un peu tardive.",
+            "Aucun objet ni aucune bénédiction ne l'agrandit."
           ],
           "common": true
         },
@@ -433,7 +438,8 @@
           "format": "num",
           "cap": "CrossbowBolts",
           "formula": [
-            "À 0 carreau, l'arbalète est bloquée jusqu'au prochain retour."
+            "À 0 carreau, l'arbalète est bloquée jusqu'au prochain retour.",
+            "En arène : 3 au départ, 4 de plus par l'arbre et jusqu'à 4 par la [[item:bandouliere]] : 11 au plus."
           ]
         },
         {
@@ -465,7 +471,8 @@
           "guts": "12 s",
           "bounds": "",
           "formula": [
-            "Une visée annulée ne consomme pas la recharge."
+            "Une visée annulée ne consomme pas la recharge.",
+            "Décidé, pas encore en jeu : chaque tir coûtera 50 de rage."
           ]
         },
         {
@@ -532,8 +539,10 @@
           "format": "sec",
           "formula": [
             "La durée compte après la transformation, la recharge après la fin de la Frénésie.",
-            "Demande une jauge de rage pleine, et la vide."
-          ]
+            "Demande une jauge de rage pleine, et la vide.",
+            "Elle sera refaite, et se prendra à partir du niveau 5 en arène."
+          ],
+          "status": "wip"
         },
         {
           "id": "ensbonus",
@@ -545,18 +554,6 @@
             "Vitesse de déplacement ×1,2 et vitesse d'attaque ×1,25.",
             "Gains de rage doublés.",
             "En échange, Guts est [[stat:vuln|vulnérable]]."
-          ]
-        },
-        {
-          "id": "rst",
-          "name": "Coup de rage",
-          "summary": "Vide la jauge pour renforcer les prochains coups, pendant la Frénésie seulement.",
-          "guts": "×1,5 à ×2,5",
-          "bounds": "jusqu'à ×3,5",
-          "formula": [
-            "Demande au moins 10 de rage. Plus la jauge est pleine, plus le bonus est fort.",
-            "Renforce 3 attaques, pendant 10 s au plus.",
-            "Multiplie tout le coup. Un coup renforcé ne rapporte pas de rage."
           ]
         }
       ],
@@ -634,11 +631,13 @@
           "id": "fatd",
           "name": "Durée de l'épuisement",
           "summary": "Le temps pendant lequel un ennemi épuisé est à ta merci.",
-          "guts": "20 s",
+          "guts": "20 s, 10 s pour un boss",
           "bounds": "0 à 60 s",
           "formula": [
-            "Il perd 80 % de son armure et 25 % de sa vitesse.",
-            "Il met 40 % de temps en plus à récupérer entre ses attaques."
+            "L'ennemi perd une part de son armure : 80 % s'il est ordinaire, 60 % pour un élite, 40 % pour un apôtre, un boss ou la nécromancienne.",
+            "Sa vitesse tombe de 60 %, puis revient de 3 % par seconde. Pour un boss : −30 %.",
+            "Il met 40 % de temps en plus à récupérer entre ses attaques.",
+            "Ensuite, 10 s sans gagner de fatigue."
           ]
         }
       ],
@@ -653,13 +652,14 @@
           "id": "gold",
           "name": "Or gagné",
           "summary": "Or reçu à la fin de chaque vague. Chaque joueur touche la somme entière.",
-          "guts": "(50 × vague + 5 × étage) × jauge",
+          "guts": "(80 × vague + 30 × étage) × jauge",
           "bounds": "",
           "formula": [
-            "Exemple : vague 3 de l'étage 10, jauge à 80 % : (150 + 50) × 0,8 = 160 or.",
+            "Exemple : vague 3 de l'étage 10, jauge à 80 % : (240 + 300) × 0,8 = 432 or.",
             "La jauge part de 100 % et se vide pendant la vague : finir vite paie plus.",
-            "Elle se vide en 10 s, plus 1 s par tranche de 15 points de vie à abattre, divisée par le nombre de joueurs.",
-            "Pas de jauge contre un boss : 150 or par joueur."
+            "Elle se vide en 10 s, plus 1 s par tranche de 10 points de vie à abattre, divisée par le nombre de joueurs.",
+            "Pas de jauge contre un boss : 150 or par joueur.",
+            "Au moins un tiers de l'or, même jauge vide. Chacun commence avec 250 or."
           ]
         },
         {
@@ -671,16 +671,16 @@
           "formula": [
             "À terre, un héros que personne ne relève revient seul après 30 s, pour une vie.",
             "Deux appuis rapides sur Esquive le font revenir tout de suite, pour une vie aussi.",
-            "Il revient avec la moitié de sa vie."
+            "Il revient avec la moitié de sa vie. Relevé par un allié : un tiers, sans dépenser de vie."
           ]
         },
         {
           "id": "price",
           "name": "Prix des objets",
-          "summary": "Prix chez le marchand, tous les 3 étages.",
+          "summary": "Prix chez le marchand, entre deux étages.",
           "guts": "Commun : 250 à 350 or",
           "status": "draft",
-          "bounds": "Réductions : 35 % au plus"
+          "bounds": "Réductions : 50 % au plus, sur les objets seulement"
         },
         {
           "id": "luck",
@@ -701,13 +701,16 @@
           "name": "Dés du destin",
           "summary": "Relancent les cartes proposées.",
           "guts": "0",
-          "status": "draft"
+          "status": "draft",
+          "formula": [
+            "Sans dé, une relance coûte 100 or, puis ×1,25 à chaque fois."
+          ]
         },
         {
           "id": "tree",
           "name": "Fragments de sortilège",
           "summary": "Points de l'arbre de compétences.",
-          "guts": "0 au départ, 150 or pièce",
+          "guts": "4 au départ, 150 or pièce",
           "status": "draft"
         }
       ],
@@ -879,6 +882,26 @@
         "name": "Ruée lourde : feinte",
         "source": "MeleeAttacks/Serpico_DashHeavy",
         "recovery": 20
+      },
+      {
+        "name": "Fente parfaite",
+        "source": "MeleeAttacks/Serpico_Heavy",
+        "recovery": 24
+      },
+      {
+        "name": "Lame tranchante (vent)",
+        "source": "MeleeAttacks/Serpico_HeavyWind",
+        "recovery": 21
+      },
+      {
+        "name": "Pas de côté et estoc",
+        "source": "MeleeAttacks/Serpico_Skill1",
+        "recovery": 15
+      },
+      {
+        "name": "Lame de vent",
+        "source": "MeleeAttacks/Serpico_Skill1Wind",
+        "recovery": 12
       }
     ]
   },
@@ -896,7 +919,12 @@
     {
       "id": "benediction",
       "name": "Bénédiction",
-      "text": "Un bonus divin à monter en rang. Toutes sont dans l'onglet Bonus et progression."
+      "text": "Un bonus divin à monter en rang. Trois cartes à chaque achat, tirées parmi 9 thèmes. Au rang 8, le thème donne une récompense et sort du tirage. Toutes sont dans l'onglet Bonus et progression."
+    },
+    {
+      "id": "bouclier",
+      "name": "Bouclier",
+      "text": "Une réserve qui encaisse avant la vie. Celui du Courage est rouge et noir ; tous les autres sont une bulle d'acier, grise et transparente."
     },
     {
       "id": "cadence",
@@ -909,9 +937,9 @@
       "text": "Le projectile de l'arbalète de Guts. Chaque [[stat:ech|carreau]] revient de son côté."
     },
     {
-      "id": "coup-de-rage",
-      "name": "Coup de rage",
-      "text": "Pendant la Frénésie du fauve, Guts vide sa jauge pour renforcer ses trois prochaines attaques. Voir la stat [[stat:rst|Coup de rage]]."
+      "id": "corps-des-ennemis",
+      "name": "Corps des ennemis",
+      "text": "Un ennemi mort devient un peu transparent et reste 20 s au sol, puis se fond dans le décor. Le corps d'un apôtre, lui, reste à jamais."
     },
     {
       "id": "coup-devie",
@@ -941,7 +969,7 @@
     {
       "id": "fragment-de-sortilege",
       "name": "Fragment de sortilège",
-      "text": "Un point de l'arbre de compétences. Il s'achète en arène, et la bénédiction du Voleur en donne un tous les 2 rangs."
+      "text": "Un point de l'arbre de compétences. On en a 4 au départ en arène, les autres s'achètent, et la bénédiction du Voleur en donne un tous les 2 rangs."
     },
     {
       "id": "frenesie-du-fauve",
@@ -949,9 +977,19 @@
       "text": "Le sort ultimate de Guts. Tant qu'elle dure, il est Enragé. Voir ses [[stat:ensbonus|bonus]] et sa [[stat:ult|durée]]."
     },
     {
+      "id": "fusion",
+      "name": "Fusion",
+      "text": "Des exemplaires d'un même objet se fondent en un seul, plus rare. Si l'on possède le même objet en plusieurs raretés, seule la plus haute agit."
+    },
+    {
       "id": "jauge-d-or",
       "name": "Jauge d'or",
       "text": "La jauge en haut de l'écran pendant une vague. Plus il en reste à la fin, plus la vague rapporte d'[[stat:gold|or]]."
+    },
+    {
+      "id": "objets-magnifiques",
+      "name": "Objets magnifiques",
+      "text": "Les Uniques, les Malins et les Mythiques. Chacun ne se prend qu'une fois, et jamais avant l'étage 5."
     },
     {
       "id": "parade-parfaite",
@@ -974,9 +1012,19 @@
       "text": "Un point fixe s'ajoute à la stat, un bonus en % la multiplie. Les % s'additionnent entre eux avant de multiplier."
     },
     {
+      "id": "portail-astral",
+      "name": "Portail astral",
+      "text": "Un défi facultatif au village japonais, aux étages 11 et 22 seulement : un combat au hasard, pour un coffre magnifique."
+    },
+    {
       "id": "poussiere-de-fee",
       "name": "Poussière de fée",
       "text": "Le soin laissé à chaque joueur quand un étage est gagné. Voir [[stat:dust|son effet]]."
+    },
+    {
+      "id": "relance",
+      "name": "Relance",
+      "text": "Changer les cartes proposées, avec un [[stat:dice|Dé du destin]] ou de l'or. Le prix est le même pour les objets et les bénédictions : 100 or, puis ×1,25 à chaque fois."
     },
     {
       "id": "ruee",

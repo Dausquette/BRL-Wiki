@@ -81,6 +81,7 @@ function MobSheet({ mob, focus }: { mob: Mob; focus?: string }) {
           <p className="kind">{rankLabel(mob)}{mob.eliteOf ? ', version élite' : ''}{mob.tier ? `, tier ${mob.tier}` : ''}{mob.family !== 'Apôtres' && `, ${mob.family.toLowerCase()}`} <StatusTag status={mob.status} /></p>
           <h1>{mob.name}</h1>
           <p className="lead">{mob.tagline}</p>
+          {mob.kana && <p className="mob-kana"><span className="kana" lang="ja">{mob.kana.text}</span> <span>« {mob.kana.meaning} »</span></p>}
           {mob.description.map((t, i) => <p key={i}><Rich text={t} /></p>)}
           {mob.summonedBy && <p>Invoqué par : {mob.summonedBy.map((k, i) => <span key={k}>{i > 0 && ', '}<EntryLink to={k} /></span>)}.</p>}
           {mob.gameId && gameStats[mob.gameId] && <MobStats mob={mob} />}

@@ -76,7 +76,7 @@
     },
     {
       "name": "Entre les lieux",
-      "text": "De petits groupes errants de [[mob:mort-vivant-guerrier|morts-vivants]], de goules et de trolls, et près du grand escalier trois patrouilles de six gardes du comte, qui lâchent chacune un morceau de la clef du donjon."
+      "text": "De petits groupes errants de [[mob:mort-vivant-guerrier|morts-vivants]], de goules et de trolls. Des paires de [[mob:goule-charognard|goules charognards]] dans la prairie et sur la terre brûlée, des bandes de [[mob:soldat-reptile|soldats reptiles]] au marécage et sur la pierre volcanique. Près du grand escalier, trois patrouilles de six gardes du comte lâchent chacune un morceau de la clef du donjon."
     },
     {
       "name": "La muraille et la ville",
@@ -120,7 +120,7 @@
       "group": "lieu",
       "x": 19.3,
       "y": 57.8,
-      "summary": "Un petit hameau paysan sur la route de Koka : maisons, enclos, champs et habitants. Ses enfants ont été enlevés.",
+      "summary": "Un petit hameau paysan sur la route de Koka : élevage, puits, verger, potager, ruches et champs de blé mûr. Ses enfants ont été enlevés.",
       "objective": "Rapporter les provisions volées, puis convaincre le chef d'ouvrir le portail vers Koka.",
       "actions": [
         "Parler au chef du hameau : la quête « Le hameau crie famine » commence et Kristof, le paysan vaillant, rejoint le groupe.",
@@ -145,6 +145,10 @@
         {
           "title": "Kristof, le paysan vaillant",
           "text": "Il suit Guts en priorité, frappe à l'épée et au pied, et porte les provisions une par une. Chargé, il ne se bat plus et les ennemis le visent avant les héros."
+        },
+        {
+          "title": "La vie au hameau",
+          "text": "Les habitants fendent du bois, portent l'eau, fauchent, lavent le linge et nourrissent les poules, qui courent en liberté autour du poulailler."
         }
       ]
     },
@@ -223,7 +227,7 @@
       "group": "lieu",
       "x": 82.1,
       "y": 10.2,
-      "summary": "Une île en pleine mer avec un village entouré d'une palissade. [[mob:sir-bayrou]] y attend le groupe. Il y fait toujours jour.",
+      "summary": "Une grande île aride en pleine mer. Derrière un rempart d'os et de pierre, les terres des reptiles, puis un village clos où attend [[mob:sir-bayrou]]. Il y fait toujours jour.",
       "objective": "Entrer dans le village et vaincre Sir Bayrou, puis sa forme d'apôtre.",
       "actions": [
         "Vaincre au moins un apôtre dans la partie.",
@@ -249,8 +253,20 @@
           "text": "Assis sur un tonneau au bout de la digue, il refuse de partir tant qu'aucun apôtre n'a été vaincu."
         },
         {
+          "title": "La côte",
+          "text": "Un lagon aux coraux visibles sous l'eau, une coulée de roches noires qui déborde sur la plage, une grande arche et une petite falaise."
+        },
+        {
           "title": "Le village",
-          "text": "Palissade de pieux, maison du chef au nord, six bâtiments, et au centre l'arène marquée d'un grand crâne de bête cornu."
+          "text": "Palissade de pieux, maison du chef au nord, six bâtiments, et au centre l'arène marquée d'un grand crâne de bête cornu. Les cinq [[mob:sanglier|sangliers]] à nappe de Sir Bayrou y vivent, choyés par ses esclaves : on ne peut pas les toucher avant le combat."
+        },
+        {
+          "title": "Les lézards",
+          "text": "Cinq clairs et quatre noirs, plus gros, tous paisibles : 5 points de vie. À l'approche d'un héros, ils filent sous un rocher et ressortent 20 à 25 s plus tard. Un lézard mort est remplacé."
+        },
+        {
+          "title": "Les sangliers sauvages",
+          "text": "Toujours une quinzaine hors du village : seuls, à deux, ou une mère et ses trois marcassins. Paisibles, ils attaquent si on les frappe. Leurs valeurs sont encore proposées : 130 points de vie et 11 dégâts au coup de boutoir pour l'adulte, 30 points de vie pour le marcassin."
         }
       ]
     },

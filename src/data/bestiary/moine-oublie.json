@@ -16,8 +16,10 @@
   ],
   "model": "moine-oublie",
   "states": [
-    "silence",
-    "etourdissement"
+    "etourdissement",
+    "demuni",
+    "empoisonnement",
+    "silence"
   ],
   "moves": [
     {
@@ -29,7 +31,7 @@
         "MeleeAttacks/Enemy_ForgottenMonk_Combo1",
         "MeleeAttacks/Enemy_ForgottenMonk_Combo2"
       ],
-      "description": "Un coup de droite puis un revers, avec un pas en avant. La parade les dévie.",
+      "description": "Un coup de droite puis un revers, chacun sur un quart de cercle, avec un pas en avant : reculer d'un pas ne suffit pas. La parade les dévie.",
       "states": []
     },
     {
@@ -46,15 +48,29 @@
       ]
     },
     {
-      "id": "tournoiements",
-      "name": "Tournoiements",
+      "id": "lasso",
+      "name": "Lasso",
       "kind": "zone",
       "parry": "unparryable",
       "sources": [
-        "MobSpells/ForgottenMonk_Spin"
+        "MobSpells/ForgottenMonk_Lasso"
       ],
-      "description": "Trois fois de suite : un tour en avançant vers vous, puis une frappe en cercle de 7 m de diamètre, marquée en rouge dès le début du tour.",
-      "states": []
+      "description": "L'encensoir tourne au-dessus de sa tête de plus en plus vite, puis il avance en fauchant autour de lui, sur 3 m de diamètre. Chaque pas lâche une onde de 5 m. En arène, le coup reçu inflige [[state:demuni|Détresse]] pendant 3 s.",
+      "states": [
+        "demuni"
+      ]
+    },
+    {
+      "id": "encens-empoisonne",
+      "name": "Encens empoisonné",
+      "kind": "passive",
+      "sources": [
+        "MobSpells/ForgottenMonk_Incense"
+      ],
+      "description": "Ses coups laissent derrière eux un encens lourd, qui blesse à chaque seconde tant qu'on y reste.",
+      "states": [
+        "empoisonnement"
+      ]
     },
     {
       "id": "ondes",
@@ -82,7 +98,7 @@
   ],
   "tips": [
     "Ne le laissez jamais prier : frappez les perles sans relâche, avec un coup lourd ou le canon si possible.",
-    "Sortez du grand cercle rouge à chaque tour, sans rester à portée de la chaîne.",
+    "Éloignez-vous dès qu'il fait tourner l'encensoir, et ne traversez pas l'encens au sol.",
     "Esquivez à travers les ondes plutôt que de les fuir."
   ],
   "notes": [
@@ -103,5 +119,9 @@
     "monde-1.convoi-attaque",
     "monde-1.bucher-des-heretiques",
     "monde-1.elfes-captifs"
-  ]
+  ],
+  "kana": {
+    "text": "ナムサン",
+    "meaning": "Miséricorde !"
+  }
 }

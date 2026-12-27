@@ -174,7 +174,7 @@ export interface WaveUnit { count: number; elite: boolean; horde: boolean; name:
 export const parseWave = (wave: string): WaveUnit[][] => wave.split('>').map(group => group.split('+').map(raw => {
   const t = raw.trim(), count = Number(t.match(/ x(\d+)$/)?.[1] ?? 1);
   const [, prefix, code] = t.replace(/ x\d+$/, '').match(/^(?:(Elite|Horde):)?(.*)$/)!;
-  const alias: Record<string, string> = { BayrouApostle: 'Boss_SirBayrouApostle', 'Le comte': 'Boss_Count', 'Baron Serpent': 'Boss_BaronSerpent' };
+  const alias: Record<string, string> = { SirBayrou: 'Boss_SirBayrou', BayrouApostle: 'Boss_SirBayrouApostle', 'Le comte': 'Boss_Count', 'Baron Serpent': 'Boss_BaronSerpent' };
   const mob = mobByGame.get(alias[code] ?? `Enemy_${code}`);
   return { count, elite: prefix === 'Elite', horde: prefix === 'Horde', name: mob?.name ?? code, mob };
 }));

@@ -462,3 +462,5 @@ main:focus { outline: none; }
 .wrath { display: grid; grid-template-columns: auto 1fr; gap: 1.5rem; align-items: center; margin: 3.5rem 0 4rem; padding: 1.5rem; border: 1px solid var(--tint); max-width: 860px; }
 .wrath h2 { margin: 0 0 .4rem; } .wrath p { margin: .4rem 0 0; }
 @media (max-width: 640px) { .wrath { grid-template-columns: 1fr; gap: .75rem; } }
+
+.mob-kana { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .75rem; margin: 0 0 1rem; }

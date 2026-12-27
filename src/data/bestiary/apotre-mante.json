@@ -16,9 +16,9 @@
   ],
   "model": "apotre-mante",
   "states": [
+    "amorphe",
     "malchanceux",
-    "ralentissement",
-    "amorphe"
+    "ralentissement"
   ],
   "moves": [
     {
@@ -53,7 +53,7 @@
       "sources": [
         "MobSpells/MantisApostle_ScytheLine"
       ],
-      "description": "Elle plante ses faux : cinq cercles rouges apparaissent en ligne droite, puis une faux d'os géante en jaillit l'un après l'autre. Elle reste ensuite plantée. En arène, le coup reçu inflige [[state:malchanceux|Infortune]] pendant 12 s, et ralentit de 30 % pendant 5 s.",
+      "description": "Elle plante ses faux : une suite de cercles rouges vous poursuit, et une faux d'os géante jaillit de chacun. Touché, vous êtes projeté pendant 1,5 s. Elle reste ensuite plantée. En arène, le coup reçu inflige [[state:malchanceux|Infortune]] pendant 12 s, et ralentit de 30 % pendant 5 s.",
       "states": [
         "malchanceux",
         "ralentissement"
@@ -61,18 +61,31 @@
     },
     {
       "id": "croissant-et-bond",
-      "name": "Croissant puis bond",
+      "name": "Croissant, bond et onde",
       "kind": "dash",
       "sources": [
-        "MobSpells/MantisApostle_ScytheLeap"
+        "MobSpells/MantisApostle_ScytheLeap",
+        "MobSpells/MantisApostle_Shockwave"
       ],
-      "description": "D'abord un croissant d'os le long d'une ligne grise : on peut le parer, ce qui le brise. Puis elle bondit : un cercle rouge vous suit, se fige à mi-saut, et le saut ne se pare pas.",
+      "description": "D'abord un croissant d'os le long d'une ligne grise : on peut le parer, ce qui le brise. Puis elle bondit en 0,8 s dans un large cercle rouge, qui ne se pare pas. À l'atterrissage, une onde de choc de 7 m ralentit de 30 % pendant 4 s.",
+      "states": [
+        "ralentissement"
+      ]
+    },
+    {
+      "id": "hurlement",
+      "name": "Hurlement",
+      "kind": "summon",
+      "sources": [
+        "MobSpells/MantisApostle_Howl"
+      ],
+      "description": "À 80, 55 et 30 % de sa vie, elle hurle et appelle une [[mob:goule-volante|goule volante]] deux fois moins forte.",
       "states": []
     }
   ],
   "tips": [
-    "Quittez la ligne des cercles de côté, puis frappez pendant qu'elle est plantée.",
-    "Après le croissant, attendez que le cercle se fige puis courez-en hors.",
+    "Courez de côté sans vous arrêter pour semer les faux, puis frappez pendant qu'elle est plantée.",
+    "Après le croissant, sortez vite du cercle et éloignez-vous de l'onde.",
     "Passez dans son dos pendant la récupération d'un sort."
   ],
   "notes": [
@@ -80,6 +93,11 @@
   ],
   "related": [
     "mob:paysan-goule",
-    "mob:fauve-corrompu"
-  ]
+    "mob:fauve-corrompu",
+    "mob:goule-volante"
+  ],
+  "kana": {
+    "text": "カリトル",
+    "meaning": "Je te fauche !"
+  }
 }

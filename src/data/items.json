@@ -14,11 +14,30 @@
   },
   {
     "id": "u-off",
-    "name": "Unique offensif de Guts",
+    "name": "Pierre runique de Godo",
     "kind": "unique",
-    "family": "À trouver",
-    "status": "draft",
-    "hero": "guts"
+    "family": "Coup lourd",
+    "status": "wip",
+    "hero": "guts",
+    "effect": "Après le sort soutien, ton prochain coup lourd fait ×3 dégâts. Le bonus se garde 10 s et n'est perdu que si le coup touche. Recharge de 20 s, que la CDR ne réduit pas.",
+    "stats": [
+      "ssm",
+      "critd"
+    ],
+    "values": [
+      {
+        "stat": "ssm",
+        "values": [
+          "+0,5"
+        ]
+      },
+      {
+        "stat": "critd",
+        "values": [
+          "+0,25"
+        ]
+      }
+    ]
   },
   {
     "id": "u-def",
@@ -72,19 +91,6 @@
     ]
   },
   {
-    "id": "m-or",
-    "name": "Malin de l'or",
-    "kind": "malin",
-    "family": "Or et destin",
-    "status": "wip",
-    "effect": "1 Dé du destin gratuit à chaque choix d'objet. Tous les Communs deviennent Rares.",
-    "malus": "Perd la moitié de l'or tout de suite, puis ne reçoit que 60 % de l'or.",
-    "stats": [
-      "dice",
-      "luck"
-    ]
-  },
-  {
     "id": "m-vie",
     "name": "Malin du vol de vie",
     "kind": "malin",
@@ -98,17 +104,16 @@
   },
   {
     "id": "m-offensif",
-    "name": "Malin offensif",
+    "name": "Masque de Femto",
     "kind": "malin",
     "family": "Dégâts",
     "status": "wip",
-    "effect": "Plus de toutes les stats offensives.",
-    "malus": "PV max, armure et vitesse de déplacement −10 %.",
+    "effect": "De grosses stats offensives, sauf la chance de critique.",
+    "malus": "Plus de compagnon : tu perds le tien et sa case est scellée. Vendre le masque la rouvre. −25 % de PV max. Le Skull Knight ne vient plus te sauver.",
     "stats": [
       "att",
-      "aspd",
       "pow",
-      "crit",
+      "aspd",
       "critd",
       "ssm"
     ],
@@ -117,44 +122,39 @@
       {
         "stat": "att",
         "values": [
-          "+15 %"
-        ]
-      },
-      {
-        "stat": "aspd",
-        "values": [
-          "+15 %"
+          "+30"
         ]
       },
       {
         "stat": "pow",
         "values": [
-          "+15 %"
+          "+40"
         ]
       },
       {
-        "stat": "crit",
+        "stat": "aspd",
         "values": [
-          "+15 %"
+          "+20 %"
         ]
       },
       {
         "stat": "critd",
         "values": [
-          "+15 %"
+          "+0,4"
         ]
       },
       {
         "stat": "ssm",
         "values": [
-          "+15 %"
+          "+0,2"
         ]
       }
-    ]
+    ],
+    "price": "1667"
   },
   {
     "id": "m-reste",
-    "name": "2 Malins à trouver",
+    "name": "3 Malins à trouver",
     "kind": "malin",
     "family": "À trouver",
     "status": "draft",
@@ -173,19 +173,6 @@
     ]
   },
   {
-    "id": "y-or",
-    "name": "Mythique de l'or",
-    "kind": "mythique",
-    "family": "Or et destin",
-    "status": "wip",
-    "effect": "Chance et or selon l'or dépensé. +1 de Chance tous les 500 or, 20 au plus, et pas d'or en plus, pour ne pas casser la limite du combo.",
-    "quest": "Dépenser de l'or depuis le début de la run.",
-    "stats": [
-      "luck",
-      "gold"
-    ]
-  },
-  {
     "id": "y-legende",
     "name": "Pacte du labeur",
     "kind": "mythique",
@@ -200,7 +187,7 @@
   },
   {
     "id": "y-huit",
-    "name": "3 Mythiques à trouver",
+    "name": "4 Mythiques à trouver",
     "kind": "mythique",
     "family": "À trouver",
     "status": "draft",
@@ -209,12 +196,13 @@
   },
   {
     "id": "y-choix",
-    "name": "Objet à 4 choix",
+    "name": "Objet à 2 choix de plus",
     "kind": "mythique",
     "family": "Or et destin",
     "status": "wip",
-    "effect": "1 carte de plus : 4 chez le PNJ, 6 chez le marchand.",
-    "quest": "À définir."
+    "effect": "2 cartes de plus : jusqu'à 7 chez le PNJ, avec les cartes gagnées en montant de niveau.",
+    "quest": "À définir.",
+    "nameTbd": true
   },
   {
     "id": "y-courroux",
@@ -288,8 +276,7 @@
     "legendary": "Un ennemi qui saigne a 50 % de chances d'être touché en critique.",
     "price": "300",
     "stats": [
-      "armor",
-      "crit"
+      "armor"
     ],
     "states": [
       "saignement"
@@ -318,13 +305,27 @@
     "kind": "partage",
     "family": "Applique un état",
     "status": "draft",
-    "effect": "Un ennemi qui s'épuise est empoisonné.",
+    "effect": "Un ennemi qui s'épuise est empoisonné. Un peu de PV max.",
     "legendary": "L'Empoisonnement dure tout l'épuisement.",
     "price": "300",
     "states": [
       "empoisonnement"
     ],
-    "nameTbd": true
+    "nameTbd": true,
+    "stats": [
+      "hp"
+    ],
+    "values": [
+      {
+        "stat": "hp",
+        "values": [
+          "+10",
+          "+18",
+          "+30",
+          "+40"
+        ]
+      }
+    ]
   },
   {
     "id": "gel-e",
@@ -380,18 +381,39 @@
     "id": "fatigue",
     "name": "Objet de fatigue",
     "kind": "partage",
-    "family": "Applique un état",
+    "family": "Dégâts",
     "status": "draft",
-    "effect": "Quand la fatigue d'un ennemi passe 50 %, il devient Vulnérable. Plus de fatigue par coup.",
-    "legendary": "Aussi à 25 % et à 75 %.",
+    "effect": "Tes coups fatiguent plus vite les ennemis, et tu attaques un peu plus vite.",
+    "legendary": "Quand la fatigue d'un ennemi passe 25, 50 puis 75 %, il devient Vulnérable.",
     "price": "300",
     "stats": [
-      "fat"
+      "fat",
+      "aspd"
     ],
     "states": [
       "vulnerable"
     ],
-    "nameTbd": true
+    "nameTbd": true,
+    "values": [
+      {
+        "stat": "fat",
+        "values": [
+          "+6 %",
+          "+10 %",
+          "+18 %",
+          "+25 %"
+        ]
+      },
+      {
+        "stat": "aspd",
+        "values": [
+          "+1 %",
+          "+2 %",
+          "+4 %",
+          "+5 %"
+        ]
+      }
+    ]
   },
   {
     "id": "parade-vuln",
@@ -471,8 +493,7 @@
     "legendary": "Les états que tu poses durent 50 % de plus.",
     "price": "300",
     "stats": [
-      "dot",
-      "dur"
+      "dot"
     ],
     "values": [
       {
@@ -487,37 +508,12 @@
     ]
   },
   {
-    "id": "oeil",
-    "name": "Œil du chasseur",
-    "kind": "partage",
-    "family": "Sweet spot",
-    "status": "draft",
-    "effect": "Fenêtre du sweet spot plus longue.",
-    "price": "250",
-    "stats": [
-      "ssw",
-      "gold"
-    ],
-    "values": [
-      {
-        "stat": "ssw",
-        "values": [
-          "+1 image",
-          "+1 image",
-          "+2 images",
-          "+3 images"
-        ]
-      }
-    ],
-    "legendary": "Prime de chasse : chaque ennemi que tu tues te donne de l'or, 5 % de ses PV max."
-  },
-  {
     "id": "sweet-degats",
     "name": "Objet de dégâts du sweet spot",
     "kind": "partage",
     "family": "Sweet spot",
-    "status": "draft",
-    "effect": "Dégâts du sweet spot en plus.",
+    "status": "wip",
+    "effect": "Dégâts du sweet spot en plus. Un sweet spot qui touche un ennemi te soigne en 3 s et augmente tous tes dégâts pendant 5 s. Recharge 20 s.",
     "legendary": "Un coup relâché au sweet spot ne peut pas être interrompu.",
     "price": "300",
     "stats": [
@@ -527,10 +523,19 @@
       {
         "stat": "ssm",
         "values": [
+          "+0,05",
           "+0,1",
-          "+0,2",
-          "+0,3",
-          "+0,4"
+          "+0,15",
+          "+0,2"
+        ]
+      },
+      {
+        "label": "PV max soignés, puis dégâts",
+        "values": [
+          "2 % et +5 %",
+          "4 % et +8 %",
+          "6 % et +12 %",
+          "8 % et +16 %"
         ]
       }
     ],
@@ -542,12 +547,32 @@
     "kind": "partage",
     "family": "Sweet spot",
     "status": "draft",
-    "effect": "À partir du Rare, un sweet spot est toujours critique.",
+    "effect": "Des dégâts critiques en plus. À partir du Rare, un sweet spot est toujours critique.",
     "legendary": "+0,5 aux dégâts critiques des sweet spots.",
     "price": "350",
     "stats": [
       "crit",
       "critd"
+    ],
+    "values": [
+      {
+        "stat": "crit",
+        "values": [
+          "—",
+          "sweet spots",
+          "sweet spots",
+          "sweet spots"
+        ]
+      },
+      {
+        "stat": "critd",
+        "values": [
+          "+0,05",
+          "+0,09",
+          "+0,15",
+          "+0,2"
+        ]
+      }
     ]
   },
   {
@@ -590,12 +615,20 @@
     "kind": "partage",
     "family": "Sort de parade",
     "status": "wip",
-    "effect": "La parade couvre 360° dès le Commun.",
-    "legendary": "+6 images de fenêtre avant l'impact.",
+    "effect": "La parade couvre 360° dès le Commun, et tu gagnes beaucoup de Puissance.",
+    "legendary": "Chaque coup paré réduit de 2 s la recharge de tous tes sorts, sauf l'esquive.",
     "price": "300",
     "stats": [
       "pa",
-      "pw"
+      "pow"
+    ],
+    "values": [
+      {
+        "stat": "pow",
+        "values": [
+          "À définir"
+        ]
+      }
     ]
   },
   {
@@ -604,13 +637,12 @@
     "kind": "partage",
     "family": "Défense",
     "status": "wip",
-    "effect": "Armure, boucliers et soins, pour soi et les alliés.",
+    "effect": "Armure et boucliers, pour soi et les alliés.",
     "legendary": "Bouclier gris-vert : 50 % des dégâts subis sur 8 s, puis soigne en 5 s 20 % de ce qu'il en reste.",
     "price": "350",
     "stats": [
       "armor",
-      "shield",
-      "heal"
+      "shield"
     ],
     "nameTbd": true
   },
@@ -630,16 +662,16 @@
   },
   {
     "id": "des",
-    "name": "Objet à dés",
+    "name": "Calice à dés",
     "kind": "partage",
     "family": "Or et destin",
     "status": "wip",
-    "effect": "Dés du destin gratuits à chaque achat de cet objet, un peu de Chance.",
-    "legendary": "Les relances payées en or coûtent 2 fois moins cher.",
+    "effect": "Des Dés du destin gratuits à chaque achat du Calice, et de la chance de critique. Une fusion ne donne pas de dé. Vendre un Calice reprend des dés, et le compte peut devenir négatif.",
+    "legendary": "Une relance a 1 chance sur 2 de ne pas consommer de dé.",
     "price": "300",
     "stats": [
       "dice",
-      "luck"
+      "crit"
     ],
     "values": [
       {
@@ -648,51 +680,16 @@
           "1",
           "2",
           "4",
-          null
+          "—"
         ]
       },
       {
-        "stat": "luck",
+        "stat": "crit",
         "values": [
-          "+3",
-          "+6",
-          "+10",
-          "+15"
-        ]
-      }
-    ],
-    "nameTbd": true
-  },
-  {
-    "id": "prix",
-    "name": "Objet de prix",
-    "kind": "partage",
-    "family": "Or et destin",
-    "status": "wip",
-    "effect": "Baisse les prix du marchand, un peu de Chance.",
-    "legendary": "Chaque objet est achetable en 2 exemplaires (jamais les Épiques).",
-    "price": "250",
-    "stats": [
-      "price",
-      "luck"
-    ],
-    "values": [
-      {
-        "stat": "price",
-        "values": [
-          "−3 %",
-          "−5 %",
-          "−7 %",
-          "−10 %"
-        ]
-      },
-      {
-        "stat": "luck",
-        "values": [
-          "+3",
-          "+6",
-          "+10",
-          "+15"
+          "+6 %",
+          "+11 %",
+          "+18 %",
+          "+26 %"
         ]
       }
     ],
@@ -873,15 +870,25 @@
     "name": "Fléau des apôtres",
     "kind": "partage",
     "family": "Dégâts",
-    "status": "draft",
-    "effect": "Plus de dégâts contre les élites, les apôtres et les boss, et moins de dégâts reçus de leur part.",
-    "legendary": "Trophées : chaque apôtre ou boss vaincu avec cet objet ajoute +2 % de dégâts contre eux, 12 % au plus.",
+    "status": "wip",
+    "effect": "Plus de dégâts contre les élites, les apôtres et les boss, et moins de dégâts reçus de leur part. Les états et entraves que tu subis durent moins longtemps.",
+    "legendary": "À chaque combat d'apôtre, une Intervention du Skull Knight gratuite : une vie en plus. Sous 30 % de ses PV, un apôtre subit 25 % de dégâts en plus.",
     "price": "300",
     "stats": [
       "elite",
-      "dr"
+      "dr",
+      "res"
     ],
     "values": [
+      {
+        "stat": "res",
+        "values": [
+          "+10 %",
+          "+15 %",
+          "+22 %",
+          "+30 %"
+        ]
+      },
       {
         "stat": "elite",
         "values": [
@@ -894,10 +901,10 @@
       {
         "stat": "dr",
         "values": [
-          "−4 % (d'eux)",
-          "−6 % (d'eux)",
-          "−8 % (d'eux)",
-          "−12 % (d'eux)"
+          "−4 %",
+          "−6 %",
+          "−8 %",
+          "−12 %"
         ]
       }
     ],
@@ -916,24 +923,6 @@
       "pow"
     ],
     "values": [
-      {
-        "stat": "att",
-        "values": [
-          "100 %",
-          "100 %",
-          "100 %",
-          "100 %"
-        ]
-      },
-      {
-        "stat": "pow",
-        "values": [
-          "100 %",
-          "100 %",
-          "100 %",
-          "100 %"
-        ]
-      },
       {
         "label": "Recharge",
         "values": [
@@ -986,7 +975,7 @@
     "family": "Consommable",
     "status": "draft",
     "effect": "Donne une bénédiction, si le niveau le permet.",
-    "price": "500",
+    "price": "600",
     "nameTbd": true
   },
   {
@@ -1050,7 +1039,7 @@
     "kind": "aventure",
     "family": "Soin",
     "status": "ready",
-    "effect": "Rend 50 % de la vie maximale en 2 secondes. Se ramasse sur place avec la touche Interagir ; un apôtre vaincu sous sa forme humaine en lâche une par joueur.",
+    "effect": "Rend 50 % de la vie maximale en 2 secondes. Se ramasse sur place avec la touche Interagir. Un apôtre vaincu en lâche une seule par joueur. Aucune dans la tour d'arène : l'étage gagné y donne déjà sa propre poussière.",
     "stats": [
       "heal",
       "hp"
@@ -1121,151 +1110,6 @@
     "nameTbd": true
   },
   {
-    "id": "ps-assassin",
-    "name": "Stats de l'assassin",
-    "kind": "partage",
-    "family": "Plusieurs stats",
-    "status": "draft",
-    "effect": "Un peu de chaque : chance de critique, dégâts critiques, vitesse de déplacement.",
-    "legendary": "Chacune de ces stats est multipliée par 1,05.",
-    "price": "300",
-    "stats": [
-      "crit",
-      "critd",
-      "ms"
-    ],
-    "values": [
-      {
-        "stat": "crit",
-        "values": [
-          "+2 %",
-          "+4 %",
-          "+6 %",
-          "+6 %"
-        ]
-      },
-      {
-        "stat": "critd",
-        "values": [
-          "+0,03",
-          "+0,06",
-          "+0,1",
-          "+0,1"
-        ]
-      },
-      {
-        "stat": "ms",
-        "values": [
-          "+8 cm/s",
-          "+14 cm/s",
-          "+22 cm/s",
-          "+22 cm/s"
-        ]
-      }
-    ],
-    "nameTbd": true
-  },
-  {
-    "id": "ps-mage",
-    "name": "Stats du mage",
-    "kind": "partage",
-    "family": "Plusieurs stats",
-    "status": "draft",
-    "effect": "Un peu de chaque : Puissance, CDR, portée des sorts.",
-    "legendary": "Chacune de ces stats est multipliée par 1,05.",
-    "price": "300",
-    "stats": [
-      "pow",
-      "cdr",
-      "range"
-    ],
-    "values": [
-      {
-        "stat": "pow",
-        "values": [
-          "+4",
-          "+7",
-          "+12",
-          "+12"
-        ]
-      },
-      {
-        "stat": "cdr",
-        "values": [
-          "+1 %",
-          "+3 %",
-          "+5 %",
-          "+5 %"
-        ]
-      },
-      {
-        "stat": "range",
-        "values": [
-          "+3 %",
-          "+5 %",
-          "+8 %",
-          "+8 %"
-        ]
-      }
-    ],
-    "nameTbd": true
-  },
-  {
-    "id": "ps-mixte",
-    "name": "Stats du héros mixte",
-    "kind": "partage",
-    "family": "Plusieurs stats",
-    "status": "draft",
-    "effect": "Un peu de chaque : Attaque, Puissance, chance de critique, dégâts du sweet spot.",
-    "legendary": "Chacune de ces stats est multipliée par 1,05.",
-    "price": "300",
-    "stats": [
-      "att",
-      "pow",
-      "crit",
-      "ssm"
-    ],
-    "values": [
-      {
-        "stat": "att",
-        "values": [
-          "+2",
-          "+3",
-          "+5",
-          "+5"
-        ]
-      },
-      {
-        "stat": "pow",
-        "values": [
-          "+2",
-          "+4",
-          "+7",
-          "+7"
-        ]
-      },
-      {
-        "stat": "crit",
-        "values": [
-          "+1 %",
-          "+2 %",
-          "+3 %",
-          "+3 %"
-        ]
-      },
-      {
-        "stat": "ssm",
-        "values": [
-          "+0,02",
-          "+0,04",
-          "+0,07",
-          "+0,07"
-        ]
-      }
-    ],
-    "nameTbd": true
-  },
-  {
     "id": "ps-gardien",
     "name": "Stats du gardien",
     "kind": "partage",
@@ -1321,106 +1165,6 @@
     "nameTbd": true
   },
   {
-    "id": "ps-soutien",
-    "name": "Stats du soutien",
-    "kind": "partage",
-    "family": "Plusieurs stats",
-    "status": "draft",
-    "effect": "Un peu de chaque : boucliers, durée des buffs, PV.",
-    "legendary": "Chacune de ces stats est multipliée par 1,05.",
-    "price": "300",
-    "stats": [
-      "shield",
-      "bufd",
-      "hp"
-    ],
-    "values": [
-      {
-        "stat": "shield",
-        "values": [
-          "+4 %",
-          "+7 %",
-          "+11 %",
-          "+11 %"
-        ]
-      },
-      {
-        "stat": "bufd",
-        "values": [
-          "+4 %",
-          "+7 %",
-          "+11 %",
-          "+11 %"
-        ]
-      },
-      {
-        "stat": "hp",
-        "values": [
-          "+8",
-          "+14",
-          "+22",
-          "+22"
-        ]
-      }
-    ],
-    "nameTbd": true
-  },
-  {
-    "id": "ps-briseur",
-    "name": "Stats du briseur",
-    "kind": "partage",
-    "family": "Plusieurs stats",
-    "status": "draft",
-    "effect": "Un peu de chaque : fatigue infligée, taille des sorts, armure, Attaque.",
-    "legendary": "Chacune de ces stats est multipliée par 1,05.",
-    "price": "300",
-    "stats": [
-      "fat",
-      "zone",
-      "armor",
-      "att"
-    ],
-    "values": [
-      {
-        "stat": "fat",
-        "values": [
-          "+4 %",
-          "+7 %",
-          "+11 %",
-          "+11 %"
-        ]
-      },
-      {
-        "stat": "zone",
-        "values": [
-          "+3 %",
-          "+5 %",
-          "+8 %",
-          "+8 %"
-        ]
-      },
-      {
-        "stat": "armor",
-        "values": [
-          "+2",
-          "+4",
-          "+7",
-          "+7"
-        ]
-      },
-      {
-        "stat": "att",
-        "values": [
-          "+1",
-          "+2",
-          "+4",
-          "+4"
-        ]
-      }
-    ],
-    "nameTbd": true
-  },
-  {
     "id": "deg-sorts",
     "name": "Objet de dégâts des sorts offensifs",
     "kind": "partage",
@@ -1451,13 +1195,23 @@
     "kind": "partage",
     "family": "Sorts offensifs",
     "status": "draft",
-    "effect": "Le coup lourd, le sort projectile et le sort de contrôle sont plus grands.",
+    "effect": "Le coup lourd, le sort projectile et le sort de contrôle sont plus grands. Un peu de PV max.",
     "legendary": "Toucher 3 ennemis ou plus avec un même sort te donne un bouclier de 10 % de tes PV max, une fois toutes les 5 s.",
     "price": "300",
     "stats": [
-      "zone"
+      "zone",
+      "hp"
     ],
     "values": [
+      {
+        "stat": "hp",
+        "values": [
+          "+8",
+          "+14",
+          "+22",
+          "+30"
+        ]
+      },
       {
         "stat": "zone",
         "values": [
@@ -1476,13 +1230,23 @@
     "kind": "partage",
     "family": "Sorts offensifs",
     "status": "draft",
-    "effect": "Le coup lourd, le sort projectile et le sort de contrôle partent plus vite.",
+    "effect": "Le coup lourd, le sort projectile et le sort de contrôle partent plus vite et portent un peu plus loin.",
     "legendary": "Un coup reçu n'interrompt plus la préparation de tes sorts.",
     "price": "300",
     "stats": [
-      "prep"
+      "prep",
+      "range"
     ],
     "values": [
+      {
+        "stat": "range",
+        "values": [
+          "+3 %",
+          "+5 %",
+          "+9 %",
+          "+12 %"
+        ]
+      },
       {
         "stat": "prep",
         "values": [
@@ -1529,5 +1293,234 @@
       }
     ],
     "nameTbd": true
+  },
+  {
+    "id": "prime",
+    "name": "Testament d'Anathème",
+    "kind": "partage",
+    "family": "Or et destin",
+    "status": "wip",
+    "effect": "Beaucoup plus d'or, des objets bien moins chers, et de la Puissance.",
+    "legendary": "Quand tu bannis un objet, un objet que tu possèdes est proposé à sa place, en Commun. Ta Chance s'ajoute à ta chance de critique.",
+    "price": "350",
+    "stats": [
+      "gold",
+      "price",
+      "pow"
+    ],
+    "values": [
+      {
+        "stat": "gold",
+        "values": [
+          "+8 %",
+          "+12 %",
+          "+18 %",
+          "+25 %"
+        ]
+      },
+      {
+        "stat": "price",
+        "values": [
+          "−5 %",
+          "−9 %",
+          "−14 %",
+          "−20 %"
+        ]
+      },
+      {
+        "stat": "pow",
+        "values": [
+          "+8",
+          "+14",
+          "+24",
+          "+36"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "destin",
+    "name": "As de pique",
+    "kind": "partage",
+    "family": "Or et destin",
+    "status": "wip",
+    "effect": "De l'Attaque, de l'or et de la Chance.",
+    "legendary": "Chaque Dé du destin dépensé donne +1 % de dégâts, calculés en dernier, sans limite.",
+    "price": "300",
+    "stats": [
+      "att",
+      "gold",
+      "luck"
+    ],
+    "values": [
+      {
+        "stat": "att",
+        "values": [
+          "+5",
+          "+10",
+          "+17",
+          "+26"
+        ]
+      },
+      {
+        "stat": "gold",
+        "values": [
+          "+8 %",
+          "+12 %",
+          "+18 %",
+          "+25 %"
+        ]
+      },
+      {
+        "stat": "luck",
+        "values": [
+          "+5",
+          "+9",
+          "+14",
+          "+20"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amitie",
+    "name": "Le pouvoir de l'amitié",
+    "kind": "partage",
+    "family": "Vie et défense",
+    "status": "wip",
+    "effect": "Des soins plus forts, et un compagnon qui frappe plus fort.",
+    "legendary": "Tous les compagnons de l'équipe, le tien compris : 30 % de CDR et +50 % de dégâts.",
+    "price": "300",
+    "stats": [
+      "heal",
+      "cdmg"
+    ],
+    "values": [
+      {
+        "stat": "heal",
+        "values": [
+          "+10 %",
+          "+18 %",
+          "+25 %",
+          "+40 %"
+        ]
+      },
+      {
+        "stat": "cdmg",
+        "values": [
+          "+20 %",
+          "+40 %",
+          "+65 %",
+          "+100 %"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "compa-tout",
+    "name": "Ficelle de Flora",
+    "kind": "partage",
+    "family": "Compagnon",
+    "status": "wip",
+    "effect": "Un compagnon plus rapide, plus solide, qui frappe plus souvent et dont l'état dure plus longtemps.",
+    "legendary": "Ton compagnon fait ×1,5 dégâts, calculés en dernier.",
+    "price": "300",
+    "stats": [
+      "cms",
+      "clcd",
+      "chp",
+      "cst"
+    ],
+    "values": [
+      {
+        "stat": "cms",
+        "values": [
+          "+5 %",
+          "+10 %",
+          "+15 %",
+          "+25 %"
+        ]
+      },
+      {
+        "stat": "clcd",
+        "values": [
+          "−6 %",
+          "−10 %",
+          "−18 %",
+          "−25 %"
+        ]
+      },
+      {
+        "stat": "chp",
+        "values": [
+          "+15 %",
+          "+25 %",
+          "+45 %",
+          "+70 %"
+        ]
+      },
+      {
+        "stat": "cst",
+        "values": [
+          "+10 %",
+          "+18 %",
+          "+30 %",
+          "+50 %"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "compa-crit",
+    "name": "Sceau de Flora",
+    "kind": "partage",
+    "family": "Compagnon",
+    "status": "draft",
+    "effect": "Réduit la recharge de tes sorts et celle de ton compagnon.",
+    "legendary": "Ton compagnon copie ta chance de critique et tes dégâts critiques.",
+    "price": "300",
+    "stats": [
+      "cdr",
+      "ccdr"
+    ],
+    "values": [
+      {
+        "stat": "cdr",
+        "values": [
+          "+3 %",
+          "+5 %",
+          "+8 %",
+          "+10 %"
+        ]
+      },
+      {
+        "stat": "ccdr",
+        "values": [
+          "+4 %",
+          "+7 %",
+          "+11 %",
+          "+16 %"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "c-ban",
+    "name": "Anathème",
+    "kind": "consommable",
+    "family": "Consommable",
+    "status": "wip",
+    "effect": "Bannit un objet partagé proposé : il ne sort plus pour toi de toute la run. Chaque marchand en donne un ; 5 achats au plus par run.",
+    "price": "600"
+  },
+  {
+    "id": "c-compagnon",
+    "name": "Nouveau compagnon",
+    "kind": "consommable",
+    "family": "Consommable",
+    "status": "wip",
+    "effect": "Remplace ton compagnon. L'ancien n'est pas vendu et ses boosts sont perdus.",
+    "price": "2000"
   }
 ]

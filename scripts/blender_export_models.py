@@ -167,6 +167,12 @@ def run(m):
             w.matrix_basis = Matrix.Translation(a.get('loc', (0, 0, 0))) @ Matrix.Rotation(r[2], 4, 'Z') @ Matrix.Rotation(r[1], 4, 'Y') @ Matrix.Rotation(r[0], 4, 'X') @ Matrix.Scale(s / arm.matrix_world.to_scale()[0], 4)
             objs.append(w)
     meshes = [o for o in objs if o.type == 'MESH']
+    if m.get('hideMaterial'):  # partie cachée en jeu (le squelette sous la peau)
+        import bmesh
+        for o in meshes:
+            ids = {i for i, sl in enumerate(o.material_slots) if sl.material and re.search(m['hideMaterial'], sl.material.name)}
+            bm = bmesh.new(); bm.from_mesh(o.data)
+            bmesh.ops.delete(bm, geom=[f for f in bm.faces if f.material_index in ids], context='FACES'); bm.to_mesh(o.data); bm.free()
     fix_materials(m, meshes)
     sc = bpy.context.scene; sc.render.fps = m.get('fps', 60)
     first, last = (int(action.frame_range[0]), int(action.frame_range[1])) if action else (0, 0)

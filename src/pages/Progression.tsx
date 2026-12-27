@@ -66,7 +66,7 @@ function Blessings({ focus }: { focus?: string }) {
   const root = useFocus(focus, focus ?? ''), [rank, setRank] = useState(1), max = Math.max(...blessings.map(b => b.maxRank));
   return (
     <div ref={root}>
-      <header className="page-head"><h1>Bénédictions</h1><p className="lead">Des bonus de stats qui se cumulent rang après rang. Glissez le curseur pour voir ce que donne chaque bénédiction.</p></header>
+      <header className="page-head"><h1>Bénédictions</h1><p className="lead">Des bonus de stats qui se cumulent rang après rang. Glissez le curseur pour voir ce que donne chaque bénédiction. À l'achat, on en choisit une parmi trois. Au rang 8, elle donne une récompense et sort du tirage.</p></header>
       <div className="filters sticky"><label className="range">Rang <output>{rank}</output><input type="range" min={1} max={max} value={rank} onChange={e => setRank(Number(e.target.value))} /><span>sur {max}</span></label></div>
       <div className="blessings">
         {blessings.map(b => (
@@ -88,7 +88,7 @@ function Tree({ hero, node }: { hero: string; node?: string }) {
   if (!h) return <NotFound />;
   const current = nodes?.find(n => n.id === node) ?? nodes?.[0];
   return <>
-    <header className="page-head"><h1>Arbre de compétences</h1><p className="lead">Chaque sort se sépare en deux voies, de 5 ou de 3 niveaux. Quand une voie pose un état, c'est toujours à son niveau 3. L'arbre est en conception : les branches se rempliront ici.</p></header>
+    <header className="page-head"><h1>Arbre de compétences</h1><p className="lead">25 rangs en tout, plus un optionnel. On commence avec 4 fragments de sortilège, pour un rang 1 au plus par sort. L'arbre est en conception : ce qui n'est pas décidé est noté « à définir ».</p></header>
     <nav className="subtabs" aria-label="Choisir un héros">{heroes.map(x => <a key={x.id} href={`#/progression/arbre/${x.id}`} aria-current={x.id === hero ? 'page' : undefined}><Thumb entry={get('hero', x.id)!} size={44} /><span>{x.name}</span></a>)}</nav>
     {!nodes || !current ? <p className="aside big">L'arbre de {h.name} reste à concevoir. Ses sorts sont sur <EntryLink to={`hero:${h.id}`}>sa fiche</EntryLink>.</p> : (
       <div className="tree">
@@ -103,7 +103,7 @@ function NodeSheet({ hero, n }: { hero: string; n: TreeNode }) {
   const spell = get('spell', `${hero}.${n.spell}`);
   return (
     <article className="node">
-      <header><h2>{n.name}</h2><StatusTag status={n.status} />{spell && <p>Améliore <EntryLink to={`spell:${hero}.${n.spell}`}>{spell.name}</EntryLink>, sur {n.levels} niveaux.</p>}</header>
+      <header><h2>{n.name}</h2><StatusTag status={n.status} />{spell && <p>Améliore <EntryLink to={`spell:${hero}.${n.spell}`}>{spell.name}</EntryLink>, en {n.levels} rangs.</p>}</header>
       <div className="fork">
         <div className="fork-root"><span className="emblem big"><Icon name={n.spell} size={44} /></span></div>
         <svg className="fork-lines" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M200 0V18C200 40 100 24 100 60M200 18C200 40 300 24 300 60" /></svg>
@@ -111,12 +111,11 @@ function NodeSheet({ hero, n }: { hero: string; n: TreeNode }) {
           const st = p.state ? states.find(s => s.id === p.state) : undefined;
           return <section key={p.id} style={st ? ({ '--tint': st.color } as React.CSSProperties) : undefined}>
             <h3>{st && <Icon name={st.id} size={22} color={st.color} />}{p.name}</h3>
-            {st && <p>Pose <EntryLink to={`state:${st.id}`} /> au niveau 3</p>}
+            {st && <p>Peut poser <EntryLink to={`state:${st.id}`} /></p>}
             <ol className="branches">{p.steps?.length ? p.steps.map((s, i) => <li key={i}>{s}</li>) : Array.from({ length: Math.max(p.branches, 1) }, (_, i) => <li key={i} className="todo">{p.branches ? `Branche ${i + 1} à définir` : 'Contenu à définir'}</li>)}</ol>
           </section>;
         })}</div>
       </div>
-      {n.shared && <p className="aside">Case partagée : le 4e niveau de la voie sans état est commun au <EntryLink to={`node:${hero}.sort-projectile`}>sort projectile</EntryLink> et au <EntryLink to={`node:${hero}.sort-d-esquive`}>sort d'esquive</EntryLink>. Le niveau 3 d'un seul des deux suffit pour l'ouvrir.</p>}
       {n.upgrades.length > 0 && <><h3>Déjà retenu</h3><Bullets items={n.upgrades} /></>}
       {n.ideas.length > 0 && <><h3>Pistes à l'étude</h3><Bullets items={n.ideas.map(t => t[0].toUpperCase() + t.slice(1))} /></>}
       {n.stats.length > 0 && <><h3>Stats concernées</h3><p className="chips">{n.stats.map(s => <EntryLink key={s} to={`stat:${s}`} className="chip" />)}</p></>}

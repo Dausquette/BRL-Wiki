@@ -24,7 +24,8 @@
         "perRank": 8,
         "unit": "%"
       }
-    ]
+    ],
+    "summary": "Au rang 8, une fois : +0,12 de dégâts critiques."
   },
   {
     "id": "guerrier",
@@ -51,7 +52,8 @@
         "perRank": 10,
         "unit": ""
       }
-    ]
+    ],
+    "summary": "Au rang 8, une fois : +5 % de vitesse d'attaque."
   },
   {
     "id": "sorcier",
@@ -84,7 +86,8 @@
         "perRank": -2.5,
         "unit": "%"
       }
-    ]
+    ],
+    "summary": "Au rang 8, une fois : +4 % de CDR."
   },
   {
     "id": "tank",
@@ -111,7 +114,8 @@
         "perRank": 3,
         "unit": "%"
       }
-    ]
+    ],
+    "summary": "Au rang 8, une fois : +8 % de PV max."
   },
   {
     "id": "elfe",
@@ -133,18 +137,19 @@
         "unit": "%"
       },
       {
-        "stat": "res",
-        "label": "Résistance aux effets",
-        "perRank": 5,
+        "stat": "ccdr",
+        "label": "CDR du compagnon",
+        "perRank": 3,
         "unit": "%"
       },
       {
-        "stat": "bufd",
-        "label": "Durée des buffs (sauf boucliers)",
+        "stat": "cdmg",
+        "label": "Dégâts du compagnon",
         "perRank": 5,
         "unit": "%"
       }
-    ]
+    ],
+    "summary": "Au rang 8, une fois : +20 % d'efficacité des soins."
   },
   {
     "id": "voleur",
@@ -171,7 +176,8 @@
         "perRank": 0.5,
         "unit": ""
       }
-    ]
+    ],
+    "summary": "Au rang 8, une fois : 2 Fragments de sortilège."
   },
   {
     "id": "collectionneur",
@@ -183,7 +189,7 @@
       {
         "stat": "own",
         "label": "Objet déjà possédé",
-        "perRank": 3,
+        "perRank": 1.5,
         "unit": "%"
       },
       {
@@ -198,7 +204,8 @@
         "perRank": 1,
         "unit": ""
       }
-    ]
+    ],
+    "summary": "Au rang 8, une fois : 2 Dés du destin."
   },
   {
     "id": "vengeur",
@@ -216,7 +223,7 @@
       {
         "stat": "ssm",
         "label": "Multiplicateur du sweet spot",
-        "perRank": 0.04,
+        "perRank": 0.02,
         "unit": "×"
       },
       {
@@ -224,8 +231,15 @@
         "label": "Dégâts reçus des apôtres (hors armure)",
         "perRank": -2,
         "unit": "%"
+      },
+      {
+        "stat": "res",
+        "label": "Résistance aux effets",
+        "perRank": 5,
+        "unit": "%"
       }
-    ]
+    ],
+    "summary": "Au rang 8, une fois : +10 % de dégâts contre les élites, les apôtres et les boss."
   },
   {
     "id": "demon",
@@ -235,18 +249,12 @@
     "maxRank": 8,
     "lines": [
       {
-        "stat": "hp",
-        "label": "PV max",
-        "perRank": -5,
-        "unit": "%"
-      },
-      {
         "stat": "heal",
         "label": "Efficacité des soins",
         "perRank": -10,
         "unit": "%"
       }
     ],
-    "summary": "À chaque rang, au hasard : 6 stats de bénédiction montent de 2 rangs et 3 autres baissent d'un rang."
+    "summary": "À chaque rang, au hasard parmi tous les bonus de bénédiction : 5 montent de 2 rangs et 2 autres baissent de 2 rangs. Rien de plus au rang 8."
   }
 ]

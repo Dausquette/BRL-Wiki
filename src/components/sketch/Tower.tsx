@@ -3,12 +3,12 @@ import { tower } from '../../lib/data';
 import { pen } from './pen';
 
 const INK = '#1c1714', RED = '#9c1a22', BIOME: Record<string, string> = { Caverne: '#8d8069', Aride: '#c4a672', Neige: '#e9e4d8', Marecage: '#8d927a', Foret: '#8f9466', Montagne: '#a39c90', Canyon: '#b9825e', Koka: '#8c7a72', Marin: '#93aab0', Tombeau: '#77736e', Mairie: '#b59a78', Arcanique: '#9488a6', Volcan: '#99604f', Temple: '#cbbd98', Verre: '#a9bdb8' };
-const BOSS = new Set(['etage-05', 'etage-10', 'etage-15', 'etage-20']);
-const H = 38, BASE = 900, W = 520;
+const BOSS = new Set(['etage-05', 'etage-10', 'etage-15', 'etage-20', 'etage-30']);
+const H = 38, W = 520, BASE = tower.floors.length * H + 110;
 
 export function TowerSketch({ current }: { current: string }) {
   const p = pen(5), n = tower.floors.length;
-  const at = (i: number) => { const lean = Math.sin(i * 0.5) * 7, half = 150 - i * 3.6 + (i % 5 === 0 ? 14 : 0); return { y: BASE - 40 - i * H, x: W / 2 + lean, half }; };
+  const at = (i: number) => { const lean = Math.sin(i * 0.5) * 7, half = 150 - i * 2.9 + (i % 5 === 0 ? 14 : 0); return { y: BASE - 40 - i * H, x: W / 2 + lean, half }; };
   const top = at(n);
   return (
     <svg className="tower" viewBox={`0 0 ${W} ${BASE + 20}`} aria-label="La tour de l'arène, étage par étage" role="group">
@@ -16,7 +16,7 @@ export function TowerSketch({ current }: { current: string }) {
       <g stroke={INK} strokeWidth="2" fill="none" strokeLinejoin="round" strokeLinecap="round">
         <g filter="url(#sk-wobble)">
           <circle cx="430" cy="74" r="30" fill={INK} /><circle cx="430" cy="74" r="38" stroke={RED} strokeWidth="4" strokeDasharray="11 7" />
-          <path d="M10 872q60 -22 120 -6t130 0t130 2t120 4" strokeWidth="3" /><path d="M46 866q2 -30 -2 -54M44 838l-14 -14M46 830l14 -16M470 868q-3 -34 2 -60M470 838l14 -15M471 828l-12 -12" strokeWidth="3" />
+          <path d="M10 872q60 -22 120 -6t130 0t130 2t120 4" strokeWidth="3" transform={`translate(0 ${BASE - 900})`} /><path transform={`translate(0 ${BASE - 900})`} d="M46 866q2 -30 -2 -54M44 838l-14 -14M46 830l14 -16M470 868q-3 -34 2 -60M470 838l14 -15M471 828l-12 -12" strokeWidth="3" />
           <path d={`M${top.x - top.half - 8} ${top.y + H}l-6 -26h16v10h16v-10h18v10h18v-10h18v10h18v-10h18v10h14v-10h18l-7 26Z`} fill="#a89a7e" />
         </g>
         {tower.floors.map((f, i) => {

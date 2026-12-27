@@ -11,12 +11,12 @@
   "family": "Humains",
   "tagline": "Un assassin au masque d'oiseau qui tourne, fond, frappe et s'échappe.",
   "description": [
-    "Masque à long bec, deux dagues courbes et un fusil à fumée en bandoulière : c'est l'ennemi le plus rapide de son niveau. Il ne reste jamais en face, mais tourne autour de sa proie en attendant l'ouverture."
+    "Masque à long bec, deux dagues courbes et un fusil à fumée en bandoulière. Haut de 2,24 m, il traîne derrière lui une épaisse fumée noire. Il ne reste jamais en face, mais tourne autour de sa proie en attendant l'ouverture."
   ],
   "model": "egorgeur",
   "states": [
-    "ralentissement",
-    "sensible"
+    "sensible",
+    "ralentissement"
   ],
   "moves": [
     {
@@ -34,11 +34,11 @@
       "id": "gorge",
       "name": "Coup à la gorge",
       "kind": "melee",
-      "parry": "stun",
+      "parry": "deflect",
       "sources": [
         "MeleeAttacks/Enemy_Cutthroat_Throat"
       ],
-      "description": "Il s'avance et vise la gorge. Paré, il est étourdi et l'enchaînement s'arrête ; sinon il bondit en arrière et lance ses dagues. En arène, le coup reçu inflige [[state:sensible|Brèche]] pendant 5 s.",
+      "description": "Il s'avance et vise la gorge, très vite. Parer ce coup ne l'arrête pas : il bondit en arrière et lance ses dagues. En arène, le coup reçu inflige [[state:sensible|Brèche]] pendant 5 s.",
       "states": [
         "sensible"
       ]
@@ -47,11 +47,11 @@
       "id": "dagues",
       "name": "Dagues croisées",
       "kind": "ranged",
-      "parry": "deflect",
+      "parry": "stun",
       "sources": [
         "MobSpells/Cutthroat_Throat"
       ],
-      "description": "Après son bond arrière, deux dagues partent en se croisant, le long de deux lignes grises. Une seule parade les dévie toutes les deux ; un mur les arrête.",
+      "description": "Après son bond arrière, deux dagues partent en se croisant, le long de deux lignes grises. Une seule parade les renvoie toutes les deux ; un mur les arrête. Il n'est étourdi que si la gorge et les dagues ont été parées.",
       "states": []
     },
     {
@@ -62,7 +62,7 @@
       "sources": [
         "MobSpells/Cutthroat_Smoke"
       ],
-      "description": "Il se replace, puis tire un grand cône rouge. La fumée reste 3 secondes et blesse ceux qui y demeurent. Elle engourdit : déplacement et attaques deux fois plus lents pendant quelques secondes. Un mur en abrite.",
+      "description": "Il se replace, puis tire un grand cône rouge, dont la marque s'efface une fois le tir parti. La fumée reste 5 secondes et blesse ceux qui y demeurent. Elle engourdit : déplacement et attaques deux fois plus lents pendant quelques secondes. Un mur en abrite.",
       "states": [
         "ralentissement"
       ]
@@ -70,7 +70,7 @@
   ],
   "tips": [
     "Changez de direction dès que la bande de ruée se fige et que ses lames luisent.",
-    "Parez le coup à la gorge : il coupe court au reste.",
+    "Parez la gorge puis les dagues : les deux ensemble l'étourdissent.",
     "Ne restez pas dans la fumée ; une esquive traverse le tir, pas le nuage."
   ],
   "notes": [
@@ -80,5 +80,9 @@
   "related": [
     "mob:chasseur",
     "mob:garde-arbaletrier"
-  ]
+  ],
+  "kana": {
+    "text": "シズカニ",
+    "meaning": "Chut…"
+  }
 }

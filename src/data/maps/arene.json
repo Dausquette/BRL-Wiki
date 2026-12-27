@@ -33,11 +33,11 @@
     },
     {
       "title": "Bonus entre les salles",
-      "text": "Un personnage sort de la porte et propose à chacun des bonus : on en prend un de chaque. Passer la porte sans choisir tire au hasard. Il propose 3 objets, 4 à partir de l'étage 10 et 5 à partir de l'étage 20, tous différents. Après l'étage 8, Flora propose un compagnon dans sa salle."
+      "text": "Un personnage sort de la porte et offre à chacun un seul choix, gratuit : un objet parmi 3, sans relance, ou un Dé du destin. Il montre 4 objets à partir de l'étage 10 et 5 à partir de l'étage 20, tous différents. La Chance joue, comme chez le marchand. Passer la porte sans choisir tire au hasard. Après l'étage 8, Flora propose un compagnon dans sa salle."
     },
     {
       "title": "Marchands",
-      "text": "Après chaque étage, au village, deux marchands : celui des objets, avec sa charrette et sa mule, et le marchand magique, caché sous son voile, qui vend les consommables. On ne le voit qu'à moins de 5 m. Le premier propose 3 objets, puis 4 dès l'étage 9 et 5 dès l'étage 19."
+      "text": "Après chaque étage, au village, deux marchands : celui des objets, avec sa charrette et sa mule, et le marchand magique, caché sous son voile, qui vend les consommables ; ils ne se revendent pas. On ne le voit qu'à moins de 5 m. Le premier propose 3 objets, puis 4 dès l'étage 9 et 5 dès l'étage 19."
     },
     {
       "title": "La forge de Godo",

@@ -708,7 +708,7 @@
     "summary": "Raccourcit la recharge des deux sorts du compagnon et de l'état qu'il pose.",
     "formula": [
       "Recharge du compagnon × (1 − CDR du compagnon). Elle est à part de la CDR du héros et de son plafond.",
-      "Elfe au rang 8 : −24 %. Un état toutes les 10 s revient alors toutes les 7,6 s."
+      "Elfe au rang 8 : −24 %. Un état toutes les 35 s revient alors toutes les 26,6 s."
     ]
   },
   {

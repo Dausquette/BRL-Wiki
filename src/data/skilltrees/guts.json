@@ -33,7 +33,8 @@
       }
     ],
     "upgrades": [
-      "Le coup lourd est le seul dont les dégâts monteront avec le temps de charge, par une de ses voies."
+      "Le coup lourd est le seul dont les dégâts monteront avec le temps de charge, par une de ses voies.",
+      "Rang 2 au niveau 3, rang 3 au niveau 6, rang 4 au niveau 9, rang 5 au niveau 12."
     ],
     "ideas": [],
     "stats": [
@@ -80,7 +81,8 @@
       "Un seul des deux sorts : on choisit au rang 1.",
       "Voie des Dégâts, commune aux deux, rang 5, Alternance : l'autre sort prend la place quand il n'y a plus de carreaux, ou moins de 50 de rage.",
       "Deux des rangs de l'arbalète donnent chacun 2 carreaux de plus.",
-      "Une entrave viendra renforcer le canon, sans doute l'étourdissement."
+      "Une entrave viendra renforcer le canon, sans doute l'étourdissement.",
+      "Rang 2 au niveau 3, rang 3 au niveau 6, rang 4 au niveau 9, rang 5 au niveau 12."
     ],
     "ideas": [],
     "stats": [
@@ -122,7 +124,8 @@
     ],
     "upgrades": [
       "Le coup léger s'améliore par cet arbre.",
-      "Sacrifice, au rang 3, demandera une condition particulière, à définir."
+      "Sacrifice, au rang 3, demandera une condition particulière, à définir.",
+      "Rang 2 au niveau 3, rang 3 au niveau 6."
     ],
     "ideas": [],
     "stats": [
@@ -162,7 +165,8 @@
     ],
     "upgrades": [
       "La seconde charge d'esquive s'obtiendra dans l'arbre.",
-      "Rang optionnel : demande l'esquive au rang 2 et l'arbalète au rang 1."
+      "Rang optionnel : demande l'esquive au rang 2 et l'arbalète au rang 1.",
+      "Rang 2 au niveau 3, rang 3 au niveau 6."
     ],
     "ideas": [],
     "stats": [
@@ -201,7 +205,8 @@
     ],
     "upgrades": [
       "La [[stat:rip|riposte]] viendra de cet arbre : +10 % d'Attaque et de Puissance pendant 5 s après une parade réussie.",
-      "Rang optionnel : demande la parade au rang 2 et le canon au rang 1."
+      "Rang optionnel : demande la parade au rang 2 et le canon au rang 1.",
+      "Rang 2 au niveau 3, rang 3 au niveau 6."
     ],
     "ideas": [],
     "stats": [
@@ -239,7 +244,8 @@
     ],
     "upgrades": [
       "Le Courage ne s'utilise qu'avec son rang 1.",
-      "Une seule des deux branches."
+      "Une seule des deux branches.",
+      "Rang 2 au niveau 3, rang 3 au niveau 6."
     ],
     "ideas": [],
     "stats": [
@@ -278,9 +284,9 @@
       }
     ],
     "upgrades": [
-      "Il se prend à partir du niveau 5.",
       "Une seule des deux branches.",
-      "La Frénésie du fauve sera refaite."
+      "La Frénésie du fauve sera refaite.",
+      "Rang 1 au niveau 5, rang 2 au niveau 8, rang 3 au niveau 11."
     ],
     "ideas": [],
     "stats": [

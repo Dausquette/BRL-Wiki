@@ -99,6 +99,15 @@
         "empoisonnement",
         "vulnerable"
       ]
+    },
+    {
+      "id": "azan",
+      "name": "Azan",
+      "era": "Post-Éclipse",
+      "role": "Tank",
+      "signature": "À définir.",
+      "kit": [],
+      "synergies": []
     }
   ]
 }

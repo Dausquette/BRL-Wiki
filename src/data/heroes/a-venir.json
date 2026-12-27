@@ -59,20 +59,6 @@
       ]
     },
     {
-      "id": "pippin",
-      "name": "Pippin",
-      "era": "Âge d'or",
-      "role": "Tank",
-      "signature": "Charge, saisie et protection des alliés.",
-      "kit": [],
-      "synergies": [
-        {
-          "name": "Charge du Faucon",
-          "text": "Sous un ordre de Casca, la charge de Pippin renverse tous les ennemis sur sa ligne."
-        }
-      ]
-    },
-    {
       "id": "farnese",
       "name": "Farnese",
       "era": "Post-Éclipse",
@@ -106,7 +92,12 @@
       "era": "Post-Éclipse",
       "role": "Tank",
       "signature": "À définir.",
-      "kit": [],
+      "kit": [
+        {
+          "title": "À l'étude : sweet spot",
+          "text": "Chaque sweet spot réussi lui rend un peu de vie. Montant à définir."
+        }
+      ],
       "synergies": []
     }
   ]

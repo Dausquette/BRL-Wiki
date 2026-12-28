@@ -313,7 +313,7 @@
           "name": "Distance et invincibilité de l'esquive",
           "summary": "L'esquive est invincible du début à la fin.",
           "guts": "4 m, 15 images (0,25 s)",
-          "serpico": "4 m, 15 images (0,25 s)",
+          "serpico": "3 m, 5,5 m en mode vent, 15 images (0,25 s)",
           "bounds": "",
           "formula": [
             "Aucun dégât ni effet pendant ce temps."
@@ -652,10 +652,10 @@
           "id": "gold",
           "name": "Or gagné",
           "summary": "Or reçu à la fin de chaque vague. Chaque joueur touche la somme entière.",
-          "guts": "(80 × vague + 30 × étage) × jauge",
+          "guts": "(64 × vague + 24 × étage) × jauge",
           "bounds": "",
           "formula": [
-            "Exemple : vague 3 de l'étage 10, jauge à 80 % : (240 + 300) × 0,8 = 432 or.",
+            "Exemple : vague 3 de l'étage 10, jauge à 75 % : (192 + 240) × 0,75 = 324 or.",
             "La jauge part de 100 % et se vide pendant la vague : finir vite paie plus.",
             "Elle se vide en 10 s, plus 1 s par tranche de 10 points de vie à abattre, divisée par le nombre de joueurs.",
             "Pas de jauge contre un boss : 150 or par joueur.",
@@ -678,9 +678,9 @@
           "id": "price",
           "name": "Prix des objets",
           "summary": "Prix chez le marchand, entre deux étages.",
-          "guts": "Commun : 250 à 350 or",
+          "guts": "Commun : 375 à 450 or",
           "status": "draft",
-          "bounds": "Réductions : 50 % au plus, sur les objets seulement"
+          "bounds": "Réductions : 50 % au plus, sur les objets et les consommables"
         },
         {
           "id": "luck",
@@ -703,14 +703,15 @@
           "guts": "0",
           "status": "draft",
           "formula": [
-            "Sans dé, une relance coûte 100 or, puis ×1,25 à chaque fois."
+            "À chaque relance, au choix : un dé ou de l'or. En or : 100, puis ×1,25 à chaque fois.",
+            "Un dé coûte 200 or chez le marchand, 3 au plus par passage."
           ]
         },
         {
           "id": "tree",
           "name": "Fragments de sortilège",
           "summary": "Points de l'arbre de compétences.",
-          "guts": "4 au départ, 150 or pièce",
+          "guts": "4 au départ, 400 or pièce",
           "status": "draft"
         }
       ],
@@ -1024,7 +1025,7 @@
     {
       "id": "relance",
       "name": "Relance",
-      "text": "Changer les cartes proposées, avec un [[stat:dice|Dé du destin]] ou de l'or. Le prix est le même pour les objets et les bénédictions : 100 or, puis ×1,25 à chaque fois."
+      "text": "Changer les cartes proposées. À chaque fois, on choisit de payer avec un [[stat:dice|Dé du destin]] ou de l'or. Le prix est le même pour les objets et les bénédictions : 100 or, puis ×1,25 à chaque fois."
     },
     {
       "id": "ruee",

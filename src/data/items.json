@@ -200,7 +200,7 @@
     "kind": "mythique",
     "family": "Or et destin",
     "status": "wip",
-    "effect": "2 cartes de plus : jusqu'à 7 chez le PNJ, avec les cartes gagnées en montant de niveau.",
+    "effect": "2 cartes de plus : jusqu'à 7 chez le marchand, avec les cartes gagnées en montant de niveau.",
     "quest": "À définir.",
     "nameTbd": true
   },
@@ -223,7 +223,7 @@
     "family": "Applique un état",
     "status": "wip",
     "effect": "Brûlure sur qui nous frappe.",
-    "price": "300",
+    "price": "400",
     "states": [
       "brulure"
     ],
@@ -237,7 +237,7 @@
     "status": "wip",
     "effect": "À l'arrivée d'une esquive, Gel dans une zone de 2,5 m de diamètre autour du héros. Un peu de vitesse.",
     "legendary": "Une parade réussie pose un glyphe de 5 m autour de toi : tous les ennemis dedans reçoivent 1 cumul de Gel et des dégâts de 200 % de ta Puissance.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "ms"
     ],
@@ -274,7 +274,7 @@
     "status": "draft",
     "effect": "Saignement sur qui nous frappe, plus d'armure.",
     "legendary": "Un ennemi qui saigne a 50 % de chances d'être touché en critique.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "armor"
     ],
@@ -290,7 +290,7 @@
     "status": "draft",
     "effect": "Le sort de contrôle applique Brûlure.",
     "legendary": "L'explosion d'un ennemi tué en brûlant est deux fois plus large.",
-    "price": "300",
+    "price": "400",
     "states": [
       "brulure"
     ],
@@ -307,7 +307,7 @@
     "status": "draft",
     "effect": "Un ennemi qui s'épuise est empoisonné. Un peu de PV max.",
     "legendary": "L'Empoisonnement dure tout l'épuisement.",
-    "price": "300",
+    "price": "400",
     "states": [
       "empoisonnement"
     ],
@@ -335,7 +335,7 @@
     "status": "draft",
     "effect": "Le sort projectile applique Gel. Les projectiles sont plus gros.",
     "legendary": "Le Gel éternel se cumule jusqu'à 5, pour 600 % de Puissance.",
-    "price": "350",
+    "price": "450",
     "stats": [
       "zone"
     ],
@@ -366,7 +366,7 @@
     "status": "draft",
     "effect": "Un sweet spot du coup lourd applique Vulnérable.",
     "legendary": "Prolonge de 1 s tous les états de la cible.",
-    "price": "350",
+    "price": "450",
     "stats": [
       "dur"
     ],
@@ -385,7 +385,7 @@
     "status": "draft",
     "effect": "Tes coups fatiguent plus vite les ennemis, et tu attaques un peu plus vite.",
     "legendary": "Quand la fatigue d'un ennemi passe 25, 50 puis 75 %, il devient Vulnérable.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "fat",
       "aspd"
@@ -423,7 +423,7 @@
     "status": "draft",
     "effect": "Une parade qui étourdit pose l'état choisi ; vitesse d'attaque.",
     "legendary": "L'état choisi sur 5 m et prochain sort ×2 (hors coup léger).",
-    "price": "350",
+    "price": "450",
     "stats": [
       "aspd"
     ],
@@ -443,7 +443,7 @@
     "status": "draft",
     "effect": "Le sort de contrôle applique Empoisonnement.",
     "legendary": "Un ennemi mort empoisonné laisse un nuage de 3 m pendant 3 s.",
-    "price": "300",
+    "price": "400",
     "states": [
       "empoisonnement"
     ],
@@ -475,7 +475,7 @@
     "status": "wip",
     "effect": "Le coup lourd applique un état au hasard, absent de l'ennemi.",
     "legendary": "2 états au lieu d'un. Le bonus de sweet spot du Courroux passe de +50 à +100 % et dure 15 s au lieu de 10.",
-    "price": "350",
+    "price": "450",
     "stats": [
       "ssm"
     ],
@@ -491,7 +491,7 @@
     "status": "wip",
     "effect": "Augmente les dégâts de tous les états.",
     "legendary": "Les états que tu poses durent 50 % de plus.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "dot"
     ],
@@ -515,7 +515,7 @@
     "status": "wip",
     "effect": "Dégâts du sweet spot en plus. Un sweet spot qui touche un ennemi te soigne en 3 s et augmente tous tes dégâts pendant 5 s. Recharge 20 s.",
     "legendary": "Un coup relâché au sweet spot ne peut pas être interrompu.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "ssm"
     ],
@@ -549,7 +549,7 @@
     "status": "draft",
     "effect": "Des dégâts critiques en plus. À partir du Rare, un sweet spot est toujours critique.",
     "legendary": "+0,5 aux dégâts critiques des sweet spots.",
-    "price": "350",
+    "price": "450",
     "stats": [
       "crit",
       "critd"
@@ -582,7 +582,7 @@
     "family": "Sort projectile",
     "status": "wip",
     "effect": "Charges en plus pour le sort projectile. À partir du Rare, des projectiles en plus par tir.",
-    "price": "350",
+    "price": "450",
     "stats": [
       "ech",
       "enb"
@@ -617,7 +617,7 @@
     "status": "wip",
     "effect": "La parade couvre 360° dès le Commun, et tu gagnes beaucoup de Puissance.",
     "legendary": "Chaque coup paré réduit de 2 s la recharge de tous tes sorts, sauf l'esquive.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "pa",
       "pow"
@@ -639,7 +639,7 @@
     "status": "wip",
     "effect": "Armure et boucliers, pour soi et les alliés.",
     "legendary": "Bouclier gris-vert : 50 % des dégâts subis sur 8 s, puis soigne en 5 s 20 % de ce qu'il en reste.",
-    "price": "350",
+    "price": "450",
     "stats": [
       "armor",
       "shield"
@@ -654,7 +654,7 @@
     "status": "draft",
     "effect": "Renforce le sort soutien.",
     "legendary": "Qui reçoit le bouclier, soi compris, est invincible 1 s.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "ally",
       "shield"
@@ -666,9 +666,9 @@
     "kind": "partage",
     "family": "Or et destin",
     "status": "wip",
-    "effect": "Des Dés du destin gratuits à chaque achat du Calice, et de la chance de critique. Une fusion ne donne pas de dé. Vendre un Calice reprend des dés, et le compte peut devenir négatif.",
+    "effect": "Des Dés du destin gratuits à chaque achat du Calice, et de la chance de critique. Tant qu'il est équipé, la récompense après un combat donne 2 dés au lieu d'1. Une fusion ne donne pas de dé. Vendre un Calice reprend des dés, et le compte peut devenir négatif.",
     "legendary": "Une relance a 1 chance sur 2 de ne pas consommer de dé.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "dice",
       "crit"
@@ -724,7 +724,7 @@
     "status": "draft",
     "effect": "Augmente les stats données par tes bénédictions.",
     "legendary": "choisis un thème de bénédiction, ses stats montent de +40 % au lieu de +20 %.",
-    "price": "300",
+    "price": "400",
     "values": [
       {
         "label": "Stats des bénédictions",
@@ -745,7 +745,7 @@
     "family": "Défense",
     "status": "wip",
     "effect": "Donne de l'armure, et de l'Attaque selon ton armure.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "armor",
       "att"
@@ -780,7 +780,7 @@
     "family": "Défense",
     "status": "wip",
     "effect": "Donne des points de vie, et de la Puissance selon tes PV max.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "hp",
       "pow"
@@ -816,7 +816,7 @@
     "status": "wip",
     "effect": "Réduit la recharge des sorts, et donne de la Puissance selon ta CDR.",
     "legendary": "Ton plafond de CDR passe de 40 à 60 %.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "cdr",
       "pow"
@@ -851,7 +851,7 @@
     "status": "wip",
     "effect": "À 25 % de tes PV ou moins, tous tes dégâts sont multipliés. Le bonus est fixe et se calcule en dernier.",
     "legendary": "Baroud d'honneur : une fois par étage, un coup mortel ne te tue pas et te ramène à 25 % de tes PV.",
-    "price": "300",
+    "price": "400",
     "values": [
       {
         "label": "Dégâts sous 25 % de PV",
@@ -873,7 +873,7 @@
     "status": "wip",
     "effect": "Plus de dégâts contre les élites, les apôtres et les boss, et moins de dégâts reçus de leur part. Les états et entraves que tu subis durent moins longtemps.",
     "legendary": "À chaque combat d'apôtre, une Intervention du Skull Knight gratuite : une vie en plus. Sous 30 % de ses PV, un apôtre subit 25 % de dégâts en plus.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "elite",
       "dr",
@@ -917,7 +917,7 @@
     "family": "Dégâts",
     "status": "wip",
     "effect": "Toutes les X secondes, ton prochain coup ou sort frappe une fois de plus : 100 % de l'Attaque + 100 % de la Puissance.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "att",
       "pow"
@@ -951,10 +951,11 @@
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
-    "effect": "Relance les cartes proposées.",
+    "effect": "Relance les cartes proposées. 3 au plus par passage chez le marchand.",
     "stats": [
       "dice"
-    ]
+    ],
+    "price": "200"
   },
   {
     "id": "c-rune",
@@ -962,21 +963,20 @@
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
-    "effect": "Remet un sort à zéro et rend ses fragments.",
-    "price": "600",
+    "effect": "Remet un sort au rang 0 et rend tous ses fragments. Le coup lourd, le projectile ou le soutien redevient inactif. 1 par passage.",
+    "price": "1000",
     "stats": [
       "tree"
     ]
   },
   {
     "id": "c-charge",
-    "name": "Charge de bénédiction",
+    "name": "Éclat de lune",
     "kind": "consommable",
     "family": "Consommable",
-    "status": "draft",
-    "effect": "Donne une bénédiction, si le niveau le permet.",
-    "price": "600",
-    "nameTbd": true
+    "status": "wip",
+    "effect": "Donne 1 bénédiction, si le niveau le permet.",
+    "price": "600"
   },
   {
     "id": "c-amelio",
@@ -984,8 +984,8 @@
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
-    "effect": "Fait monter un sort. Le niveau 1 en coûte 1, le niveau 5 en coûte 5.",
-    "price": "150",
+    "effect": "Fait monter un sort. Le rang 1 en coûte 1, le rang 5 en coûte 5. Sans limite chez le marchand.",
+    "price": "400",
     "stats": [
       "tree"
     ]
@@ -996,8 +996,8 @@
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
-    "effect": "Monte le niveau du familier.",
-    "price": "500"
+    "effect": "Monte le niveau du compagnon : 1 panier pour le niveau 2, 2 pour le 3, 3 pour le 4, 4 pour le 5. 2 au plus par passage.",
+    "price": "300"
   },
   {
     "id": "c-poudre",
@@ -1005,8 +1005,8 @@
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
-    "effect": "Soigne. 60 % des PV en 4 s.",
-    "price": "220",
+    "effect": "Soigne. 60 % des PV en 4 s. 3 au plus par passage.",
+    "price": "200",
     "stats": [
       "heal"
     ]
@@ -1017,8 +1017,8 @@
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
-    "effect": "Rend une vie au groupe. Partagé par toute l'équipe.",
-    "price": "1000, 1500, 2000",
+    "effect": "Rend une vie au groupe. 1 par passage, partagée par toute l'équipe.",
+    "price": "1500",
     "stats": [
       "lives"
     ]
@@ -1072,7 +1072,7 @@
     "status": "draft",
     "effect": "Un peu de chaque : Attaque, vitesse d'attaque, PV.",
     "legendary": "Chacune de ces stats est multipliée par 1,05.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "att",
       "aspd",
@@ -1117,7 +1117,7 @@
     "status": "draft",
     "effect": "Un peu de chaque : PV, armure, résistance aux effets, Ténacité.",
     "legendary": "Chacune de ces stats est multipliée par 1,05.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "hp",
       "armor",
@@ -1172,7 +1172,7 @@
     "status": "wip",
     "effect": "Le coup lourd, le sort projectile et le sort de contrôle font plus de dégâts.",
     "legendary": "Un ennemi touché par tes 3 sorts offensifs en moins de 8 s subit une explosion de 150 % de ta stat la plus haute, Attaque ou Puissance.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "sdmg"
     ],
@@ -1197,7 +1197,7 @@
     "status": "draft",
     "effect": "Le coup lourd, le sort projectile et le sort de contrôle sont plus grands. Un peu de PV max.",
     "legendary": "Toucher 3 ennemis ou plus avec un même sort te donne un bouclier de 10 % de tes PV max, une fois toutes les 5 s.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "zone",
       "hp"
@@ -1232,7 +1232,7 @@
     "status": "draft",
     "effect": "Le coup lourd, le sort projectile et le sort de contrôle partent plus vite et portent un peu plus loin.",
     "legendary": "Un coup reçu n'interrompt plus la préparation de tes sorts.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "prep",
       "range"
@@ -1267,7 +1267,7 @@
     "status": "wip",
     "effect": "Donne de l'armure et de la vitesse de déplacement.",
     "legendary": "Une esquive te donne pendant 3 s un bouclier égal à ton armure totale. Recharge 10 s ; il ne se cumule pas et une autre esquive ne le prolonge pas.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "armor",
       "ms"
@@ -1301,8 +1301,8 @@
     "family": "Or et destin",
     "status": "wip",
     "effect": "Beaucoup plus d'or, des objets bien moins chers, et de la Puissance.",
-    "legendary": "Quand tu bannis un objet, un objet que tu possèdes est proposé à sa place, en Commun. Ta Chance s'ajoute à ta chance de critique.",
-    "price": "350",
+    "legendary": "Ta Chance s'ajoute à ta chance de critique.",
+    "price": "450",
     "stats": [
       "gold",
       "price",
@@ -1346,7 +1346,7 @@
     "status": "wip",
     "effect": "De l'Attaque, de l'or et de la Chance.",
     "legendary": "Chaque Dé du destin dépensé donne +1 % de dégâts, calculés en dernier, sans limite.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "att",
       "gold",
@@ -1390,7 +1390,7 @@
     "status": "wip",
     "effect": "Des soins plus forts, et un compagnon qui frappe plus fort.",
     "legendary": "Tous les compagnons de l'équipe, le tien compris : 30 % de CDR et +50 % de dégâts.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "heal",
       "cdmg"
@@ -1424,7 +1424,7 @@
     "status": "wip",
     "effect": "Un compagnon plus rapide, plus solide, qui frappe plus souvent et dont l'état dure plus longtemps.",
     "legendary": "Ton compagnon fait ×1,5 dégâts, calculés en dernier.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "cms",
       "clcd",
@@ -1478,7 +1478,7 @@
     "status": "draft",
     "effect": "Réduit la recharge de tes sorts et celle de ton compagnon.",
     "legendary": "Ton compagnon copie ta chance de critique et tes dégâts critiques.",
-    "price": "300",
+    "price": "400",
     "stats": [
       "cdr",
       "ccdr"
@@ -1506,21 +1506,11 @@
     "nameTbd": true
   },
   {
-    "id": "c-ban",
-    "name": "Anathème",
-    "kind": "consommable",
-    "family": "Consommable",
-    "status": "wip",
-    "effect": "Bannit un objet partagé proposé : il ne sort plus pour toi de toute la run. Chaque marchand en donne un ; 5 achats au plus par run.",
-    "price": "600"
-  },
-  {
     "id": "c-compagnon",
     "name": "Nouveau compagnon",
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
-    "effect": "Remplace ton compagnon. L'ancien n'est pas vendu et ses boosts sont perdus.",
-    "price": "2000"
+    "effect": "Offert par Flora en mode Arène : le marchand n'en vend pas. Il remplace ton compagnon, dont les bonus sont perdus."
   }
 ]

@@ -5,10 +5,10 @@
     "kind": "etat",
     "status": "draft",
     "duration": "2,5 s",
-    "summary": "Dégâts rapides ; un ennemi tué en brûlant explose.",
+    "summary": "Dégâts rapides ; un ennemi tué en brûlant lâche une onde de flamme.",
     "rules": [
       "4 + 4 % Attaque + 4 % Puissance toutes les 0,5 s.",
-      "Explosion : 75 % de l'Attaque ou 50 % de la Puissance, selon la plus haute stat du héros. Zone de 3 m de diamètre, qui applique Brûlure."
+      "Explosion : un ennemi tué en brûlant lâche une onde de choc de flamme transparente de 3 m de diamètre. Elle fait 75 % de l'Attaque ou 50 % de la Puissance, selon la plus haute stat du héros, et applique Brûlure."
     ],
     "color": "#e8772e",
     "lock": true
@@ -171,7 +171,7 @@
     "duration": "selon le coup",
     "summary": "La cible se déplace moins vite.",
     "rules": [
-      "Sur un ennemi : Guts ralentit de 25 % avec l'[[spell:guts.sort-projectile|arbalète]] pendant 1,5 s, 25 à 50 % avec le [[spell:guts.sort-de-controle|canon]] pendant 3 s.",
+      "Sur un ennemi : Guts ralentit de 25 % avec l'[[spell:guts.sort-projectile|arbalète]] pendant 1,5 s, 25 à 50 % avec le [[spell:guts.sort-de-controle|canon]] pendant 3 s. Serpico ralentit de 40 % sur ses [[spell:serpico.sort-de-controle|chausse-trappes]] et de 30 % dans son tourbillon.",
       "Sur un héros : par certaines créatures. La [[stat:ten]] en réduit la force.",
       "En [[map:arene|mode Arène]], par coup reçu : [[mob:loup]] (morsure) 20 %, 1,5 s ; [[mob:mort-vivant-guerrier]] (coup d'épée) 20 %, 2 s ; [[mob:sanglier]] (charge) 30 %, 2,5 s ; [[mob:garde-fantassin]] (coup d'épée) 25 %, 2,5 s ; [[mob:fauve-corrompu]] (coup de queue) 30 %, 5 s ; [[mob:apotre-mante]] (faux jaillissantes) 30 %, 5 s.",
       "Les ralentissements ne s'additionnent pas : seul le plus fort compte."

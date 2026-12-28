@@ -33,11 +33,11 @@
     },
     {
       "title": "Bonus entre les salles",
-      "text": "Un personnage sort de la porte et offre à chacun un seul choix, gratuit : un objet parmi 3, sans relance, ou un Dé du destin. Il montre 4 objets à partir de l'étage 10 et 5 à partir de l'étage 20, tous différents. La Chance joue, comme chez le marchand. Passer la porte sans choisir tire au hasard. Après l'étage 8, Flora propose un compagnon dans sa salle."
+      "text": "Un personnage sort de la porte et offre à chacun une seule récompense, gratuite et au choix : un objet commun parmi 3, sans relance, ou un Dé du destin (2 avec un [[item:des]] équipé). La Chance joue, comme chez le marchand. Passer la porte sans choisir tire au hasard. Après l'étage 8, Flora propose un compagnon dans sa salle."
     },
     {
       "title": "Marchands",
-      "text": "Après chaque étage, au village, deux marchands : celui des objets, avec sa charrette et sa mule, et le marchand magique, caché sous son voile, qui vend les consommables ; ils ne se revendent pas. On ne le voit qu'à moins de 5 m. Le premier propose 3 objets, puis 4 dès l'étage 9 et 5 dès l'étage 19."
+      "text": "Après chaque étage, au village, deux marchands : celui des objets, avec sa charrette et sa mule, et le marchand magique, caché sous son voile, qui vend les consommables ; ils ne se revendent pas. On ne le voit qu'à moins de 5 m. Le premier propose 3 objets, puis 4 dès l'étage 9 et 5 dès l'étage 19. Les limites d'achat des consommables valent à chaque passage et pour chaque joueur, sauf l'[[item:c-skull]] : une seule pour tout le groupe."
     },
     {
       "title": "La forge de Godo",
@@ -116,8 +116,8 @@
       "text": "Avec la touche Interagir, le héros monte sur la rambarde, adossé au pot de fleurs, face à la lune ou au mont Fuji."
     },
     {
-      "title": "Les salles à venir",
-      "text": "Dix-sept salles toutes différentes sont en préparation : volcan, verre, arcanes, temple, neige, caverne à stalagmites, marécage, jungle maya, cimetière, mine abandonnée, plage à l'épave, bibliothèque, abysse, terrasse de château, Éclipse, toits de cathédrale sous l'orage et canyons. La [[mob:necromancienne]] aura la sienne, ronde, sur un abîme."
+      "title": "Les salles",
+      "text": "Huit salles sont refaites, chacune avec son décor : la salle ronde de la [[mob:necromancienne]], le temple, la caverne à stalagmites, la plage à l'épave, le cimetière, la mine abandonnée, la bibliothèque et la terrasse de Versailles. Dix autres sont en préparation : volcan, verre, arcanes, neige, marécage, jungle maya, abysse, Éclipse, toits de cathédrale sous l'orage et canyons."
     }
   ],
   "facts": [
@@ -143,7 +143,7 @@
     },
     {
       "label": "Décors",
-      "value": "Caverne, montagne, neige, marécage, forêt, canyon, rues de Koka, bord de mer, tombeau, mairie, terres arides, salle des arcanes, volcan, temple, salle de verre et étoile volcanique"
+      "value": "Caverne, mine abandonnée, neige, marécage, salle ronde, terrasse de Versailles, canyon, forêt, rues de Koka, bord de mer, cimetière, bibliothèque, terres arides, salle des arcanes, volcan, temple, salle de verre et plage à l'épave"
     },
     {
       "label": "Forge de Godo",
@@ -193,7 +193,7 @@
     }
   ],
   "floorNotes": {
-    "etage-05": "La [[mob:necromancienne]], seule. Une grande salle ronde sur un abîme, aux dalles fendues de failles violettes, lui est préparée.",
+    "etage-05": "La [[mob:necromancienne]], seule, dans une grande salle ronde sur un abîme, aux dalles fendues de failles violettes.",
     "etage-08": "Un [[mob:paysan-goule]] seul, qui devient l'[[mob:apotre-mante]].",
     "etage-10": "[[mob:sir-bayrou]], d'abord sous sa forme humaine, puis en [[mob:sir-bayrou-apotre|apôtre]].",
     "etage-14": "Un [[mob:chasseur]] seul, qui devient le [[mob:fauve-corrompu]].",
@@ -204,7 +204,7 @@
     "etage-18": "Palier suivant : la forge de Godo, puis le village.",
     "etage-23": "La [[mob:necromancienne]] revient, dans la même salle.",
     "etage-25": "Le [[mob:paysan-goule]] puis le [[mob:chasseur]], et ce qu'ils cachent.",
-    "etage-26": "Une plage est préparée pour cet étage : l'épave d'un navire sur un brise-lames, et la mer à l'est.",
+    "etage-26": "Une plage : l'épave d'un navire sur un brise-lames, et la mer à l'est.",
     "etage-27": "Palier suivant : la forge de Godo, puis le village.",
     "etage-30": "Dernier étage : la [[mob:necromancienne]], l'[[mob:apotre-mante]] puis le [[mob:fauve-corrompu]]."
   },

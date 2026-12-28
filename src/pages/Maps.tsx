@@ -106,7 +106,7 @@ function PoiSheet({ map, p }: { map: GameMap; p: Poi }) {
 }
 
 const LABEL: Record<string, string> = {
-  Marecage: 'Marécage', Foret: 'Forêt', Aride: 'Terres arides', Etoile: 'Salle en étoile', Koka: 'Rues de Koka', Marin: 'Bord de mer',
+  Marecage: 'Marécage', Foret: 'Forêt', Aride: 'Terres arides', Ronde: 'Salle ronde', Mine: 'Mine abandonnée', Terrasse: 'Terrasse de Versailles', Cimetiere: 'Cimetière', Bibliotheque: 'Bibliothèque', Plage: "Plage à l'épave", Koka: 'Rues de Koka', Marin: 'Bord de mer',
   Arcanique: 'Salle des arcanes', Verre: 'Salle de verre',
 };
 const NPC: Record<string, string> = {

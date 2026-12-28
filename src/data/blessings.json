@@ -166,7 +166,7 @@
       },
       {
         "stat": "price",
-        "label": "Prix des objets",
+        "label": "Prix des objets et des consommables",
         "perRank": -3.125,
         "unit": "%"
       },

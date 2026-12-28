@@ -605,7 +605,7 @@
     "id": "gold",
     "name": "Or gagné",
     "family": "Or et tirage",
-    "base": "(80 × vague + 30 × étage) × jauge",
+    "base": "(64 × vague + 24 × étage) × jauge",
     "bounds": "",
     "summary": "Or reçu à chaque vague. Bonus et bourse personnels.",
     "formula": [
@@ -619,15 +619,15 @@
     "id": "price",
     "name": "Prix des objets",
     "family": "Or et tirage",
-    "base": "Commun : 250 à 350 or",
+    "base": "Commun : 375 à 450 or",
     "bounds": "réductions : 50 % au plus",
     "summary": "Achat, revente.",
     "formula": [
       "Rare = Commun × 1,75, arrondi à la dizaine. Épique = Commun × 3. Le Légendaire n'est jamais en vente.",
-      "Les réductions ne valent que pour les objets : jamais les consommables, les relances ni Godo.",
+      "Les réductions valent pour les objets et les consommables, jamais pour une relance en or ni pour la forge de Godo.",
       "Voleur au rang 8 : 25 %. Testament d'Anathème Légendaire : 20 %. Ensemble 45 %, sous le plafond de 50 %.",
-      "Revente : 70 % du prix payé chez le marchand, 40 % au PNJ.",
-      "Objets magnifiques (Uniques, Malins, Mythiques) : de 1 500 à 1 750 or."
+      "Revente : 70 % du prix payé chez le marchand ; jamais un consommable.",
+      "Uniques, Malins et Mythiques : chez le marchand seulement, de 1 500 à 1 750 or, quand la Chance en fait sortir un."
     ]
   },
   {
@@ -639,7 +639,7 @@
     "summary": "Tire les objets vers les raretés hautes.",
     "formula": [
       "Tirage de chaque carte, dans cet ordre (C = Chance) :",
-      "1. Unique, Mythique ou Malin, au PNJ seulement : 0,001 % + 10 % × (C ÷ 100)².",
+      "1. Unique, Mythique ou Malin, chez le marchand seulement : 0,001 % + 10 % × (C ÷ 100)².",
       "2. Épique : 25 % × (C ÷ 100)^1,4.",
       "3. Rare : R + (100 % − R) × 0,9 × C ÷ 100, où R = 10 % + 0,6 % × étage.",
       "4. Sinon, Commun. Jamais de Légendaire tiré."
@@ -665,18 +665,19 @@
     "summary": "Relancent les cartes proposées.",
     "formula": [
       "Un objet refusé ne revient pas pendant les 2 premiers dés. Relancer un coffre magnifique coûte le double.",
-      "Sans dé, une relance coûte 100 or, puis ×1,25 à chaque fois : 100, 125, 156, 195, 244…"
+      "À chaque relance, au choix : un dé ou de l'or. En or : 100, puis ×1,25 à chaque fois : 100, 125, 156, 195, 244…",
+      "Un dé coûte 200 or chez le marchand, 3 au plus par passage."
     ]
   },
   {
     "id": "tree",
     "name": "Fragments de sortilège",
     "family": "Or et tirage",
-    "base": "4 au départ, 150 or pièce",
+    "base": "4 au départ, 400 or pièce",
     "bounds": "58 pour tout l'arbre, dont 4 donnés",
     "summary": "Points de l'arbre.",
     "formula": [
-      "Tous les 6 points : un état prédisposé plus fort, ou 2 Dés du destin, ou 1 charge de bénédiction."
+      "Tous les 6 points : un état prédisposé plus fort, ou 2 Dés du destin, ou 1 [[item:c-charge|Éclat de lune]]."
     ]
   },
   {

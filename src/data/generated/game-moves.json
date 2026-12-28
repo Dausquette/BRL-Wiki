@@ -610,6 +610,46 @@
   "parry": "Stun",
   "impactFrames": 12
  },
+ "MeleeAttacks/Serpico_DashLightWind": {
+  "damage": 14,
+  "ratio": 0.9,
+  "ratioStat": "Attack",
+  "windup": 0.15,
+  "recovery": 0.4,
+  "radius": 70,
+  "parry": "Stun",
+  "impactFrames": 9
+ },
+ "MeleeAttacks/Serpico_DashHeavyWind": {
+  "damage": 18,
+  "ratio": 1.25,
+  "ratioStat": "Attack",
+  "windup": 0.5,
+  "recovery": 0.4,
+  "radius": 220,
+  "parry": "Stun",
+  "impactFrames": 30
+ },
+ "MeleeAttacks/Serpico_Skill2": {
+  "damage": 8,
+  "ratio": 0.5,
+  "ratioStat": "Attack",
+  "windup": 0.35,
+  "recovery": 0.25,
+  "range": 500,
+  "parry": "Stun",
+  "impactFrames": 21
+ },
+ "MeleeAttacks/Serpico_Skill2Wind": {
+  "damage": 12,
+  "ratio": 0.7,
+  "ratioStat": "Power",
+  "windup": 0.35,
+  "recovery": 0.25,
+  "radius": 400,
+  "parry": "Stun",
+  "impactFrames": 21
+ },
  "MeleeAttacks/Enemy_GuardAxe_Strike1": {
   "damage": 10,
   "windup": 0.64,
@@ -1448,6 +1488,16 @@
  "Dodges/Guts_Dodge": {
   "cooldown": 5,
   "distance": 400,
+  "duration": 0.25
+ },
+ "Dodges/Serpico_Dodge": {
+  "cooldown": 5,
+  "distance": 300,
+  "duration": 0.25
+ },
+ "Dodges/Serpico_DodgeWind": {
+  "cooldown": 5,
+  "distance": 550,
   "duration": 0.25
  }
 }

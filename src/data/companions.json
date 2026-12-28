@@ -36,7 +36,7 @@
     },
     {
       "title": "En changer",
-      "text": "Le marchand de l'arène vend un [[item:c-compagnon|nouveau compagnon]] pour 2 000 or. Il remplace l'ancien, dont les bonus sont perdus."
+      "text": "Le marchand de l'arène ne vend plus de compagnon : c'est Flora qui offre un [[item:c-compagnon|nouveau compagnon]]. Il remplace l'ancien, dont les bonus sont perdus."
     },
     {
       "title": "À l'étude",
@@ -70,7 +70,7 @@
       "cost": 4
     }
   ],
-  "levelsNote": "Chaque niveau donne aussi de la vie. Le nombre de friandises par niveau est à confirmer.",
+  "levelsNote": "Chaque niveau donne aussi de la vie. En Arène, ce sont des paniers garnis, à 300 or pièce. Le nombre de sucreries elfiques, en Aventure, est à confirmer.",
   "notes": [],
   "planned": 5,
   "companions": [
@@ -247,11 +247,12 @@
             },
             {
               "label": "Vie rendue au Golem",
-              "value": "2 % par seconde"
+              "value": "2 % de sa vie max par seconde"
             }
           ],
           "details": [
-            "Seuls les dégâts du poison augmentent."
+            "Seuls les dégâts du poison augmentent.",
+            "Il regagne sa vie tant qu'il est debout, en combat comme hors combat."
           ]
         },
         {

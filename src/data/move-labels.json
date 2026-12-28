@@ -64,5 +64,11 @@
   "MeleeAttacks/Serpico_Heavy": "Fente parfaite",
   "MeleeAttacks/Serpico_HeavyWind": "Lame tranchante",
   "MeleeAttacks/Serpico_Skill1": "Pas de côté et estoc",
-  "MeleeAttacks/Serpico_Skill1Wind": "Lame de vent"
+  "MeleeAttacks/Serpico_Skill1Wind": "Lame de vent",
+  "MeleeAttacks/Serpico_DashLightWind": "Traversée du vent",
+  "MeleeAttacks/Serpico_DashHeavyWind": "Bond du vent",
+  "MeleeAttacks/Serpico_Skill2": "Chausse-trappes, par seconde",
+  "MeleeAttacks/Serpico_Skill2Wind": "Tourbillon, par seconde",
+  "Dodges/Serpico_Dodge": "Pas de côté",
+  "Dodges/Serpico_DodgeWind": "Porté par le manteau"
 }

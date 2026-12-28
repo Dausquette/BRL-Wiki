@@ -2,7 +2,7 @@
 import { tower } from '../../lib/data';
 import { pen } from './pen';
 
-const INK = '#1c1714', RED = '#9c1a22', BIOME: Record<string, string> = { Caverne: '#8d8069', Aride: '#c4a672', Neige: '#e9e4d8', Marecage: '#8d927a', Foret: '#8f9466', Montagne: '#a39c90', Canyon: '#b9825e', Koka: '#8c7a72', Marin: '#93aab0', Tombeau: '#77736e', Mairie: '#b59a78', Arcanique: '#9488a6', Volcan: '#99604f', Temple: '#cbbd98', Verre: '#a9bdb8' };
+const INK = '#1c1714', RED = '#9c1a22', BIOME: Record<string, string> = { Caverne: '#8d8069', Aride: '#c4a672', Neige: '#e9e4d8', Marecage: '#8d927a', Foret: '#8f9466', Mine: '#8a7560', Terrasse: '#c9c2ae', Canyon: '#b9825e', Koka: '#8c7a72', Marin: '#93aab0', Plage: '#cdbb92', Cimetiere: '#7d8078', Bibliotheque: '#a5805c', Arcanique: '#9488a6', Volcan: '#99604f', Temple: '#cbbd98', Verre: '#a9bdb8' };
 const BOSS = new Set(['etage-05', 'etage-10', 'etage-15', 'etage-20', 'etage-30']);
 const H = 38, W = 520, BASE = tower.floors.length * H + 110;
 

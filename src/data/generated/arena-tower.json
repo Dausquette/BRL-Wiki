@@ -38,7 +38,7 @@
    "coop": "TrollAxe + Elite:TrollTrident + Ghost",
    "boss": null,
    "npc": "Encapuchonne",
-   "biome": "Montagne",
+   "biome": "Mine",
    "room": null
   },
   {
@@ -82,7 +82,7 @@
    "boss": null,
    "npc": "Rafuke + Aubergiste",
    "biome": null,
-   "room": "Etoile"
+   "room": "Ronde"
   },
   {
    "id": "etage-06",
@@ -96,7 +96,7 @@
    "coop": "GuardFootman + Elite:GuardLance + Boar",
    "boss": null,
    "npc": "MarchandBleu",
-   "biome": "Foret",
+   "biome": "Terrasse",
    "room": null
   },
   {
@@ -167,7 +167,7 @@
    "coop": "SkeletonSword + Elite:SkeletonSword + Shooter",
    "boss": null,
    "npc": "Mendiante + GarconPauvre",
-   "biome": "Tombeau",
+   "biome": "Cimetiere",
    "room": null
   },
   {
@@ -182,7 +182,7 @@
    "coop": "GuardFootman + Elite:GuardAxe + GuardLance",
    "boss": null,
    "npc": "MarchandPanier",
-   "biome": "Mairie",
+   "biome": "Bibliotheque",
    "room": null
   },
   {
@@ -322,7 +322,7 @@
    "coop": "SkeletonSword + Elite:Ghost + Shooter",
    "boss": null,
    "npc": "Jordius",
-   "biome": "Tombeau",
+   "biome": "Cimetiere",
    "room": null
   },
   {
@@ -336,7 +336,7 @@
    "boss": null,
    "npc": "Cueilleuse + Paysan",
    "biome": null,
-   "room": "Etoile"
+   "room": "Ronde"
   },
   {
    "id": "etage-24",
@@ -350,7 +350,7 @@
    "coop": "GuardFootman + Elite:GuardLance + Boar",
    "boss": null,
    "npc": "Marchand",
-   "biome": "Montagne",
+   "biome": "Terrasse",
    "room": null
   },
   {
@@ -379,7 +379,7 @@
    "coop": "Iguana + Elite:HyenaGhoul + Iguana",
    "boss": null,
    "npc": "Fermier + Menagere",
-   "biome": "Canyon",
+   "biome": "Plage",
    "room": null
   },
   {
@@ -409,7 +409,7 @@
    "coop": "GuardSword + Elite:GuardCrossbow + GuardAxe",
    "boss": null,
    "npc": "Bourgeoise + Demoiselle",
-   "biome": "Koka",
+   "biome": "Bibliotheque",
    "room": null
   },
   {
@@ -440,7 +440,7 @@
    "boss": null,
    "npc": null,
    "biome": null,
-   "room": "Etoile"
+   "room": "Ronde"
   }
  ],
  "tiers": {

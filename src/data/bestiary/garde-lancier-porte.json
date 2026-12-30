@@ -6,6 +6,7 @@
   "rank": "normal",
   "eliteOf": "garde-lancier",
   "tier": 3,
+  "force": "moyen",
   "worlds": [
     1
   ],

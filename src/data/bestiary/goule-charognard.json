@@ -5,6 +5,7 @@
   "status": "ready",
   "rank": "normal",
   "tier": 1,
+  "force": "fort",
   "worlds": [
     1
   ],

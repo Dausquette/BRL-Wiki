@@ -4,7 +4,8 @@
   "name": "Garde fantassin",
   "status": "ready",
   "rank": "normal",
-  "tier": 2,
+  "tier": 1,
+  "force": "moyen",
   "worlds": [
     1
   ],

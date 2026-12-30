@@ -65,6 +65,7 @@ for (const [f, m] of mobs) {
   if (m.gameId && !gameStats[m.gameId]) warnings.push(`${f} : pas de stats du jeu pour « ${m.gameId} »`);
   if (!['animal', 'normal', 'summon', 'apostle', 'miniboss', 'boss'].includes(m.rank)) errors.push(`${f} : rang inconnu « ${m.rank} »`);
   if (m.eliteOf) ref(f, 'mob', m.eliteOf);
+  if (m.force && (!m.tier || !['faible', 'moyen', 'fort'].includes(m.force))) errors.push(`${f} : force « ${m.force} » inconnue, ou sans tier`);
   m.moves.forEach(v => { v.states.forEach(x => ref(f, 'state', x)); v.sources.forEach(x => source(f, x)); });
   (m.places ?? []).forEach(p => ref(f, 'poi', p)); (m.related ?? []).forEach(r => { const [t, id] = r.split(/:(.*)/); ref(f, t, id); }); (m.summonedBy ?? []).forEach(r => ref(f, 'mob', r.replace('mob:', ''))); (m.forms ?? []).forEach(x => ref(f, 'mob', x.id));
 }

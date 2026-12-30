@@ -41,6 +41,7 @@ Les liens de retour (« Infligé par… ») sont calculés seuls.
   "status": "ready",
   "rank": "normal",
   "tier": 2,
+  "force": "moyen",
   "worlds": [1],
   "family": "Goules",
   "tagline": "Une phrase qui la résume.",
@@ -68,6 +69,7 @@ Les liens de retour (« Infligé par… ») sont calculés seuls.
 
 - `gameId` : ligne de `CombatStats.csv`. La vie, l'armure et la vitesse s'affichent seules : **ne jamais les recopier**. Sans ligne dans la table, on omet `gameId`.
 - `rank` : `animal`, `normal`, `summon` (invocation, avec `summonedBy` : `["mob:sir-bayrou"]`), `apostle`, `miniboss`, `boss` (ces trois rangs forment la catégorie Apôtres).
+- `force` (facultatif) : place dans le tier, `faible`, `moyen` ou `fort`. Elle s'affiche après le tier et classe les fiches.
 - `eliteOf` : élite n'est pas un rang, c'est une version renforcée d'un ennemi. Une fiche à part n'existe que si cette version a son propre modèle ; on y met l'identifiant de l'ennemi d'origine. Pour les autres, la case « Version élite » de la fiche suffit.
 - `kind` : `melee`, `ranged`, `zone`, `dash`, `summon`, `support`, `passive`.
 - `parry` : `stun` (parade étourdissante), `deflect` (coup dévié), `unparryable`, ou absent si la question ne se pose pas.

@@ -5,6 +5,7 @@
   "status": "wip",
   "rank": "normal",
   "tier": 3,
+  "force": "fort",
   "worlds": [
     1
   ],

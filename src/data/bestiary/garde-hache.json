@@ -4,7 +4,8 @@
   "name": "Garde à la hache",
   "status": "ready",
   "rank": "normal",
-  "tier": 3,
+  "tier": 2,
+  "force": "moyen",
   "worlds": [
     1
   ],

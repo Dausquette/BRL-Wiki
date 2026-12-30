@@ -31,7 +31,10 @@ const rank = (id: string) => { const i = HERO_ORDER.indexOf(id); return i < 0 ? 
 
 export const heroes = all<Hero>(heroFiles).sort((a, b) => rank(a.id) - rank(b.id) || byName(a, b));
 export const upcomingHeroes = (upcomingJson as { upcoming: UpcomingHero[] }).upcoming;
-export const mobs = all<Mob>(mobFiles).sort((a, b) => (a.tier ?? 9) - (b.tier ?? 9) || byName(a, b));
+const FORCE = ['faible', 'moyen', 'fort'];
+export const mobs = all<Mob>(mobFiles).sort((a, b) => (a.tier ?? 9) - (b.tier ?? 9) || FORCE.indexOf(a.force ?? '') - FORCE.indexOf(b.force ?? '') || byName(a, b));
+/** « tier 1 fort », ou « tier 1 » si la place dans le tier n'est pas fixée. */
+export const tierLabel = (m: Mob) => `tier ${m.tier}${m.force ? ` ${m.force}` : ''}`;
 export const maps = all<GameMap>(mapFiles).sort((a, b) => a.mode.localeCompare(b.mode) || a.order - b.order);
 export const items = itemsJson as unknown as Item[];
 export const blessings = blessingsJson as unknown as Blessing[];
@@ -141,7 +144,7 @@ for (const m of maps) {
 }
 for (const f of tower.floors) add('floor', `arene.${f.id}`, { name: f.number ? `Étage ${f.number} : ${f.title}` : f.title, subtitle: "La tour de l'arène", href: `#/maps/arene/${f.id}`, text: '', icon: 'tour' });
 for (const m of mobs) {
-  add('mob', m.id, { name: m.name, subtitle: `${rankLabel(m)}${m.eliteOf ? ', version élite' : ''}${m.tier ? `, tier ${m.tier}` : ''}`, status: m.status, href: `#/bestiaire/${m.id}`, text: join(m.family, m.tagline, m.description, m.tips), icon: 'crane', image: thumbOf(m) });
+  add('mob', m.id, { name: m.name, subtitle: `${rankLabel(m)}${m.eliteOf ? ', version élite' : ''}${m.tier ? `, ${tierLabel(m)}` : ''}`, status: m.status, href: `#/bestiaire/${m.id}`, text: join(m.family, m.tagline, m.description, m.tips), icon: 'crane', image: thumbOf(m) });
   for (const v of m.moves) add('move', `${m.id}.${v.id}`, { name: v.name, subtitle: `Coup de ${m.name}`, status: m.status, href: `#/bestiaire/${m.id}/${v.id}`, text: v.description, icon: `kind-${v.kind ?? 'melee'}` });
 }
 for (const e of registry.values()) e.text = plain(e.text);

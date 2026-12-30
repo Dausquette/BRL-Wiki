@@ -5,6 +5,7 @@
   "status": "ready",
   "rank": "normal",
   "tier": 2,
+  "force": "moyen",
   "worlds": [
     1
   ],

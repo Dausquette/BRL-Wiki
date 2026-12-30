@@ -4,7 +4,7 @@ import { Icon } from '../components/Icon';
 import { ModelStage } from '../components/ModelStage';
 import { MoveTable } from '../components/MoveTable';
 import { Backlinks, Bullets, EntryLink, Rich, StateChips, StatusTag, useFocus } from '../components/ui';
-import { coop, elites, gameMoves, gameStats, imageOf, mobs, RANK_LABEL, rankLabel } from '../lib/data';
+import { coop, elites, gameMoves, gameStats, imageOf, mobs, RANK_LABEL, rankLabel, tierLabel } from '../lib/data';
 import { GAME_STATS } from '../lib/format';
 import { setQuery, useRoute } from '../lib/router';
 import type { Mob } from '../lib/types';
@@ -58,7 +58,7 @@ function MobCard({ mob }: { mob: Mob }) {
   return (
     <a className={`card rank-${mob.rank}`} href={`#/bestiaire/${mob.id}`}>
       <span className="card-art">{img ? <img src={img} alt="" loading="lazy" width={320} height={400} /> : <Icon name="crane" size={64} />}</span>
-      <span className="card-text"><strong>{mob.name}</strong><small>{mob.tier ? `Tier ${mob.tier}` : RANK_LABEL[mob.rank]}{mob.eliteOf && <span>Version élite</span>}{mob.status !== 'ready' && <StatusTag status={mob.status} />}</small></span>
+      <span className="card-text"><strong>{mob.name}</strong><small>{mob.tier ? tierLabel(mob).replace('t', 'T') : RANK_LABEL[mob.rank]}{mob.eliteOf && <span>Version élite</span>}{mob.status !== 'ready' && <StatusTag status={mob.status} />}</small></span>
     </a>
   );
 }
@@ -78,7 +78,7 @@ function MobSheet({ mob, focus }: { mob: Mob; focus?: string }) {
       <div className="sheet">
         <ModelStage name={mob.name} model={mob.model} models={mob.models} note={mob.modelNote} image={imageOf(mob)} icon="crane" />
         <div className="sheet-text">
-          <p className="kind">{rankLabel(mob)}{mob.eliteOf ? ', version élite' : ''}{mob.tier ? `, tier ${mob.tier}` : ''}{mob.family !== 'Apôtres' && `, ${mob.family.toLowerCase()}`} <StatusTag status={mob.status} /></p>
+          <p className="kind">{rankLabel(mob)}{mob.eliteOf ? ', version élite' : ''}{mob.tier ? `, ${tierLabel(mob)}` : ''}{mob.family !== 'Apôtres' && `, ${mob.family.toLowerCase()}`} <StatusTag status={mob.status} /></p>
           <h1>{mob.name}</h1>
           <p className="lead">{mob.tagline}</p>
           {mob.kana && <p className="mob-kana"><span className="kana" lang="ja">{mob.kana.text}</span> <span>« {mob.kana.meaning} »</span></p>}

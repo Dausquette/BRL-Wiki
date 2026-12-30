@@ -32,6 +32,17 @@
       "states": [
         "ralentissement"
       ]
+    },
+    {
+      "kind": "melee",
+      "parry": "stun",
+      "states": [],
+      "id": "estoc",
+      "name": "Estoc",
+      "sources": [
+        "MeleeAttacks/Enemy_SkeletonSword_Thrust"
+      ],
+      "description": "Un coup sur deux, il se fend du pied droit, lame tendue. Plus long et plus étroit que son coup d'épée : un pas de côté l'évite. Une parade l'étourdit."
     }
   ],
   "tips": [

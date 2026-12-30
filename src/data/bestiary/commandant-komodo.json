@@ -73,7 +73,7 @@
       "sources": [
         "MobSpells/Komodo_Guard"
       ],
-      "description": "Il plante son bouclier, se couvre d'un voile d'or et monte à 250 d'armure. Trois vagues de huit cornes partent en étoile jusqu'à 9 m, une par seconde, décalées à chaque fois. Sous 40 % de sa vie : cinq vagues, 50 % plus rapides. En arène, une corne inflige [[state:malchanceux|Infortune]] pendant 8 s.",
+      "description": "Il plante son bouclier, se couvre d'un voile d'or et monte à 250 d'armure. Cinq vagues de huit cornes partent en étoile, une toutes les 0,7 s, décalées à chaque fois. La première va à 5 m, la cinquième à 11 m. Sous 40 % de sa vie : sept vagues, jusqu'à 14 m, et plus rapides. En arène, une corne inflige le [[state:malchanceux|Mauvais œil]] pendant 8 s.",
       "states": [
         "malchanceux"
       ]

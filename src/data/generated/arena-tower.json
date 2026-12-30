@@ -23,7 +23,7 @@
    "coop": "Ghost + Elite:TrollAxe + TrollTrident",
    "boss": null,
    "npc": "Kristof",
-   "biome": "Caverne",
+   "biome": "Foret",
    "room": null
   },
   {
@@ -52,7 +52,7 @@
    ],
    "coop": "Wolf + Elite:SkeletonSword + Wolf",
    "boss": null,
-   "npc": "Marchand",
+   "npc": "Buveur",
    "biome": "Neige",
    "room": null
   },
@@ -67,7 +67,7 @@
    ],
    "coop": "SkeletonSword + Elite:Ghoul + Ghost",
    "boss": null,
-   "npc": "Moine + Buveur",
+   "npc": "Moine",
    "biome": "Marecage",
    "room": null
   },
@@ -110,8 +110,8 @@
    ],
    "coop": "TrollTrident + Elite:TrollAxe + TrollRock",
    "boss": null,
-   "npc": "Boucher + Commere",
-   "biome": "Canyon",
+   "npc": "Boucher",
+   "biome": "Toits",
    "room": null
   },
   {
@@ -123,8 +123,8 @@
    ],
    "coop": null,
    "boss": null,
-   "npc": "Flora",
-   "biome": "Foret",
+   "npc": "Commere",
+   "biome": "Nid",
    "room": null
   },
   {
@@ -197,7 +197,7 @@
    "coop": "Ghoul + Elite:Ghoul + Ghost",
    "boss": null,
    "npc": "Suppliante + FillePauvre",
-   "biome": "Marecage",
+   "biome": "Autel",
    "room": null
   },
   {
@@ -209,8 +209,8 @@
    ],
    "coop": null,
    "boss": null,
-   "npc": "Penitent + GarconEgare",
-   "biome": "Aride",
+   "npc": "Penitent",
+   "biome": "Chasse",
    "room": null
   },
   {
@@ -220,7 +220,7 @@
    "waves": [],
    "coop": null,
    "boss": "Baron Serpent",
-   "npc": "Marchand",
+   "npc": "GarconEgare",
    "biome": null,
    "room": null
   },
@@ -250,7 +250,7 @@
    ],
    "coop": "GuardFootman + Elite:GuardLance + GuardSword",
    "boss": null,
-   "npc": "Notable + GarconVillage",
+   "npc": "Notable",
    "biome": "Volcan",
    "room": null
   },
@@ -265,7 +265,7 @@
    ],
    "coop": "SkeletonSword + Elite:GuardSword + GuardFootman",
    "boss": null,
-   "npc": "Marchand",
+   "npc": "GarconVillage",
    "biome": "Temple",
    "room": null
   },
@@ -280,7 +280,7 @@
    ],
    "coop": "GuardFootman + Elite:SkeletonSword + GuardLance",
    "boss": null,
-   "npc": "Eveque + FilleVillage",
+   "npc": "Eveque",
    "biome": "Verre",
    "room": null
   },
@@ -306,8 +306,8 @@
    ],
    "coop": "Wolf + Elite:Iguana + HyenaGhoul",
    "boss": null,
-   "npc": "Marchand",
-   "biome": "Foret",
+   "npc": "FilleVillage",
+   "biome": "Jungle",
    "room": null
   },
   {
@@ -322,7 +322,7 @@
    "coop": "SkeletonSword + Elite:Ghost + Shooter",
    "boss": null,
    "npc": "Jordius",
-   "biome": "Cimetiere",
+   "biome": "Abysse",
    "room": null
   },
   {
@@ -334,7 +334,7 @@
    ],
    "coop": null,
    "boss": null,
-   "npc": "Cueilleuse + Paysan",
+   "npc": "Cueilleuse",
    "biome": null,
    "room": "Ronde"
   },
@@ -349,8 +349,8 @@
    ],
    "coop": "GuardFootman + Elite:GuardLance + Boar",
    "boss": null,
-   "npc": "Marchand",
-   "biome": "Terrasse",
+   "npc": "Paysan",
+   "biome": "Samourai",
    "room": null
   },
   {
@@ -378,7 +378,7 @@
    ],
    "coop": "Iguana + Elite:HyenaGhoul + Iguana",
    "boss": null,
-   "npc": "Fermier + Menagere",
+   "npc": "Fermier",
    "biome": "Plage",
    "room": null
   },
@@ -393,7 +393,7 @@
    ],
    "coop": "TrollAxe + Elite:TrollRock + TrollTrident",
    "boss": null,
-   "npc": "Marchand",
+   "npc": "Menagere",
    "biome": "Caverne",
    "room": null
   },
@@ -409,7 +409,7 @@
    "coop": "GuardSword + Elite:GuardCrossbow + GuardAxe",
    "boss": null,
    "npc": "Bourgeoise + Demoiselle",
-   "biome": "Bibliotheque",
+   "biome": "Palais",
    "room": null
   },
   {
@@ -424,7 +424,7 @@
    "coop": "SkeletonSword + Elite:GuardLance + GuardAxe",
    "boss": null,
    "npc": "Citadin + Journalier",
-   "biome": "Volcan",
+   "biome": "Eclipse",
    "room": null
   },
   {
@@ -440,7 +440,7 @@
    "boss": null,
    "npc": null,
    "biome": null,
-   "room": "Ronde"
+   "room": "Ambre"
   }
  ],
  "tiers": {

@@ -47,7 +47,7 @@
     "name": "Gel",
     "kind": "etat",
     "status": "draft",
-    "duration": "4,5 s",
+    "duration": "6 s",
     "summary": "Défensif : il ralentit les pas et les attaques de l'ennemi.",
     "rules": [
       "Vitesse de déplacement : −8 % par cumul, −24 % à 3 cumuls.",
@@ -210,7 +210,7 @@
   },
   {
     "id": "malchanceux",
-    "name": "Infortune",
+    "name": "Mauvais œil",
     "kind": "entrave",
     "status": "ready",
     "duration": "6 à 12 s",
@@ -241,12 +241,12 @@
     "name": "Aveuglé",
     "kind": "entrave",
     "status": "ready",
-    "duration": "0,5 à 2 s",
-    "summary": "Comme une lampe torche en plein visage : un soleil pâle au milieu de l'écran, les bords noirs.",
+    "duration": "0,5 à 1,5 s",
+    "summary": "Un voile crème, opaque et doux, cache tout l'écran.",
     "rules": [
       "Seuls les ennemis l'infligent, jamais un héros. Il ne ralentit pas.",
-      "Il recouvre toute l'interface, 2 s au plus selon qui le lance.",
-      "En [[map:arene|mode Arène]], par coup reçu : [[mob:paysan-goule]] (coup de serpe) 2 s ; [[mob:necromancienne]] (laser et première onde du sceau) 0,5 s.",
+      "Il recouvre toute l'interface, 1,5 s au plus selon qui le lance.",
+      "En [[map:arene|mode Arène]], par coup reçu : [[mob:paysan-goule]] (cône de lumière) 1,5 s ; [[mob:necromancienne]] (laser et première onde du sceau) 0,5 s.",
       "Ce sera aussi le cas des elfes hostiles, prévus au monde 2, sans signal : il doit surprendre."
     ],
     "color": "#f1e6b0",

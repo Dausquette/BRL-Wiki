@@ -10,7 +10,7 @@
       "Attaque effective = (Attaque + points fixes) × (1 + somme des %).",
       "Dégâts d'un coup = base du coup + arrondi supérieur(Attaque effective × part du coup × charge × sweet spot).",
       "Puis le critique, puis l'armure de la cible.",
-      "Parts : léger 0,85 / 0,7 / 0,7 / 1,5 ; lourd 2 ; ruée légère 1,35 ; tourbillon 1,5 ; ruée lourde 1,75 ; carreau 0,5.",
+      "Parts : léger 0,85 / 0,7 / 0,7 ; lourd 2 ; ruée légère 1,35 ; tourbillon 1,5 ; ruée lourde 1,75 ; carreau 0,5.",
       "Exemple : coup lourd au sweet spot, Attaque 8 : 25 + 8 × 2 × 1,5 × 1,5 = 61."
     ],
     "lock": true
@@ -41,17 +41,6 @@
     ]
   },
   {
-    "id": "prep",
-    "name": "Préparation des sorts",
-    "family": "Attaque et dégâts",
-    "base": "selon le sort",
-    "bounds": "jamais sous 6 images",
-    "summary": "Temps entre le départ du coup et son impact.",
-    "formula": [
-      "Préparation réelle = préparation × (1 − réduction) ÷ cadence. Jamais sous 6 images."
-    ]
-  },
-  {
     "id": "crit",
     "name": "Chance de critique",
     "family": "Attaque et dégâts",
@@ -73,7 +62,7 @@
     "summary": "Multiplicateur d'un coup critique.",
     "formula": [
       "Appliqué en dernier, juste avant l'armure.",
-      "Avec l'Assassin : 1,5 + 0,07 × rang, soit ×2,06 au rang 8."
+      "Avec l'Assassin : 1,5 + 0,11 × rang, soit ×2,05 au rang 5."
     ]
   },
   {
@@ -128,7 +117,7 @@
     "bounds": "×0,66 à ×5",
     "summary": "Longueur des tirs et du canon.",
     "formula": [
-      "Prévue dans le code, sans effet aujourd'hui. Arbalète 15 m, canon 4 m, onde du coup lourd 1,5 à 5,25 m."
+      "Prévue dans le code, sans effet aujourd'hui. Arbalète 15 m, canon 7 m, onde du coup lourd 1,5 à 5,25 m."
     ]
   },
   {
@@ -221,7 +210,7 @@
     "bounds": "à fixer",
     "summary": "Renforce tous les soins reçus, en combat ou non.",
     "formula": [
-      "Soin × (1 + bonus). Elle compte pour la poudre et la poussière d'elfe, la poussière de fée, la parade parfaite et les soins des objets. L'Elfe la monte de 6 % par rang, le Démon la baisse de 10 %."
+      "Soin × (1 + bonus). Elle compte pour la poudre et la poussière d'elfe, la poussière de fée, la parade parfaite et les soins des objets. L'Elfe la monte de 10 % par rang, le Démon la baisse de 15 %."
     ]
   },
   {
@@ -278,7 +267,7 @@
     "summary": "Raccourcit la recharge des sorts, sauf les charges de projectiles.",
     "formula": [
       "Recharge = recharge de base × (1 − CDR), en dernier.",
-      "Sorcier rang 8 : 20 %. Le jeu de base garde son plafond de 25 %.",
+      "Sorcier rang 5 : 20 %. Le jeu de base garde son plafond de 25 %.",
       "Elle joue sur tous les sorts, esquive et ultime compris, même au-delà de 40 %."
     ]
   },
@@ -286,7 +275,7 @@
     "id": "ssw",
     "name": "Fenêtre du sweet spot",
     "family": "Sweet spot",
-    "base": "8 images (0,13 s)",
+    "base": "6 images (0,1 s)",
     "bounds": "3 à 8 images",
     "summary": "Durée de la zone verte des jauges.",
     "formula": [
@@ -303,7 +292,7 @@
     "bounds": "×2,5 au plus dans la tour",
     "summary": "Bonus d'un coup relâché dans le vert.",
     "formula": [
-      "Multiplie la part de stat du coup, pas sa base. Vaut pour le coup lourd, le canon, le 4e coup léger et le tourbillon. L'arbalète n'en a pas.",
+      "Multiplie la part de stat du coup, pas sa base. Vaut pour le coup lourd, le canon et le tourbillon. L'arbalète n'en a pas.",
       "Il faut les quatre bonus réunis : Pierre runique de Godo, Masque de Femto, objet du sweet spot et Vengeur. Le jeu de base garde ×3."
     ]
   },
@@ -315,7 +304,7 @@
     "bounds": "×3 au plus",
     "summary": "Vitesse de remplissage de la jauge.",
     "formula": [
-      "Léger 5 / 3 / 3 / 8, lourd 13, canon 6, parade 10, sweet spot 5."
+      "Léger 5 / 3 / 3, lourd 13, canon 6, parade 10, sweet spot 5."
     ]
   },
   {
@@ -331,11 +320,11 @@
     "id": "light",
     "name": "Combo léger",
     "family": "Coup léger",
-    "base": "46 + 3,75 × Attaque pour les 4 coups",
+    "base": "28 + 2,25 × Attaque pour les 3 coups",
     "bounds": "",
     "summary": "Le combo de base.",
     "formula": [
-      "12 + 0,85 A ; 8 + 0,7 A ; 8 + 0,7 A ; 18 + 1,5 A."
+      "12 + 0,85 A ; 8 + 0,7 A ; 8 + 0,7 A."
     ]
   },
   {
@@ -516,7 +505,7 @@
     "summary": "Esquives en réserve.",
     "formula": [
       "Une parade réussie en rend une.",
-      "La seconde s'obtient dans l'arbre de compétences."
+      "La seconde s'obtient au rang 2 de l'esquive, dans l'arbre. Elles reviennent l'une après l'autre."
     ]
   },
   {
@@ -607,10 +596,10 @@
     "family": "Or et tirage",
     "base": "(64 × vague + 24 × étage) × jauge",
     "bounds": "",
-    "summary": "Or reçu à chaque vague. Bonus et bourse personnels.",
+    "summary": "Or reçu à chaque vague. Bourse personnelle.",
     "formula": [
       "Or de la vague : le même pour tout le groupe, selon la jauge.",
-      "Or reçu = or de la vague × (1 + somme de tes bonus d'or). Chacun a sa bourse.",
+      "Or reçu = or de la vague × (1 + bonus de ta [[stat:luck|Fortune]], +75 % au plus). Aucun objet ni bénédiction ne donne plus d'or autrement. Chacun a sa bourse.",
       "La jauge part de 100 % et se vide pendant la vague : finir vite paie plus.",
       "Une vague finie rapporte au moins un tiers de son or, même jauge vide. Chacun commence avec 250 or."
     ]
@@ -625,24 +614,25 @@
     "formula": [
       "Rare = Commun × 1,75, arrondi à la dizaine. Épique = Commun × 3. Le Légendaire n'est jamais en vente.",
       "Les réductions valent pour les objets et les consommables, jamais pour une relance en or ni pour la forge de Godo.",
-      "Voleur au rang 8 : 25 %. Testament d'Anathème Légendaire : 20 %. Ensemble 45 %, sous le plafond de 50 %.",
+      "Voleur au rang 5 : 20 %. Testament d'Anathème Légendaire : 20 %. Ensemble 40 %, sous le plafond de 50 %.",
       "Revente : 70 % du prix payé chez le marchand ; jamais un consommable.",
-      "Uniques, Malins et Mythiques : chez le marchand seulement, de 1 500 à 1 750 or, quand la Chance en fait sortir un."
+      "Uniques, Malins et Mythiques : chez le marchand seulement, de 1 500 à 1 750 or, quand la Fortune en fait sortir un."
     ]
   },
   {
     "id": "luck",
-    "name": "Chance",
+    "name": "Fortune",
     "family": "Or et tirage",
     "base": "0, et +10 chez le marchand",
     "bounds": "100 au plus",
-    "summary": "Tire les objets vers les raretés hautes.",
+    "summary": "Tire les objets vers les raretés hautes, et rapporte de l'or à chaque vague.",
     "formula": [
-      "Tirage de chaque carte, dans cet ordre (C = Chance) :",
+      "Tirage de chaque carte, dans cet ordre (C = Fortune) :",
       "1. Unique, Mythique ou Malin, chez le marchand seulement : 0,001 % + 10 % × (C ÷ 100)².",
       "2. Épique : 25 % × (C ÷ 100)^1,4.",
       "3. Rare : R + (100 % − R) × 0,9 × C ÷ 100, où R = 10 % + 0,6 % × étage.",
-      "4. Sinon, Commun. Jamais de Légendaire tiré."
+      "4. Sinon, Commun. Jamais de Légendaire tiré.",
+      "Or des vagues : +75 % au plus, quelle que soit ta Fortune."
     ]
   },
   {
@@ -674,10 +664,10 @@
     "name": "Fragments de sortilège",
     "family": "Or et tirage",
     "base": "4 au départ, 400 or pièce",
-    "bounds": "58 pour tout l'arbre, dont 4 donnés",
+    "bounds": "54 pour tout l'arbre, dont 4 donnés",
     "summary": "Points de l'arbre.",
     "formula": [
-      "Tous les 6 points : un état prédisposé plus fort, ou 2 Dés du destin, ou 1 [[item:c-charge|Éclat de lune]]."
+      "Tous les 6 points : un état prédisposé plus fort, ou 2 Dés du destin."
     ]
   },
   {
@@ -709,7 +699,7 @@
     "summary": "Raccourcit la recharge des deux sorts du compagnon et de l'état qu'il pose.",
     "formula": [
       "Recharge du compagnon × (1 − CDR du compagnon). Elle est à part de la CDR du héros et de son plafond.",
-      "Elfe au rang 8 : −24 %. Un état toutes les 35 s revient alors toutes les 26,6 s."
+      "Elfe au rang 5 : −25 %. Un état toutes les 35 s revient alors toutes les 26,3 s."
     ]
   },
   {
@@ -721,7 +711,7 @@
     "summary": "Renforce le sort d'attaque du compagnon et l'état qu'il pose.",
     "formula": [
       "Dégâts × (1 + bonus), ceux de l'état qu'il pose compris.",
-      "Elfe au rang 8 : +40 %."
+      "Elfe au rang 5 : +40 %."
     ]
   },
   {

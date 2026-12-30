@@ -29,7 +29,16 @@
       "sources": [
         "MeleeAttacks/Enemy_GhoulPeasant_Sickle"
       ],
-      "description": "Un coup de serpe devant lui, annoncé au sol en gris. Paré, il est étourdi. En arène, le coup reçu [[state:eblouissement|aveugle]] pendant 2 s.",
+      "description": "Un coup de serpe devant lui, annoncé au sol en gris. Paré, il est étourdi.",
+      "states": []
+    },
+    {
+      "id": "cone-de-lumiere",
+      "name": "Cône de lumière",
+      "kind": "zone",
+      "parry": "unparryable",
+      "sources": [],
+      "description": "De loin, il projette un cône de lumière de 120° et 15 m de long, après 1,5 s de préparation. Dégâts faibles. En arène, il [[state:eblouissement|aveugle]] pendant 1,5 s.",
       "states": [
         "eblouissement"
       ]
@@ -57,6 +66,7 @@
     }
   ],
   "tips": [
+    "Le cône ne se pare pas : passez derrière lui, ou esquivez au dernier moment.",
     "Parez la serpe ou le bond pour l'étourdir.",
     "Avant de l'achever, soyez prêt pour l'apôtre."
   ],

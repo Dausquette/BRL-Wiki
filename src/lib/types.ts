@@ -60,7 +60,7 @@ export interface DataInfo {
 export interface Item {
   id: string; name: string; kind: string; family: string; status: Status; effect?: string; legendary?: string; malus?: string;
   quest?: string; price?: string; stats?: string[]; states?: string[]; spells?: string[];
-  values?: { stat: string; values: string[] }[]; nameTbd?: boolean; later?: boolean; secret?: boolean; flat?: boolean; hero?: string;
+  values?: { stat?: string; label?: string; values: string[] }[]; nameTbd?: boolean; later?: boolean; secret?: boolean; flat?: boolean; hero?: string;
   model?: string; image?: string;
 }
 export interface Blessing {
@@ -70,6 +70,8 @@ export interface Blessing {
 export interface TreeNode {
   id: string; name: string; spell: string; status: Status; levels: number; shared?: boolean;
   paths: { id: string; name: string; state?: string; branches: number; steps?: string[] }[];
+  /** Rangs communs, avant le choix d'une voie. */
+  trunk?: string[];
   upgrades: string[]; ideas: string[]; stats: string[];
 }
 export interface Poi {

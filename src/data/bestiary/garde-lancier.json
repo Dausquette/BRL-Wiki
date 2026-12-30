@@ -39,10 +39,19 @@
       "sources": [
         "MeleeAttacks/Enemy_GuardLance_Thrust"
       ],
-      "description": "Le second coup : il pousse sa lance à deux mains droit devant lui, loin en avant. Il n'est étourdi que si le fauchage a été paré aussi. La récupération est longue. En arène, le coup reçu inflige [[state:malchanceux|Infortune]] pendant 10 s.",
+      "description": "Le second coup : il pousse sa lance à deux mains droit devant lui, loin en avant. Il n'est étourdi que si le fauchage a été paré aussi. La récupération est longue. En arène, le coup reçu inflige le [[state:malchanceux|Mauvais œil]] pendant 10 s.",
       "states": [
         "malchanceux"
       ]
+    },
+    {
+      "id": "lancer-de-lance",
+      "name": "Lancer de lance",
+      "kind": "ranged",
+      "parry": "unparryable",
+      "sources": [],
+      "description": "Il jette sa lance jusqu'à 12 m. Où elle se plante, elle frappe en croix sur 2 m, sans marque au sol. Il court ensuite la reprendre : sans elle, il ne frappe pas.",
+      "states": []
     },
     {
       "id": "motivation",
@@ -58,7 +67,8 @@
   "tips": [
     "Parez le fauchage et l'estoc, ou sortez de côté, puis frappez pendant sa longue récupération.",
     "Étourdissez-le pendant son cri pour priver les autres gardes du bonus.",
-    "Il reste paisible tant qu'on ne le frappe pas et qu'on ne le serre pas de trop près : on peut souvent passer au large."
+    "Il reste paisible tant qu'on ne le frappe pas et qu'on ne le serre pas de trop près : on peut souvent passer au large.",
+    "Sa lance plantée surprend : éloignez-vous de l'endroit où elle tombe."
   ],
   "notes": [
     "Dans la tour d'arène, ses dégâts et sa vitesse sont ajustés."

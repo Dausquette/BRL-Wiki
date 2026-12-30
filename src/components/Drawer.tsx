@@ -83,12 +83,12 @@ function ItemSheet({ i }: { i: Item }) {
     {i.quest && <p><b>Quête.</b> <Rich text={i.quest} /></p>}
     {i.malus && <p className="malus"><b>Contrepartie.</b> <Rich text={i.malus} /></p>}
     {i.legendary && <p className="legendary"><b>Légendaire.</b> <Rich text={i.legendary} /></p>}
-    {single && <dl className="figures">{i.values!.map(v => <div key={v.stat}><dt><EntryLink to={`stat:${v.stat}`} /></dt><dd>{v.values[0]}</dd></div>)}</dl>}
+    {single && <dl className="figures">{i.values!.map(v => <div key={v.stat ?? v.label}><dt>{v.stat ? <EntryLink to={`stat:${v.stat}`} /> : v.label}</dt><dd>{v.values[0]}</dd></div>)}</dl>}
     {rarities && !single ? (
       <div className="table-wrap"><table className="moves rarity">
         <thead><tr><th scope="col">Rareté</th>{RARITY.map(r => <th key={r} scope="col">{r}</th>)}</tr></thead>
         <tbody>
-          {i.values?.map(v => <tr key={v.stat}><th scope="row"><EntryLink to={`stat:${v.stat}`} /></th>{RARITY.map((r, k) => <td key={r}>{v.values[k] ?? '–'}</td>)}</tr>)}
+          {i.values?.map(v => <tr key={v.stat ?? v.label}><th scope="row">{v.stat ? <EntryLink to={`stat:${v.stat}`} /> : v.label}</th>{RARITY.map((r, k) => <td key={r}>{v.values[k] ?? '–'}</td>)}</tr>)}
           {cost.length > 1 && <tr><th scope="row">Prix (or)</th>{RARITY.map((r, k) => <td key={r}>{cost[k] ?? '–'}</td>)}</tr>}
         </tbody></table></div>
     ) : cost.length > 0 && <dl className="figures"><div><dt>Prix</dt><dd>{cost[0]} or</dd></div></dl>}

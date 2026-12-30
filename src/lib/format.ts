@@ -49,7 +49,7 @@ export const MOVE_COLUMNS: { label: string; title: string; value: (r: MoveRow) =
   { label: 'Première fois', title: 'Délai avant le premier lancement en combat', value: N('firstDelay', v => `après ${sec(v)}`) },
   { label: 'Portée', title: 'Portée ou distance parcourue', value: r => N('range', metre)(r) || N('distance', metre)(r) },
   { label: 'Rayon', title: 'Rayon de la zone', value: N('radius', metre) },
-  { label: 'Angle', title: 'Ouverture du cône', value: N('angle', v => `${num(v)}°`) },
+  { label: 'Angle', title: 'Ouverture du cône', value: r => (r.radius ? '' : N('angle', v => `${num(v)}°`)(r)) },
   { label: 'Durée', title: "Durée de l'effet", value: N('duration', sec) },
   { label: 'Charges', title: 'Nombre de charges', value: N('charges', v => num(v)) },
   { label: 'Poison', title: 'Dégâts de poison', value: r => (r.poison ? `${num(r.poison as number)} par seconde${r.poisonDuration ? `, ${sec(r.poisonDuration as number)}` : ''}` : '') },

@@ -28,6 +28,17 @@
       ],
       "description": "Il arme sa hachette au-dessus de l'épaule puis l'abat, avec un petit pas en avant. Il continue d'avancer lentement pendant la préparation. Une parade l'étourdit.",
       "states": []
+    },
+    {
+      "kind": "melee",
+      "parry": "stun",
+      "states": [],
+      "id": "revers",
+      "name": "Revers de hachette",
+      "sources": [
+        "MeleeAttacks/Enemy_TrollAxe_Backswing"
+      ],
+      "description": "Un second coup, de gauche à droite, plus large et plus court. Une parade l'étourdit."
     }
   ],
   "tips": [

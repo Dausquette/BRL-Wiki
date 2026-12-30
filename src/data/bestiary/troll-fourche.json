@@ -32,6 +32,17 @@
       "states": [
         "demuni"
       ]
+    },
+    {
+      "kind": "melee",
+      "parry": "stun",
+      "states": [],
+      "id": "crochet",
+      "name": "Crochet du droit",
+      "sources": [
+        "MeleeAttacks/Enemy_TrollTrident_Punch"
+      ],
+      "description": "Un coup de poing de près. Une parade l'étourdit."
     }
   ],
   "tips": [

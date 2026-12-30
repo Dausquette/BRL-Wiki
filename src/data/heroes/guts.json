@@ -47,7 +47,7 @@
       "details": [
         "La rage monte quand il touche, réussit un sweet spot ou une parade, et quand il encaisse un coup.",
         "Après 15 secondes sans gain, la jauge redescend.",
-        "En arène, ce bonus de vie basse viendra de l'arbre : voie du Chaos au rang 1. La voie de Rage donnera des dégâts selon la jauge."
+        "En arène, ce bonus de vie basse disparaît. L'[[node:guts.passif|arbre]] le remplace : la voie du Chaos appelle la Bête des ténèbres, celle de Rage donne des dégâts selon la jauge."
       ],
       "states": []
     },
@@ -56,22 +56,22 @@
       "slot": "Coup léger",
       "name": "Combo d'épée géante",
       "icon": "coup-leger",
-      "status": "ready",
+      "status": "wip",
       "sources": [
         "MeleeAttacks/Guts_Light_1",
         "MeleeAttacks/Guts_Light_2",
         "MeleeAttacks/Guts_Light_3",
-        "MeleeAttacks/Guts_Light_4",
         "MeleeAttacks/Guts_DashLight",
         "MeleeAttacks/Guts_DashLight_PreSpin",
         "MeleeAttacks/Guts_DashLight_Spin"
       ],
-      "description": "Au clic, trois coups d'épée. En maintenant la touche, un quatrième coup chargé s'ajoute : relâché dans le vert de la jauge, c'est un sweet spot.",
+      "description": "Trois coups d'épée, sans charge. Le troisième est l'estoc. Il sort en cliquant vite ou en laissant le bouton enfoncé, mais le combo ne se répète pas tout seul.",
       "details": [
-        "Arrêter le combo ou le mener à son troisième coup au clic impose un court retour en garde.",
-        "Relâcher trop tôt le quatrième coup l'annule et bloque brièvement l'attaque légère.",
-        "Après une esquive : un clic bref donne une ruée légère, la touche maintenue un coup suivi d'un tourbillon.",
-        "Au quatrième coup et au tourbillon, seul le sweet spot augmente les dégâts : charger plus longtemps n'ajoute rien."
+        "1 s de récupération entre deux combos de trois coups.",
+        "Après une esquive, la touche maintenue donne un coup suivi du tourbillon.",
+        "Au tourbillon, seul le sweet spot augmente les dégâts : charger plus longtemps n'ajoute rien.",
+        "La ruée légère ne sera plus un coup de départ : elle se prend au rang 3 de l'[[node:guts.sort-d-esquive|esquive]].",
+        "Décidé, pas encore en jeu. Les dégâts de l'estoc sont ceux du 3e coup actuel, en attendant les siens."
       ],
       "states": [],
       "kana": {
@@ -93,7 +93,7 @@
       "details": [
         "La frappe prolonge une faille devant lui, plus longue avec la charge.",
         "Il avance très lentement pendant le coup.",
-        "Esquive puis coup lourd : ruée lourde, sans charge, qui consomme la recharge du coup lourd.",
+        "La ruée lourde ne sera plus un coup de départ : elle se prend au rang 3 de l'[[node:guts.sort-d-esquive|esquive]]. Pas encore en jeu.",
         "Décidé pour l'arène : lui seul gagnera des dégâts avec le temps de charge, par une voie de son arbre."
       ],
       "states": [],
@@ -116,7 +116,7 @@
         "3 carreaux, chacun rechargé séparément ; à zéro, impossible de tirer. La réduction de recharge n'y change rien.",
         "Il peut marcher en visant.",
         "Jusqu'à 11 carreaux en arène : 4 de plus par l'arbre, 4 par la [[item:bandouliere]].",
-        "Décidé pour l'arène : l'arbalète ou le canon, jamais les deux. Le choix se fait dans l'[[node:guts.sort-projectile|arbre]], sur la même touche (A)."
+        "Touche A. Il se joue en plus du canon : l'[[node:guts.sort-projectile|arbre]] renforce beaucoup l'un des deux, ou un peu les deux."
       ],
       "states": [
         "ralentissement"
@@ -135,12 +135,13 @@
       "sources": [
         "ConeAttacks/Guts_Cannon"
       ],
-      "description": "Le canon du bras crache un cône de flammes à courte portée. Il dépend de la [[stat:pow|Puissance]] et [[state:ralentissement|ralentit]] les ennemis de 25 à 50 % selon la charge.",
+      "description": "Le bras crache une vague de feu en forme de goutte, longue de 7 m : 2 m de large à la sortie, 3,5 m au bout. Il dépend de la [[stat:pow|Puissance]] et [[state:ralentissement|ralentit]] les ennemis de 25 à 50 % selon la charge.",
       "details": [
-        "Maintenir charge le tir et allonge le cône ; relâché dans le vert, sweet spot.",
+        "Un clic tire presque aussitôt. Maintenir charge les dégâts et le ralentissement ; relâché dans le vert, sweet spot : dégâts ×1,5 et 8 m de portée.",
+        "L'ennemi touché recule de 3 m, moins sa [[stat:ten]], et l'attaque ou le sort qu'il préparait est retardé d'1 s, sans être annulé. Sans effet sur un mini-boss, un apôtre ou un boss.",
         "Le ralentissement est plus faible sur les boss.",
-        "Décidé, pas encore en jeu : un seul tir rapide et puissant, sans dégâts répétés, pour 50 de rage. Charger longtemps augmentera la portée ; le sweet spot, les dégâts et la portée.",
-        "En arène, il se choisit à la place de l'arbalète dans l'[[node:guts.sort-projectile|arbre]]."
+        "Décidé, pas encore en jeu : chaque tir coûtera 50 de rage.",
+        "Touche E. Il se joue en plus de l'arbalète, dès le départ."
       ],
       "states": [
         "ralentissement"
@@ -184,7 +185,7 @@
       ],
       "description": "Un élan vers la direction du déplacement, invincible du début à la fin, qui traverse les ennemis.",
       "details": [
-        "En fin d'esquive, une attaque lance une ruée.",
+        "En fin d'esquive, une attaque lance une ruée. Au départ, ce sera seulement le tourbillon ; le rang 3 de l'[[node:guts.sort-d-esquive|arbre]] ajoutera la ruée légère, lourde ou canon.",
         "Elle annule n'importe quelle attaque."
       ],
       "states": [],
@@ -208,7 +209,7 @@
         "Les compagnons du groupe comptent comme alliés.",
         "La recharge ne commence qu'à la fin du bouclier.",
         "Indisponible pendant la Frénésie.",
-        "Touche E. Le bouclier est rouge et noir."
+        "Touche C en arène. Le bouclier est rouge et noir."
       ],
       "states": [],
       "kana": {
@@ -237,11 +238,11 @@
   "gameplay": [
     {
       "title": "Visez le sweet spot",
-      "text": "Coup léger chargé, coup lourd, tourbillon et canon se relâchent dans le vert de la jauge : dégâts accrus et un peu de rage en plus."
+      "text": "Coup lourd, tourbillon et canon se relâchent dans le vert de la jauge : dégâts accrus et un peu de rage en plus."
     },
     {
       "title": "Annulez à tout moment",
-      "text": "L'esquive et la parade coupent n'importe quelle attaque. Coupée avant l'impact, elle ne frappe pas, sauf le quatrième coup chargé relâché après la ligne jaune, qui part aussitôt."
+      "text": "L'esquive et la parade coupent n'importe quelle attaque. Coupée avant l'impact, elle ne frappe pas."
     },
     {
       "title": "Parez pour riposter",

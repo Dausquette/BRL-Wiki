@@ -72,7 +72,7 @@
       "sources": [
         "MobSpells/HyenaGhoul_Toss"
       ],
-      "description": "Elle vous hisse au-dessus de sa tête, vous griffe et vous jette à 5 m, vers un autre ennemi ou contre un mur. À l'arrivée, vous êtes ralenti de 25 % pendant 1,5 s ; contre un mur, le choc blesse et étourdit 1,5 s. En arène, la prise inflige [[state:malchanceux|Infortune]] pendant 6 s.",
+      "description": "Elle vous hisse au-dessus de sa tête, vous griffe et vous jette à 5 m, vers un autre ennemi ou contre un mur. À l'arrivée, vous êtes ralenti de 25 % pendant 1,5 s ; contre un mur, le choc blesse et étourdit 1,5 s. En arène, la prise inflige le [[state:malchanceux|Mauvais œil]] pendant 6 s.",
       "states": [
         "malchanceux",
         "ralentissement",

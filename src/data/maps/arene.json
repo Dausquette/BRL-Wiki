@@ -33,11 +33,11 @@
     },
     {
       "title": "Bonus entre les salles",
-      "text": "Un personnage sort de la porte et offre à chacun une seule récompense, gratuite et au choix : un objet commun parmi 3, sans relance, ou un Dé du destin (2 avec un [[item:des]] équipé). La Chance joue, comme chez le marchand. Passer la porte sans choisir tire au hasard. Après l'étage 8, Flora propose un compagnon dans sa salle."
+      "text": "Un personnage sort de la porte et offre à chacun une seule récompense, gratuite et au choix : un objet commun parmi 3, sans relance, ou un Dé du destin (2 avec un [[item:des]] équipé). La Fortune joue, comme chez le marchand. Passer la porte sans choisir tire au hasard. Après l'étage 6, Flora propose un compagnon dans sa salle."
     },
     {
       "title": "Marchands",
-      "text": "Après chaque étage, au village, deux marchands : celui des objets, avec sa charrette et sa mule, et le marchand magique, caché sous son voile, qui vend les consommables ; ils ne se revendent pas. On ne le voit qu'à moins de 5 m. Le premier propose 3 objets, puis 4 dès l'étage 9 et 5 dès l'étage 19. Les limites d'achat des consommables valent à chaque passage et pour chaque joueur, sauf l'[[item:c-skull]] : une seule pour tout le groupe."
+      "text": "Après chaque étage, au village, deux marchands : celui des objets, avec sa charrette et sa mule, et le marchand magique, caché sous son voile, qui vend les consommables ; ils ne se revendent pas. On ne le voit qu'à moins de 5 m. Le premier propose 3 objets, puis 4 dès l'étage 9 et 5 dès l'étage 19. Les limites d'achat des consommables valent à chaque passage et pour chaque joueur, sauf l'[[item:c-skull]], une seule pour tout le groupe, et l'[[item:c-charge]], 5 par partie."
     },
     {
       "title": "La forge de Godo",
@@ -69,7 +69,7 @@
     },
     {
       "title": "Entraves",
-      "text": "Certaines attaques gênent le héros touché : ralenti, étourdi, [[state:amorphe|amorphe]], [[state:eblouissement|aveuglé]], réduit au [[state:silence|silence]], ou frappé de [[state:sensible|Brèche]], d'[[state:malchanceux|Infortune]] ou de [[state:demuni|Détresse]]. Parer ou esquiver le coup les évite. Plus l'ennemi est fort, plus elles durent. Une même entrave ne se cumule pas."
+      "text": "Certaines attaques gênent le héros touché : ralenti, étourdi, [[state:amorphe|amorphe]], [[state:eblouissement|aveuglé]], réduit au [[state:silence|silence]], ou frappé de [[state:sensible|Brèche]], du [[state:malchanceux|Mauvais œil]] ou de [[state:demuni|Détresse]]. Parer ou esquiver le coup les évite. Plus l'ennemi est fort, plus elles durent. Une même entrave ne se cumule pas."
     },
     {
       "title": "Armure",
@@ -81,7 +81,7 @@
     },
     {
       "title": "Héros",
-      "text": "Une seule charge d'esquive, rendue aussi par une parade réussie ; la seconde viendra de l'arbre de compétences. La recharge après une parade ratée est plus courte, celle du coup lourd plus longue. Une parade parfaite, juste avant l'impact, rend 5 points de vie."
+      "text": "Une seule charge d'esquive, rendue aussi par une parade réussie ; la seconde vient au rang 2 de l'esquive, dans l'arbre de compétences. La recharge après une parade ratée est plus courte, celle du coup lourd plus longue. Une parade parfaite, juste avant l'impact, rend 5 points de vie."
     },
     {
       "title": "Recharges figées",
@@ -93,7 +93,7 @@
     },
     {
       "title": "Le village japonais",
-      "text": "Un village vallonné sous les cerisiers en fleur : maisons aux tuiles vert bleu, étang à carpes, jardins. Une fois sur deux, il y fait nuit. Au loin, le mont Fuji."
+      "text": "Un village vallonné sous les cerisiers en fleur : maisons aux tuiles vert bleu, étang à carpes, jardins. Une fois sur deux, il y fait nuit. Au loin, le mont Fuji. C'est un lieu paisible : ni attaque, ni compétence, ni ultime. On peut courir, esquiver et parer."
     },
     {
       "title": "L'entrée et le sanctuaire",
@@ -117,7 +117,7 @@
     },
     {
       "title": "Les salles",
-      "text": "Huit salles sont refaites, chacune avec son décor : la salle ronde de la [[mob:necromancienne]], le temple, la caverne à stalagmites, la plage à l'épave, le cimetière, la mine abandonnée, la bibliothèque et la terrasse de Versailles. Dix autres sont en préparation : volcan, verre, arcanes, neige, marécage, jungle maya, abysse, Éclipse, toits de cathédrale sous l'orage et canyons."
+      "text": "Presque chaque étage a son décor posé à la main : la forêt, la mine abandonnée, la salle ronde de la [[mob:necromancienne]], les toits de la cathédrale sous l'orage, un nid d'insectes dans les blés, un autel de sacrifice, un terrain de chasse, une jungle maya, l'abysse, un village samouraï, un palais impérial au nouvel an, l'Éclipse, et la tour de l'ambre au sommet."
     }
   ],
   "facts": [
@@ -143,11 +143,15 @@
     },
     {
       "label": "Décors",
-      "value": "Caverne, mine abandonnée, neige, marécage, salle ronde, terrasse de Versailles, canyon, forêt, rues de Koka, bord de mer, cimetière, bibliothèque, terres arides, salle des arcanes, volcan, temple, salle de verre et plage à l'épave"
+      "value": "Forêt, mine abandonnée, neige, marécage, salle ronde, terrasse de Versailles, toits de cathédrale, nid dans les blés, rues de Koka, bord de mer, cimetière, bibliothèque, autel de sacrifice, terrain de chasse, salle des arcanes, volcan, temple, salle de verre, jungle maya, abysse, village samouraï, terres arides, plage à l'épave, caverne, palais impérial, Éclipse et tour de l'ambre"
     },
     {
       "label": "Forge de Godo",
       "value": "Après les étages 9, 18 et 27"
+    },
+    {
+      "label": "Salle de Flora",
+      "value": "Après l'étage 6"
     }
   ],
   "npcs": [
@@ -174,12 +178,12 @@
     {
       "id": "habitants",
       "name": "Les habitants de Koka",
-      "role": "Voyageur, moine, bourgmestre, enfants des rues… Sur la plupart des paliers, l'un des deux personnages prévus est tiré à chaque partie et remet les bonus, puis vaque à ses occupations au village."
+      "role": "Moine, bourgmestre, buveur, enfants des rues… Un seul attend au village à chaque palier, et chacun a le sien. Quand deux sont prévus, l'un des deux est tiré à chaque partie."
     },
     {
       "id": "flora",
       "name": "Flora",
-      "role": "Dans une salle à elle, entre l'étage 8 et le village : elle propose à chaque joueur 2 compagnons, on en garde un."
+      "role": "Après l'étage 6, avant le village, dans sa propre salle : le creux d'un arbre immense. Elle propose à chaque joueur 2 compagnons, on en garde un."
     },
     {
       "id": "marchand",
@@ -206,7 +210,8 @@
     "etage-25": "Le [[mob:paysan-goule]] puis le [[mob:chasseur]], et ce qu'ils cachent.",
     "etage-26": "Une plage : l'épave d'un navire sur un brise-lames, et la mer à l'est.",
     "etage-27": "Palier suivant : la forge de Godo, puis le village.",
-    "etage-30": "Dernier étage : la [[mob:necromancienne]], l'[[mob:apotre-mante]] puis le [[mob:fauve-corrompu]]."
+    "etage-30": "Dernier étage : la [[mob:necromancienne]], l'[[mob:apotre-mante]] puis le [[mob:fauve-corrompu]].",
+    "etage-06": "Palier suivant : la salle de Flora, puis le village."
   },
   "sketch": {
     "kind": "tour",

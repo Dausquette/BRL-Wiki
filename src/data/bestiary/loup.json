@@ -40,7 +40,18 @@
       "sources": [
         "MeleeAttacks/Enemy_Wolf_Lunge"
       ],
-      "description": "Une morsure portée en s'élançant vers sa proie. Une parade l'étourdit.",
+      "description": "Une morsure portée en s'élançant vers sa proie. Une parade l'étourdit. En arène, il bondit dès 4,5 m, sur 4 m, puis s'écarte à 4,5 m avant la morsure suivante. Le chef de meute aussi.",
+      "states": []
+    },
+    {
+      "id": "choc",
+      "name": "Coup pesant",
+      "kind": "melee",
+      "parry": "stun",
+      "sources": [
+        "MeleeAttacks/Enemy_Wolf_Slam"
+      ],
+      "description": "Un second coup, un peu plus fort que la morsure. Une parade l'étourdit.",
       "states": []
     }
   ],

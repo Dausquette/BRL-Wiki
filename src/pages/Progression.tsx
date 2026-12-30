@@ -66,7 +66,7 @@ function Blessings({ focus }: { focus?: string }) {
   const root = useFocus(focus, focus ?? ''), [rank, setRank] = useState(1), max = Math.max(...blessings.map(b => b.maxRank));
   return (
     <div ref={root}>
-      <header className="page-head"><h1>Bénédictions</h1><p className="lead">Des bonus de stats qui se cumulent rang après rang. Glissez le curseur pour voir ce que donne chaque bénédiction. À l'achat, on en choisit une parmi trois. Au rang 8, elle donne une récompense et sort du tirage.</p></header>
+      <header className="page-head"><h1>Bénédictions</h1><p className="lead">Des bonus de stats qui se cumulent rang après rang. Glissez le curseur pour voir ce que donne chaque bénédiction. Chaque niveau en offre une, à choisir parmi trois. 5 rangs par bénédiction, 20 bénédictions au plus par partie. Les valeurs sont encore proposées.</p></header>
       <div className="filters sticky"><label className="range">Rang <output>{rank}</output><input type="range" min={1} max={max} value={rank} onChange={e => setRank(Number(e.target.value))} /><span>sur {max}</span></label></div>
       <div className="blessings">
         {blessings.map(b => (
@@ -88,7 +88,7 @@ function Tree({ hero, node }: { hero: string; node?: string }) {
   if (!h) return <NotFound />;
   const current = nodes?.find(n => n.id === node) ?? nodes?.[0];
   return <>
-    <header className="page-head"><h1>Arbre de compétences</h1><p className="lead">25 rangs en tout, plus un optionnel. On commence avec 4 fragments de sortilège, pour un rang 1 au plus par sort. L'arbre est en conception : ce qui n'est pas décidé est noté « à définir ».</p></header>
+    <header className="page-head"><h1>Arbre de compétences</h1><p className="lead">22 rangs en tout, pour 54 fragments de sortilège. Tous les sorts s'utilisent dès le départ : on renforce l'arbalète ou le canon, et l'esquive ou la parade. L'arbre est en conception : ce qui n'est pas décidé est noté « à définir ».</p></header>
     <nav className="subtabs" aria-label="Choisir un héros">{heroes.map(x => <a key={x.id} href={`#/progression/arbre/${x.id}`} aria-current={x.id === hero ? 'page' : undefined}><Thumb entry={get('hero', x.id)!} size={44} /><span>{x.name}</span></a>)}</nav>
     {!nodes || !current ? <p className="aside big">L'arbre de {h.name} reste à concevoir. Ses sorts sont sur <EntryLink to={`hero:${h.id}`}>sa fiche</EntryLink>.</p> : (
       <div className="tree">
@@ -106,8 +106,9 @@ function NodeSheet({ hero, n }: { hero: string; n: TreeNode }) {
       <header><h2>{n.name}</h2><StatusTag status={n.status} />{spell && <p>Améliore <EntryLink to={`spell:${hero}.${n.spell}`}>{spell.name}</EntryLink>, en {n.levels} rangs.</p>}</header>
       <div className="fork">
         <div className="fork-root"><span className="emblem big"><Icon name={n.spell} size={44} /></span></div>
-        <svg className="fork-lines" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M200 0V18C200 40 100 24 100 60M200 18C200 40 300 24 300 60" /></svg>
-        <div className="fork-paths">{n.paths.map(p => {
+        {n.trunk && <ol className="branches trunk">{n.trunk.map((s, i) => <li key={i}>{s}</li>)}</ol>}
+        <svg className="fork-lines" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true"><path d={n.paths.map((_, i) => { const x = (600 / n.paths.length) * (i + .5); return `M300 0V18C300 40 ${x} 24 ${x} 60`; }).join('')} /></svg>
+        <div className="fork-paths" data-paths={n.paths.length}>{n.paths.map(p => {
           const st = p.state ? states.find(s => s.id === p.state) : undefined;
           return <section key={p.id} style={st ? ({ '--tint': st.color } as React.CSSProperties) : undefined}>
             <h3>{st && <Icon name={st.id} size={22} color={st.color} />}{p.name}</h3>

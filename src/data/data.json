@@ -49,7 +49,8 @@
           "formula": [
             "DPS = dégâts du combo au clic ÷ sa durée × (1 + chance de critique × (dégâts critiques − 1)).",
             "Compté avec les stats de départ, tous les coups touchant une seule cible sans armure.",
-            "Les coups chargés, les sweet spots, les ruées et les sorts n'y sont pas : en jeu, un bon joueur fait plus."
+            "Les coups chargés, les sweet spots, les ruées et les sorts n'y sont pas : en jeu, un bon joueur fait plus.",
+            "La récupération de 1 s entre deux combos de Guts, décidée mais pas encore en jeu, ne compte pas encore."
           ]
         },
         {
@@ -119,7 +120,7 @@
           "cap": "SweetSpotMultiplier",
           "formula": [
             "Multiplie la part de stat du coup, à pleine charge. Pas ses dégâts de base.",
-            "Concerne le 4e coup léger, le coup lourd, le tourbillon et le canon.",
+            "Concerne le coup lourd, le tourbillon et le canon.",
             "Un sweet spot réussi raccourcit aussi la récupération et rapporte de la rage à Guts.",
             "En arène, ×2,5 au plus, tous bonus réunis."
           ],
@@ -293,7 +294,7 @@
           "bounds": "1 à 5",
           "formula": [
             "Une parade réussie rend une charge.",
-            "La seconde s'obtiendra dans l'arbre de compétences."
+            "La seconde s'obtiendra au rang 2 de l'esquive, dans l'[[node:guts.sort-d-esquive|arbre de compétences]]."
           ]
         },
         {
@@ -304,7 +305,7 @@
           "serpico": "4 s par charge",
           "bounds": "0 à 10 s",
           "formula": [
-            "Chaque charge a sa propre recharge.",
+            "Avec deux charges, elles ne reviennent pas en même temps : d'abord la 1re, puis la 2e.",
             "La réduction de recharge s'y applique."
           ]
         },
@@ -513,7 +514,7 @@
           "format": "mult",
           "cap": "RageGain",
           "formula": [
-            "Par coup touché : léger 5, 3, 3 puis 8 ; coup lourd 13 ; ruée légère 8 ; tourbillon 7 ; ruée lourde 12 ; arbalète 5 ; canon 6, ou 8 au sweet spot.",
+            "Par coup touché : léger 5, 3, 3 ; coup lourd 13 ; ruée légère 8 ; tourbillon 7 ; ruée lourde 12 ; arbalète 5 ; canon 6, ou 8 au sweet spot.",
             "En plus : sweet spot 5, parade réussie 10.",
             "En encaissant : 4 pour un coup de 20 dégâts ou moins, 15 au-delà.",
             "Une attaque compte une seule fois, même si elle touche plusieurs ennemis."
@@ -684,8 +685,8 @@
         },
         {
           "id": "luck",
-          "name": "Chance",
-          "summary": "Tire les objets vers les raretés hautes.",
+          "name": "Fortune",
+          "summary": "Tire les objets vers les raretés hautes, et rapporte de l'or à chaque vague (+75 % au plus).",
           "guts": "0, et +10 chez le marchand",
           "status": "draft"
         },
@@ -769,17 +770,17 @@
       },
       {
         "name": "Pleine charge",
-        "text": "Coup lourd : 90 images (1,5 s). Canon : 74 images (1,23 s). La zone verte arrive juste après.",
+        "text": "Coup lourd : 90 images (1,5 s). Canon : 44 images (0,73 s). La zone verte arrive juste après.",
         "id": "pleine-charge"
       },
       {
         "name": "Zone active",
-        "text": "Les images pendant lesquelles le coup peut toucher : 3 à 5 (0,05 à 0,08 s) pour les coups d'arme, 35 (0,58 s) pour le canon. Chaque ennemi n'est touché qu'une fois.",
+        "text": "Les images pendant lesquelles le coup peut toucher : 3 à 5 (0,05 à 0,08 s) pour les coups d'arme, 16 (0,27 s) pour le canon. Chaque ennemi n'est touché qu'une fois.",
         "id": "zone-active"
       },
       {
         "name": "Retour en garde",
-        "text": "Le délai avant de réattaquer après un combo : 40 images (0,67 s) si Guts s'arrête au 3e coup, 30 (0,5 s) si le combo retombe avant.",
+        "text": "Le délai avant de réattaquer après un combo : 30 images (0,5 s) si le combo de Guts retombe avant la fin. Après ses trois coups, ce sera 1 s, pas encore en jeu.",
         "id": "retour-en-garde"
       },
       {
@@ -808,14 +809,9 @@
         "recovery": 17
       },
       {
-        "name": "Coup léger 3",
+        "name": "Coup léger 3 (l'estoc)",
         "source": "MeleeAttacks/Guts_Light_3",
         "recovery": 14
-      },
-      {
-        "name": "Coup léger 4 (maintenu)",
-        "source": "MeleeAttacks/Guts_Light_4",
-        "recovery": 34
       },
       {
         "name": "Coup lourd",
@@ -920,7 +916,7 @@
     {
       "id": "benediction",
       "name": "Bénédiction",
-      "text": "Un bonus divin à monter en rang. Trois cartes à chaque achat, tirées parmi 9 thèmes. Au rang 8, le thème donne une récompense et sort du tirage. Toutes sont dans l'onglet Bonus et progression."
+      "text": "Un bonus divin à monter en rang, 5 rangs au plus par bénédiction et 20 par partie. Trois cartes à chaque fois, tirées parmi 9 thèmes. Chaque niveau en offre une, dès le niveau 1. Toutes sont dans l'onglet Bonus et progression."
     },
     {
       "id": "bouclier",
@@ -970,7 +966,7 @@
     {
       "id": "fragment-de-sortilege",
       "name": "Fragment de sortilège",
-      "text": "Un point de l'arbre de compétences. On en a 4 au départ en arène, les autres s'achètent, et la bénédiction du Voleur en donne un tous les 2 rangs."
+      "text": "Un point de l'arbre de compétences. On en a 4 au départ en arène, les autres s'achètent."
     },
     {
       "id": "frenesie-du-fauve",
@@ -990,7 +986,7 @@
     {
       "id": "objets-magnifiques",
       "name": "Objets magnifiques",
-      "text": "Les Uniques, les Malins et les Mythiques. Chacun ne se prend qu'une fois, et jamais avant l'étage 5."
+      "text": "Les Uniques (3 par héros), les Malins (5) et les Mythiques (5). Chacun ne se prend qu'une fois, et jamais avant l'étage 5."
     },
     {
       "id": "parade-parfaite",
@@ -1030,12 +1026,12 @@
     {
       "id": "ruee",
       "name": "Ruée",
-      "text": "Une attaque lancée pendant une esquive : légère, lourde, ou tourbillon si on maintient l'attaque légère."
+      "text": "Une attaque lancée pendant une esquive. Guts n'aura au départ que le tourbillon ; la ruée légère, lourde ou canon se prendra dans l'arbre."
     },
     {
       "id": "sorts-offensifs",
       "name": "Sorts offensifs",
-      "text": "Le coup lourd, le sort projectile et le sort de contrôle. Un seul objet augmente leurs [[stat:sdmg|dégâts]], les trois à la fois. Les autres changent leur taille, leur nombre de projectiles ou leur préparation, jamais la recharge ni les dégâts d'un seul sort. Leurs charges en plus viennent de l'arbre ou d'une ligne légendaire."
+      "text": "Le coup lourd, le sort projectile et le sort de contrôle. Un seul objet augmente leurs [[stat:sdmg|dégâts]], les trois à la fois. Les autres changent leur taille ou leur nombre de projectiles, jamais la recharge ni les dégâts d'un seul sort. Leurs charges en plus viennent de l'arbre ou d'une ligne légendaire."
     },
     {
       "id": "aucun-bonus",

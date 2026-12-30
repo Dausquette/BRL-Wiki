@@ -4,257 +4,240 @@
     "name": "Assassin",
     "group": "Offensif",
     "status": "draft",
-    "maxRank": 8,
+    "maxRank": 5,
     "lines": [
       {
         "stat": "crit",
         "label": "Chance de critique",
-        "perRank": 6,
+        "perRank": 10,
         "unit": "%"
       },
       {
         "stat": "critd",
         "label": "Dégâts critiques",
-        "perRank": 0.07,
+        "perRank": 0.11,
         "unit": "×"
       },
       {
         "stat": "fat",
         "label": "Fatigue par coup",
-        "perRank": 8,
+        "perRank": 13,
         "unit": "%"
       }
-    ],
-    "summary": "Au rang 8, une fois : +0,12 de dégâts critiques."
+    ]
   },
   {
     "id": "guerrier",
     "name": "Guerrier",
     "group": "Offensif",
     "status": "draft",
-    "maxRank": 8,
+    "maxRank": 5,
     "lines": [
       {
         "stat": "att",
         "label": "Attaque",
-        "perRank": 5,
+        "perRank": 8,
         "unit": ""
       },
       {
         "stat": "aspd",
         "label": "Vitesse d'attaque",
-        "perRank": 2,
+        "perRank": 3,
         "unit": "%"
       },
       {
         "stat": "ms",
         "label": "Déplacement (cm/s)",
-        "perRank": 10,
+        "perRank": 15,
         "unit": ""
       }
-    ],
-    "summary": "Au rang 8, une fois : +5 % de vitesse d'attaque."
+    ]
   },
   {
     "id": "sorcier",
     "name": "Sorcier",
     "group": "Offensif",
     "status": "draft",
-    "maxRank": 8,
+    "maxRank": 5,
     "lines": [
       {
         "stat": "pow",
         "label": "Puissance",
-        "perRank": 10,
+        "perRank": 16,
         "unit": ""
       },
       {
         "stat": "cdr",
         "label": "CDR",
-        "perRank": 2.5,
+        "perRank": 4,
         "unit": "%"
       },
       {
         "stat": "range",
         "label": "Portée des sorts",
-        "perRank": 2,
-        "unit": "%"
-      },
-      {
-        "stat": "prep",
-        "label": "Préparation des sorts",
-        "perRank": -2.5,
+        "perRank": 3,
         "unit": "%"
       }
-    ],
-    "summary": "Au rang 8, une fois : +4 % de CDR."
+    ]
   },
   {
     "id": "tank",
     "name": "Tank",
     "group": "Défensif",
     "status": "draft",
-    "maxRank": 8,
+    "maxRank": 5,
     "lines": [
       {
         "stat": "hp",
         "label": "PV max",
-        "perRank": 3,
+        "perRank": 5,
         "unit": "%"
       },
       {
         "stat": "armor",
         "label": "Armure",
-        "perRank": 6,
+        "perRank": 10,
         "unit": ""
       },
       {
         "stat": "shield",
-        "label": "Boucliers (puissance et durée)",
-        "perRank": 3,
+        "label": "Boucliers et soins prodigués",
+        "perRank": 5,
         "unit": "%"
       }
-    ],
-    "summary": "Au rang 8, une fois : +8 % de PV max."
+    ]
   },
   {
     "id": "elfe",
     "name": "Elfe",
     "group": "Défensif",
     "status": "draft",
-    "maxRank": 8,
+    "maxRank": 5,
     "lines": [
       {
         "stat": "heal",
         "label": "Efficacité des soins",
-        "perRank": 6,
+        "perRank": 10,
         "unit": "%"
       },
       {
         "stat": "dur",
         "label": "Durée des états infligés",
-        "perRank": 5,
+        "perRank": 8,
         "unit": "%"
       },
       {
         "stat": "ccdr",
         "label": "CDR du compagnon",
-        "perRank": 3,
+        "perRank": 5,
         "unit": "%"
       },
       {
         "stat": "cdmg",
         "label": "Dégâts du compagnon",
-        "perRank": 5,
+        "perRank": 8,
         "unit": "%"
       }
-    ],
-    "summary": "Au rang 8, une fois : +20 % d'efficacité des soins."
+    ]
   },
   {
     "id": "voleur",
     "name": "Voleur",
     "group": "Utilitaire",
     "status": "draft",
-    "maxRank": 8,
+    "maxRank": 5,
     "lines": [
       {
-        "stat": "luck",
-        "label": "Chance",
-        "perRank": 6.25,
-        "unit": ""
-      },
-      {
         "stat": "price",
-        "label": "Prix des objets et des consommables",
-        "perRank": -3.125,
+        "label": "Prix chez le marchand",
+        "perRank": -4,
         "unit": "%"
       },
       {
-        "stat": "tree",
-        "label": "Fragments de sortilège",
-        "perRank": 0.5,
-        "unit": ""
+        "label": "Crédit chez le marchand",
+        "perRank": 160,
+        "unit": "or"
+      },
+      {
+        "label": "Vol de consommable",
+        "perRank": 5,
+        "unit": "%"
+      },
+      {
+        "label": "Dégâts contre un ennemi étourdi ou épuisé",
+        "perRank": 5,
+        "unit": "%"
       }
-    ],
-    "summary": "Au rang 8, une fois : 2 Fragments de sortilège."
+    ]
   },
   {
     "id": "collectionneur",
     "name": "Collectionneur",
     "group": "Utilitaire",
     "status": "draft",
-    "maxRank": 8,
+    "maxRank": 5,
     "lines": [
       {
-        "stat": "own",
-        "label": "Objet déjà possédé",
-        "perRank": 1.5,
-        "unit": "%"
-      },
-      {
-        "stat": "gold",
-        "label": "Or gagné",
-        "perRank": 2,
-        "unit": "%"
+        "stat": "luck",
+        "label": "Fortune",
+        "perRank": 3,
+        "unit": ""
       },
       {
         "stat": "dice",
         "label": "Dés du destin",
-        "perRank": 1,
+        "perRank": 3,
         "unit": ""
       }
-    ],
-    "summary": "Au rang 8, une fois : 2 Dés du destin."
+    ]
   },
   {
     "id": "vengeur",
     "name": "Vengeur",
     "group": "Autre",
     "status": "draft",
-    "maxRank": 8,
+    "maxRank": 5,
     "lines": [
       {
         "stat": "elite",
         "label": "Dégâts contre élites, apôtres, boss",
-        "perRank": 5,
+        "perRank": 8,
         "unit": "%"
       },
       {
         "stat": "ssm",
         "label": "Multiplicateur du sweet spot",
-        "perRank": 0.02,
+        "perRank": 0.03,
         "unit": "×"
       },
       {
         "stat": "dr",
         "label": "Dégâts reçus des apôtres (hors armure)",
-        "perRank": -2,
+        "perRank": -3,
         "unit": "%"
       },
       {
         "stat": "res",
         "label": "Résistance aux effets",
-        "perRank": 5,
+        "perRank": 8,
         "unit": "%"
       }
-    ],
-    "summary": "Au rang 8, une fois : +10 % de dégâts contre les élites, les apôtres et les boss."
+    ]
   },
   {
     "id": "demon",
     "name": "Démon",
     "group": "Autre",
     "status": "draft",
-    "maxRank": 8,
+    "maxRank": 5,
     "lines": [
       {
         "stat": "heal",
         "label": "Efficacité des soins",
-        "perRank": -10,
+        "perRank": -15,
         "unit": "%"
       }
     ],
-    "summary": "À chaque rang, au hasard parmi tous les bonus de bénédiction : 5 montent de 2 rangs et 2 autres baissent de 2 rangs. Rien de plus au rang 8."
+    "summary": "À chaque rang, au hasard parmi tous les bonus de bénédiction : 5 montent de 2 rangs et 2 autres baissent de 2 rangs."
   }
 ]

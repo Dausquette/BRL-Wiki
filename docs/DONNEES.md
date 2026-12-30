@@ -99,6 +99,10 @@ Les liens de retour (« Infligé par… ») sont calculés seuls.
 
 `"plan": "ville"` sur un point d'intérêt affiche en plus le plan de la ville du comte dans sa fiche.
 
+## Un arbre (dans `skilltrees/<héros>.json`)
+
+Chaque sort a ses `paths` (voies au choix, avec leurs `steps`). `trunk` (facultatif) liste les rangs communs, avant le choix d'une voie.
+
 ## L'onglet Data (`data.json`)
 
 - N'y mettre que des stats qui agissent en jeu, aux valeurs du mode Arène. Une stat seulement prévue reste dans `stats.json` : elle s'ouvre depuis les objets, sans paraître dans l'onglet.

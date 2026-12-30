@@ -121,7 +121,7 @@
  },
  "MeleeAttacks/Enemy_Shooter_Bash": {
   "damage": 6,
-  "windup": 0.4,
+  "windup": 0.55,
   "recovery": 0.6,
   "range": 180,
   "parry": "Stun"
@@ -463,7 +463,7 @@
  },
  "MeleeAttacks/Enemy_GuardCrossbow_Bash": {
   "damage": 12,
-  "windup": 0.4,
+  "windup": 0.55,
   "recovery": 0.5,
   "range": 150,
   "parry": "Stun"
@@ -902,6 +902,41 @@
   "range": 220,
   "parry": "Stun"
  },
+ "MeleeAttacks/Enemy_TrollAxe_Backswing": {
+  "damage": 8,
+  "windup": 0.6,
+  "recovery": 1.4,
+  "range": 165,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_TrollTrident_Punch": {
+  "damage": 8,
+  "windup": 0.55,
+  "recovery": 1.333,
+  "range": 171,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_Wolf_Slam": {
+  "damage": 12,
+  "windup": 0.9,
+  "recovery": 1,
+  "range": 190,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_SkeletonSword_Thrust": {
+  "damage": 12,
+  "windup": 0.7,
+  "recovery": 0.6,
+  "range": 130,
+  "parry": "Stun"
+ },
+ "MeleeAttacks/Enemy_GuardSword_ShieldBash": {
+  "damage": 8,
+  "windup": 0.5,
+  "recovery": 0.5,
+  "range": 135,
+  "parry": "Stun"
+ },
  "RangedAttacks/Enemy_Shooter_Shot": {
   "damage": 6,
   "windup": 2.2,
@@ -938,7 +973,8 @@
   "windup": 0.15,
   "recovery": 0.5,
   "cooldown": 12,
-  "range": 400,
+  "range": 700,
+  "radius": 175,
   "angle": 70,
   "impactFrames": 8
  },
@@ -1151,8 +1187,8 @@
   "windup": 0.9,
   "recovery": 0.9,
   "cooldown": 21,
-  "range": 900,
-  "radius": 24,
+  "range": 500,
+  "radius": 30,
   "duration": 0.5
  },
  "MobSpells/Komodo_Tail": {

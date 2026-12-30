@@ -33,7 +33,7 @@
       "sources": [
         "MeleeAttacks/Enemy_CorruptedBeast_Claw"
       ],
-      "description": "Le premier coup du combo. La parade le dévie. En arène, le coup reçu inflige [[state:malchanceux|Infortune]] pendant 10 s.",
+      "description": "Le premier coup du combo. La parade le dévie. En arène, le coup reçu inflige le [[state:malchanceux|Mauvais œil]] pendant 10 s.",
       "states": [
         "malchanceux"
       ],
@@ -104,7 +104,7 @@
       "sources": [
         "MobSpells/CorruptedBeast_ShadowMaws"
       ],
-      "description": "Il disparaît sous terre 7,5 s. Trois vagues de cinq cercles gris de 6 m s'ouvrent, et une gueule d'ombre se referme dans chacun. Elles se parent. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 25 % plus lentes pendant 5 s.",
+      "description": "Il disparaît sous terre 10 s. Quatre vagues de cinq cercles gris de 7 m de large s'ouvrent, et une gueule d'ombre se referme dans chacun. Elles se parent. En arène, le coup reçu rend [[state:amorphe|amorphe]] : attaques 25 % plus lentes pendant 5 s.",
       "states": [
         "amorphe"
       ],

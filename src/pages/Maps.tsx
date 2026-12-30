@@ -107,7 +107,8 @@ function PoiSheet({ map, p }: { map: GameMap; p: Poi }) {
 
 const LABEL: Record<string, string> = {
   Marecage: 'Marécage', Foret: 'Forêt', Aride: 'Terres arides', Ronde: 'Salle ronde', Mine: 'Mine abandonnée', Terrasse: 'Terrasse de Versailles', Cimetiere: 'Cimetière', Bibliotheque: 'Bibliothèque', Plage: "Plage à l'épave", Koka: 'Rues de Koka', Marin: 'Bord de mer',
-  Arcanique: 'Salle des arcanes', Verre: 'Salle de verre',
+  Arcanique: 'Salle des arcanes', Verre: 'Salle de verre', Toits: 'Toits de cathédrale', Nid: 'Nid dans les blés', Autel: 'Autel de sacrifice', Chasse: 'Terrain de chasse', Jungle: 'Jungle maya',
+  Samourai: 'Village samouraï', Palais: 'Palais impérial', Eclipse: 'Éclipse', Ambre: "Tour de l'ambre",
 };
 const NPC: Record<string, string> = {
   Encapuchonne: 'Encapuchonné', Rafuke: 'Rafuké', Commere: 'Commère', MarchandBleu: 'Marchand de Koka', MarchandCapuche: 'Marchand encapuchonné', MarchandPanier: 'Marchande au panier',

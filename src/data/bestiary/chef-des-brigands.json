@@ -54,7 +54,7 @@
       "sources": [
         "MeleeAttacks/Enemy_BrigandChief_Ciseau"
       ],
-      "description": "Une grande marque rouge en forme de goutte s'étend devant lui et ne bouge plus. Il s'élance au dernier instant et referme ses lames sur toute la zone. En arène, le coup reçu réduit au [[state:silence|silence]] pendant 1,5 s, et inflige [[state:malchanceux|Infortune]] pendant 10 s.",
+      "description": "Une grande marque rouge en forme de goutte s'étend devant lui et ne bouge plus. Il s'élance au dernier instant et referme ses lames sur toute la zone. En arène, le coup reçu réduit au [[state:silence|silence]] pendant 1,5 s, et inflige le [[state:malchanceux|Mauvais œil]] pendant 10 s.",
       "states": [
         "silence",
         "malchanceux"

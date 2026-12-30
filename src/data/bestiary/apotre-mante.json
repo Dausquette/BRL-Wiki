@@ -53,7 +53,7 @@
       "sources": [
         "MobSpells/MantisApostle_ScytheLine"
       ],
-      "description": "Elle plante ses faux : une suite de cercles rouges vous poursuit, et une faux d'os géante jaillit de chacun. Touché, vous êtes projeté pendant 1,5 s. Elle reste ensuite plantée. En arène, le coup reçu inflige [[state:malchanceux|Infortune]] pendant 12 s, et ralentit de 30 % pendant 5 s.",
+      "description": "Elle plante ses faux : sept cercles rouges de 2,25 m de rayon vous poursuivent, un toutes les 0,3 s, et une faux d'os géante jaillit de chacun. Touché, vous êtes projeté pendant 1,5 s. Elle reste ensuite plantée. En arène, le coup reçu inflige le [[state:malchanceux|Mauvais œil]] pendant 12 s, et ralentit de 30 % pendant 5 s.",
       "states": [
         "malchanceux",
         "ralentissement"
@@ -67,10 +67,11 @@
         "MobSpells/MantisApostle_ScytheLeap",
         "MobSpells/MantisApostle_Shockwave"
       ],
-      "description": "D'abord un croissant d'os le long d'une ligne grise : on peut le parer, ce qui le brise. Puis elle bondit en 0,8 s dans un large cercle rouge, qui ne se pare pas. À l'atterrissage, une onde de choc de 7 m ralentit de 30 % pendant 4 s.",
+      "description": "D'abord un croissant d'os le long d'une ligne grise : on peut le parer, ce qui le brise. Puis elle bondit dans un large cercle gris, en 0,37 s si vous êtes à 4 m, 0,67 s à 12 m. Le bond se pare : paré, ni lui ni son onde de choc ne touchent. Sinon, l'onde de 7 m ralentit de 30 % pendant 4 s.",
       "states": [
         "ralentissement"
-      ]
+      ],
+      "parry": "deflect"
     },
     {
       "id": "hurlement",
@@ -85,7 +86,7 @@
   ],
   "tips": [
     "Courez de côté sans vous arrêter pour semer les faux, puis frappez pendant qu'elle est plantée.",
-    "Après le croissant, sortez vite du cercle et éloignez-vous de l'onde.",
+    "Après le croissant, parez le bond, ou esquivez hors du cercle et de l'onde.",
     "Passez dans son dos pendant la récupération d'un sort."
   ],
   "notes": [

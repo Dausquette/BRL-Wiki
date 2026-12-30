@@ -40,6 +40,19 @@
     ]
   },
   {
+    "id": "u-estoc",
+    "name": "Unique de l'estoc",
+    "kind": "unique",
+    "family": "État spécial",
+    "status": "draft",
+    "effect": "L'estoc (3e coup du combo léger), la ruée légère et le tourbillon posent Chaos. Ses autres stats sont à définir.",
+    "states": [
+      "chaos"
+    ],
+    "nameTbd": true,
+    "hero": "guts"
+  },
+  {
     "id": "u-def",
     "name": "Unique défensif et utilitaire de Guts",
     "kind": "unique",
@@ -154,7 +167,7 @@
   },
   {
     "id": "m-reste",
-    "name": "3 Malins à trouver",
+    "name": "2 Malins à trouver",
     "kind": "malin",
     "family": "À trouver",
     "status": "draft",
@@ -166,11 +179,14 @@
     "kind": "mythique",
     "family": "Sort de parade",
     "status": "wip",
-    "effect": "Belle CDR.",
-    "quest": "Réussir X parades.",
+    "effect": "Ta parade couvre 360°. Chaque coup paré enlève 1 s de recharge à tous tes sorts. +15 % de CDR et +50 cm/s de vitesse de déplacement.",
+    "quest": "Parer des coups et lancer des sorts. Nombres à définir.",
     "stats": [
-      "cdr"
-    ]
+      "cdr",
+      "ms",
+      "pa"
+    ],
+    "nameTbd": true
   },
   {
     "id": "y-legende",
@@ -187,7 +203,7 @@
   },
   {
     "id": "y-huit",
-    "name": "4 Mythiques à trouver",
+    "name": "1 Mythique à trouver",
     "kind": "mythique",
     "family": "À trouver",
     "status": "draft",
@@ -217,36 +233,173 @@
     ]
   },
   {
-    "id": "cape",
-    "name": "Cape solaire",
+    "id": "etat-brulure",
+    "name": "Objet d'état : Brûlure",
     "kind": "partage",
     "family": "Applique un état",
     "status": "wip",
-    "effect": "Brûlure sur qui nous frappe.",
-    "price": "400",
+    "effect": "Pose Brûlure avec un sort au choix : coup lourd, projectile, contrôle ou esquive. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
     "states": [
       "brulure"
     ],
-    "legendary": "Frapper un ennemi qui brûle le fait exploser, une fois par Brûlure."
+    "spells": [
+      "coup-lourd",
+      "sort-projectile",
+      "sort-de-controle",
+      "sort-d-esquive"
+    ],
+    "nameTbd": true
   },
   {
-    "id": "gel-esquive",
-    "name": "Objet de Gel du sort d'esquive",
+    "id": "etat-saignement",
+    "name": "Objet d'état : Saignement",
     "kind": "partage",
     "family": "Applique un état",
     "status": "wip",
-    "effect": "À l'arrivée d'une esquive, Gel dans une zone de 2,5 m de diamètre autour du héros. Un peu de vitesse.",
-    "legendary": "Une parade réussie pose un glyphe de 5 m autour de toi : tous les ennemis dedans reçoivent 1 cumul de Gel et des dégâts de 200 % de ta Puissance.",
-    "price": "400",
-    "stats": [
-      "ms"
+    "effect": "Pose Saignement avec un sort au choix : coup lourd, projectile, contrôle ou esquive. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
+    "states": [
+      "saignement"
     ],
+    "spells": [
+      "coup-lourd",
+      "sort-projectile",
+      "sort-de-controle",
+      "sort-d-esquive"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "etat-vulnerable",
+    "name": "Objet d'état : Vulnérable",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "wip",
+    "effect": "Pose Vulnérable avec un sort au choix : coup lourd, projectile, contrôle ou esquive. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
+    "states": [
+      "vulnerable"
+    ],
+    "spells": [
+      "coup-lourd",
+      "sort-projectile",
+      "sort-de-controle",
+      "sort-d-esquive"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "etat-gel",
+    "name": "Objet d'état : Gel",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "wip",
+    "effect": "Pose Gel avec un sort au choix : coup lourd, projectile, contrôle ou esquive. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
     "states": [
       "gel"
     ],
     "spells": [
-      "sort-d-esquive",
-      "sort-de-parade"
+      "coup-lourd",
+      "sort-projectile",
+      "sort-de-controle",
+      "sort-d-esquive"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "etat-poison",
+    "name": "Objet d'état : Empoisonnement",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "wip",
+    "effect": "Pose Empoisonnement avec un sort au choix : coup lourd, projectile, contrôle ou esquive. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
+    "states": [
+      "empoisonnement"
+    ],
+    "spells": [
+      "coup-lourd",
+      "sort-projectile",
+      "sort-de-controle",
+      "sort-d-esquive"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "armure-etat",
+    "name": "Armure à état au choix",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "wip",
+    "effect": "Des PV max et de l'armure. Un ennemi qui te frappe reçoit l'état choisi, même si le bouclier ou la parade bloque le coup. Une fois toutes les 6 s.",
+    "stats": [
+      "hp",
+      "armor"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "controle-etat",
+    "name": "Objet de contrôle à état au choix",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "wip",
+    "effect": "Un ennemi que tu étourdis, ralentis ou épuises reçoit l'état choisi, une fois toutes les 6 s. Tes coups fatiguent aussi plus vite les ennemis.",
+    "stats": [
+      "fat"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "offensif-etat",
+    "name": "Objet offensif à état au choix",
+    "kind": "partage",
+    "family": "Applique un état",
+    "status": "draft",
+    "effect": "De l'Attaque ou de la Puissance, et l'état choisi posé sous une condition à définir.",
+    "stats": [
+      "att",
+      "pow"
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "duree-etats",
+    "name": "Objet de durée des états",
+    "kind": "partage",
+    "family": "Dégâts des états",
+    "status": "draft",
+    "effect": "Les états que tu poses durent plus longtemps.",
+    "stats": [
+      "dur"
+    ],
+    "values": [
+      {
+        "stat": "dur",
+        "values": [
+          "+10 %",
+          "+15 %",
+          "+20 %",
+          "+30 %"
+        ]
+      }
+    ],
+    "nameTbd": true
+  },
+  {
+    "id": "acharnement",
+    "name": "Acharnement",
+    "kind": "partage",
+    "family": "Dégâts des états",
+    "status": "draft",
+    "effect": "Plus de dégâts pour chaque état différent sur la cible.",
+    "values": [
+      {
+        "label": "Dégâts par état différent",
+        "values": [
+          "+3 %",
+          "+4 %",
+          "+6 %",
+          "+8 %"
+        ]
+      }
     ],
     "nameTbd": true
   },
@@ -267,115 +420,20 @@
     "later": true
   },
   {
-    "id": "plastron",
-    "name": "Plastron de torture",
+    "id": "fiole",
+    "name": "Fiole brisée",
     "kind": "partage",
     "family": "Applique un état",
     "status": "draft",
-    "effect": "Saignement sur qui nous frappe, plus d'armure.",
-    "legendary": "Un ennemi qui saigne a 50 % de chances d'être touché en critique.",
-    "price": "400",
-    "stats": [
-      "armor"
-    ],
-    "states": [
-      "saignement"
-    ]
-  },
-  {
-    "id": "brulure-c2",
-    "name": "Objet de Brûlure du sort de contrôle",
-    "kind": "partage",
-    "family": "Applique un état",
-    "status": "draft",
-    "effect": "Le sort de contrôle applique Brûlure.",
-    "legendary": "L'explosion d'un ennemi tué en brûlant est deux fois plus large.",
-    "price": "400",
-    "states": [
-      "brulure"
-    ],
-    "spells": [
-      "sort-de-controle"
-    ],
-    "nameTbd": true
-  },
-  {
-    "id": "poison-cond",
-    "name": "Objet d'Empoisonnement",
-    "kind": "partage",
-    "family": "Applique un état",
-    "status": "draft",
-    "effect": "Un ennemi qui s'épuise est empoisonné. Un peu de PV max.",
-    "legendary": "L'Empoisonnement dure tout l'épuisement.",
-    "price": "400",
+    "effect": "L'esquive projette un nuage qui applique Empoisonnement.",
+    "legendary": "+2 s de durée, et les cibles ne se soignent plus.",
     "states": [
       "empoisonnement"
     ],
-    "nameTbd": true,
-    "stats": [
-      "hp"
-    ],
-    "values": [
-      {
-        "stat": "hp",
-        "values": [
-          "+10",
-          "+18",
-          "+30",
-          "+40"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "gel-e",
-    "name": "Objet de Gel du sort projectile",
-    "kind": "partage",
-    "family": "Applique un état",
-    "status": "draft",
-    "effect": "Le sort projectile applique Gel. Les projectiles sont plus gros.",
-    "legendary": "Le Gel éternel se cumule jusqu'à 5, pour 600 % de Puissance.",
-    "price": "450",
-    "stats": [
-      "zone"
-    ],
-    "states": [
-      "gel"
-    ],
     "spells": [
-      "sort-projectile"
+      "sort-d-esquive"
     ],
-    "values": [
-      {
-        "stat": "zone",
-        "values": [
-          "+15 %",
-          "+25 %",
-          "+40 %",
-          "+60 %"
-        ]
-      }
-    ],
-    "nameTbd": true
-  },
-  {
-    "id": "coup-parfait",
-    "name": "Marque du coup parfait",
-    "kind": "partage",
-    "family": "Applique un état",
-    "status": "draft",
-    "effect": "Un sweet spot du coup lourd applique Vulnérable.",
-    "legendary": "Prolonge de 1 s tous les états de la cible.",
-    "price": "450",
-    "stats": [
-      "dur"
-    ],
-    "states": [
-      "vulnerable"
-    ],
-    "spells": [
-      "coup-lourd"
-    ]
+    "later": true
   },
   {
     "id": "fatigue",
@@ -416,71 +474,21 @@
     ]
   },
   {
-    "id": "parade-vuln",
-    "name": "Parade étourdissante",
-    "kind": "partage",
-    "family": "Applique un état",
-    "status": "draft",
-    "effect": "Une parade qui étourdit pose l'état choisi ; vitesse d'attaque.",
-    "legendary": "L'état choisi sur 5 m et prochain sort ×2 (hors coup léger).",
-    "price": "450",
-    "stats": [
-      "aspd"
-    ],
-    "states": [
-      "saignement",
-      "vulnerable"
-    ],
-    "spells": [
-      "sort-de-parade"
-    ]
-  },
-  {
-    "id": "carquois",
-    "name": "Carquois de vipère",
-    "kind": "partage",
-    "family": "Applique un état",
-    "status": "draft",
-    "effect": "Le sort de contrôle applique Empoisonnement.",
-    "legendary": "Un ennemi mort empoisonné laisse un nuage de 3 m pendant 3 s.",
-    "price": "400",
-    "states": [
-      "empoisonnement"
-    ],
-    "spells": [
-      "sort-de-controle"
-    ]
-  },
-  {
-    "id": "fiole",
-    "name": "Fiole brisée",
-    "kind": "partage",
-    "family": "Applique un état",
-    "status": "draft",
-    "effect": "L'esquive projette un nuage qui applique Empoisonnement.",
-    "legendary": "+2 s de durée, et les cibles ne se soignent plus.",
-    "states": [
-      "empoisonnement"
-    ],
-    "spells": [
-      "sort-d-esquive"
-    ],
-    "later": true
-  },
-  {
     "id": "lourd-etats",
-    "name": "Coup lourd aux états",
+    "name": "Sorts aux états",
     "kind": "partage",
     "family": "Courroux",
     "status": "wip",
-    "effect": "Le coup lourd applique un état au hasard, absent de l'ennemi.",
-    "legendary": "2 états au lieu d'un. Le bonus de sweet spot du Courroux passe de +50 à +100 % et dure 15 s au lieu de 10.",
+    "effect": "Un état au hasard avec tes sorts offensifs. Effet avant le Légendaire : à définir.",
+    "legendary": "Le coup lourd, le sort projectile et le sort de contrôle posent en plus un état au hasard, absent de l'ennemi, une fois toutes les 10 s par ennemi.",
     "price": "450",
-    "stats": [
-      "ssm"
-    ],
     "states": [
       "courroux"
+    ],
+    "spells": [
+      "coup-lourd",
+      "sort-projectile",
+      "sort-de-controle"
     ]
   },
   {
@@ -610,28 +618,6 @@
     "legendary": "Le dernier projectile de ta réserve traverse tous les ennemis."
   },
   {
-    "id": "parade360",
-    "name": "Parade à 360°",
-    "kind": "partage",
-    "family": "Sort de parade",
-    "status": "wip",
-    "effect": "La parade couvre 360° dès le Commun, et tu gagnes beaucoup de Puissance.",
-    "legendary": "Chaque coup paré réduit de 2 s la recharge de tous tes sorts, sauf l'esquive.",
-    "price": "400",
-    "stats": [
-      "pa",
-      "pow"
-    ],
-    "values": [
-      {
-        "stat": "pow",
-        "values": [
-          "À définir"
-        ]
-      }
-    ]
-  },
-  {
     "id": "soutien",
     "name": "Objet de soutien",
     "kind": "partage",
@@ -650,14 +636,33 @@
     "id": "serment",
     "name": "Serment de protection / Bouclier du Faucon",
     "kind": "partage",
-    "family": "Sort soutien",
-    "status": "draft",
-    "effect": "Renforce le sort soutien.",
-    "legendary": "Qui reçoit le bouclier, soi compris, est invincible 1 s.",
+    "family": "Défense",
+    "status": "wip",
+    "effect": "Des boucliers plus forts. Après avoir perdu 25 % de tes PV max, bouclier compris, tu te soignes en 4 s. Recharge de 15 s.",
     "price": "400",
     "stats": [
-      "ally",
-      "shield"
+      "shield",
+      "heal"
+    ],
+    "values": [
+      {
+        "stat": "shield",
+        "values": [
+          "+10 %",
+          "+16 %",
+          "+24 %",
+          "+35 %"
+        ]
+      },
+      {
+        "label": "PV max soignés",
+        "values": [
+          "5 %",
+          "7 %",
+          "9 %",
+          "12 %"
+        ]
+      }
     ]
   },
   {
@@ -666,12 +671,13 @@
     "kind": "partage",
     "family": "Or et destin",
     "status": "wip",
-    "effect": "Des Dés du destin gratuits à chaque achat du Calice, et de la chance de critique. Tant qu'il est équipé, la récompense après un combat donne 2 dés au lieu d'1. Une fusion ne donne pas de dé. Vendre un Calice reprend des dés, et le compte peut devenir négatif.",
+    "effect": "Des Dés du destin gratuits à chaque achat du Calice, de la chance de critique et de la Fortune. Tant qu'il est équipé, la récompense après un combat donne 2 dés au lieu d'1. Une fusion ne donne pas de dé. Vendre un Calice reprend des dés, et le compte peut devenir négatif.",
     "legendary": "Une relance a 1 chance sur 2 de ne pas consommer de dé.",
     "price": "400",
     "stats": [
       "dice",
-      "crit"
+      "crit",
+      "luck"
     ],
     "values": [
       {
@@ -690,6 +696,15 @@
           "+11 %",
           "+18 %",
           "+26 %"
+        ]
+      },
+      {
+        "stat": "luck",
+        "values": [
+          "+4",
+          "+6",
+          "+9",
+          "+12"
         ]
       }
     ],
@@ -911,6 +926,15 @@
     "nameTbd": true
   },
   {
+    "id": "paires",
+    "name": "Objets à 2 états (2 paires)",
+    "kind": "partage",
+    "family": "Dégâts des états",
+    "status": "draft",
+    "effect": "Brûlure et Gel ; Saignement et Vulnérable. Empoisonnement reste seul.",
+    "later": true
+  },
+  {
     "id": "coup-double",
     "name": "Objet du coup en plus",
     "kind": "partage",
@@ -937,15 +961,6 @@
     "legendary": "Chaque sweet spot enlève 3 s à cette recharge."
   },
   {
-    "id": "paires",
-    "name": "Objets à 2 états (2 paires)",
-    "kind": "partage",
-    "family": "Dégâts des états",
-    "status": "draft",
-    "effect": "Brûlure et Gel ; Saignement et Vulnérable. Empoisonnement reste seul.",
-    "later": true
-  },
-  {
     "id": "c-de",
     "name": "Dé du destin",
     "kind": "consommable",
@@ -963,7 +978,7 @@
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
-    "effect": "Remet un sort au rang 0 et rend tous ses fragments. Le coup lourd, le projectile ou le soutien redevient inactif. 1 par passage.",
+    "effect": "Remet un sort au rang 0 et rend tous ses fragments. 1 par passage.",
     "price": "1000",
     "stats": [
       "tree"
@@ -975,8 +990,8 @@
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
-    "effect": "Donne 1 bénédiction, si le niveau le permet.",
-    "price": "600"
+    "effect": "Donne 1 bénédiction, si le niveau le permet. 5 au plus par partie. Chaque niveau en offre déjà un.",
+    "price": "1000"
   },
   {
     "id": "c-amelio",
@@ -1225,41 +1240,6 @@
     "nameTbd": true
   },
   {
-    "id": "prep-sorts",
-    "name": "Objet de préparation des sorts",
-    "kind": "partage",
-    "family": "Sorts offensifs",
-    "status": "draft",
-    "effect": "Le coup lourd, le sort projectile et le sort de contrôle partent plus vite et portent un peu plus loin.",
-    "legendary": "Un coup reçu n'interrompt plus la préparation de tes sorts.",
-    "price": "400",
-    "stats": [
-      "prep",
-      "range"
-    ],
-    "values": [
-      {
-        "stat": "range",
-        "values": [
-          "+3 %",
-          "+5 %",
-          "+9 %",
-          "+12 %"
-        ]
-      },
-      {
-        "stat": "prep",
-        "values": [
-          "−8 %",
-          "−15 %",
-          "−22 %",
-          "−30 %"
-        ]
-      }
-    ],
-    "nameTbd": true
-  },
-  {
     "id": "armure-vitesse",
     "name": "Objet d'armure et de vitesse",
     "kind": "partage",
@@ -1300,24 +1280,15 @@
     "kind": "partage",
     "family": "Or et destin",
     "status": "wip",
-    "effect": "Beaucoup plus d'or, des objets bien moins chers, et de la Puissance.",
-    "legendary": "Ta Chance s'ajoute à ta chance de critique.",
+    "effect": "Des objets bien moins chers, de la Puissance et de la Fortune.",
+    "legendary": "Chaque point de Fortune donne 0,5 % de chance de critique.",
     "price": "450",
     "stats": [
-      "gold",
       "price",
-      "pow"
+      "pow",
+      "luck"
     ],
     "values": [
-      {
-        "stat": "gold",
-        "values": [
-          "+8 %",
-          "+12 %",
-          "+18 %",
-          "+25 %"
-        ]
-      },
       {
         "stat": "price",
         "values": [
@@ -1335,6 +1306,15 @@
           "+24",
           "+36"
         ]
+      },
+      {
+        "stat": "luck",
+        "values": [
+          "+4",
+          "+7",
+          "+10",
+          "+15"
+        ]
       }
     ]
   },
@@ -1344,12 +1324,11 @@
     "kind": "partage",
     "family": "Or et destin",
     "status": "wip",
-    "effect": "De l'Attaque, de l'or et de la Chance.",
+    "effect": "De l'Attaque et de la Fortune.",
     "legendary": "Chaque Dé du destin dépensé donne +1 % de dégâts, calculés en dernier, sans limite.",
     "price": "400",
     "stats": [
       "att",
-      "gold",
       "luck"
     ],
     "values": [
@@ -1363,21 +1342,46 @@
         ]
       },
       {
-        "stat": "gold",
-        "values": [
-          "+8 %",
-          "+12 %",
-          "+18 %",
-          "+25 %"
-        ]
-      },
-      {
         "stat": "luck",
         "values": [
           "+5",
           "+9",
           "+14",
           "+20"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diamant",
+    "name": "Le Régent",
+    "kind": "partage",
+    "family": "Or et destin",
+    "status": "draft",
+    "effect": "De la Fortune, et les objets que tu possèdes déjà sortent plus souvent.",
+    "legendary": "Se revend 3 600 or, puis ne ressort plus.",
+    "price": "350",
+    "stats": [
+      "luck",
+      "own"
+    ],
+    "values": [
+      {
+        "stat": "luck",
+        "values": [
+          "+6",
+          "+12",
+          "+18",
+          "+24"
+        ]
+      },
+      {
+        "label": "Objet déjà possédé",
+        "values": [
+          "×2",
+          "×3",
+          "×4",
+          "×6"
         ]
       }
     ]

@@ -30,6 +30,17 @@
       "states": []
     },
     {
+      "kind": "melee",
+      "parry": "stun",
+      "states": [],
+      "id": "coup-d-ecu",
+      "name": "Coup d'écu",
+      "sources": [
+        "MeleeAttacks/Enemy_GuardSword_ShieldBash"
+      ],
+      "description": "Un coup sur deux, il frappe de son écu et repousse le héros de 2 m. Une parade l'étourdit."
+    },
+    {
       "id": "blindage",
       "name": "Blindage",
       "kind": "support",

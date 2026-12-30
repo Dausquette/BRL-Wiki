@@ -5,7 +5,7 @@
     "kind": "unique",
     "family": "État spécial",
     "status": "wip",
-    "effect": "Une rune tourne autour de Guts à 1,5 m, un tour toutes les 1,5 s. Chaque impact fait des dégâts et pose Chaos.",
+    "effect": "Une rune tourne autour de Guts à 1,5 m, un tour toutes les 2 s. Elle touche chaque ennemi une fois par tour au plus : l'impact le blesse et pose 2 cumuls de Chaos. Dégâts à définir.",
     "states": [
       "chaos"
     ],
@@ -40,19 +40,6 @@
     ]
   },
   {
-    "id": "u-estoc",
-    "name": "Unique de l'estoc",
-    "kind": "unique",
-    "family": "État spécial",
-    "status": "draft",
-    "effect": "L'estoc (3e coup du combo léger), la ruée légère et le tourbillon posent Chaos. Ses autres stats sont à définir.",
-    "states": [
-      "chaos"
-    ],
-    "nameTbd": true,
-    "hero": "guts"
-  },
-  {
     "id": "u-def",
     "name": "Unique défensif et utilitaire de Guts",
     "kind": "unique",
@@ -62,15 +49,16 @@
   },
   {
     "id": "u-ser-tornade",
-    "name": "Unique Tornade de Serpico",
+    "name": "Rune de la Tornade",
     "kind": "unique",
-    "family": "À trouver",
+    "family": "État spécial",
     "status": "draft",
-    "effect": "Fonctionne avec l'état Tornade.",
+    "effect": "La rune de Serpico, qui pose Tornade. Ses dégâts et le reste de son effet sont à définir.",
     "hero": "serpico",
     "states": [
       "tornade"
-    ]
+    ],
+    "nameTbd": true
   },
   {
     "id": "u-ser-off",
@@ -87,6 +75,22 @@
     "family": "À trouver",
     "status": "draft",
     "hero": "serpico"
+  },
+  {
+    "id": "u-rune-farnese",
+    "name": "Rune d'Effroi",
+    "kind": "unique",
+    "family": "État spécial",
+    "status": "soon",
+    "effect": "La rune de Farnese, qui n'est pas encore jouable. Elle pose Effroi 1 fois, et la chance de critique monte de 33 % contre un ennemi sous Effroi. Dégâts à définir.",
+    "stats": [
+      "crit"
+    ],
+    "states": [
+      "effroi"
+    ],
+    "nameTbd": true,
+    "hero": "farnese"
   },
   {
     "id": "m-courroux",
@@ -238,15 +242,15 @@
     "kind": "partage",
     "family": "Applique un état",
     "status": "wip",
-    "effect": "Pose Brûlure avec un sort au choix : coup lourd, projectile, contrôle ou esquive. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
+    "effect": "Pose Brûlure avec un sort au choix : esquive, projectile, contrôle ou coup lourd. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
     "states": [
       "brulure"
     ],
     "spells": [
-      "coup-lourd",
+      "sort-d-esquive",
       "sort-projectile",
       "sort-de-controle",
-      "sort-d-esquive"
+      "coup-lourd"
     ],
     "nameTbd": true
   },
@@ -256,15 +260,15 @@
     "kind": "partage",
     "family": "Applique un état",
     "status": "wip",
-    "effect": "Pose Saignement avec un sort au choix : coup lourd, projectile, contrôle ou esquive. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
+    "effect": "Pose Saignement avec un sort au choix : esquive, projectile, contrôle ou coup lourd. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
     "states": [
       "saignement"
     ],
     "spells": [
-      "coup-lourd",
+      "sort-d-esquive",
       "sort-projectile",
       "sort-de-controle",
-      "sort-d-esquive"
+      "coup-lourd"
     ],
     "nameTbd": true
   },
@@ -274,15 +278,15 @@
     "kind": "partage",
     "family": "Applique un état",
     "status": "wip",
-    "effect": "Pose Vulnérable avec un sort au choix : coup lourd, projectile, contrôle ou esquive. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
+    "effect": "Pose Vulnérable avec un sort au choix : esquive, projectile, contrôle ou coup lourd. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
     "states": [
       "vulnerable"
     ],
     "spells": [
-      "coup-lourd",
+      "sort-d-esquive",
       "sort-projectile",
       "sort-de-controle",
-      "sort-d-esquive"
+      "coup-lourd"
     ],
     "nameTbd": true
   },
@@ -292,15 +296,15 @@
     "kind": "partage",
     "family": "Applique un état",
     "status": "wip",
-    "effect": "Pose Gel avec un sort au choix : coup lourd, projectile, contrôle ou esquive. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
+    "effect": "Pose Gel avec un sort au choix : esquive, projectile, contrôle ou coup lourd. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
     "states": [
       "gel"
     ],
     "spells": [
-      "coup-lourd",
+      "sort-d-esquive",
       "sort-projectile",
       "sort-de-controle",
-      "sort-d-esquive"
+      "coup-lourd"
     ],
     "nameTbd": true
   },
@@ -310,30 +314,31 @@
     "kind": "partage",
     "family": "Applique un état",
     "status": "wip",
-    "effect": "Pose Empoisonnement avec un sort au choix : coup lourd, projectile, contrôle ou esquive. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
+    "effect": "Pose Empoisonnement avec un sort au choix : esquive, projectile, contrôle ou coup lourd. Avec l'esquive, une fumée reste 2 s : tout ennemi qui y entre reçoit l'état. Recharge de 5 s. Un seul des 5 objets d'état par sort.",
     "states": [
       "empoisonnement"
     ],
     "spells": [
-      "coup-lourd",
+      "sort-d-esquive",
       "sort-projectile",
       "sort-de-controle",
-      "sort-d-esquive"
+      "coup-lourd"
     ],
     "nameTbd": true
   },
   {
     "id": "armure-etat",
-    "name": "Armure à état au choix",
+    "name": "Armure et parade à état au choix",
     "kind": "partage",
     "family": "Applique un état",
     "status": "wip",
-    "effect": "Des PV max et de l'armure. Un ennemi qui te frappe reçoit l'état choisi, même si le bouclier ou la parade bloque le coup. Une fois toutes les 6 s.",
+    "effect": "Des PV max et de l'armure. Un ennemi qui te frappe reçoit l'état choisi, que tu pares le coup ou non. Recharge de 8 s par ennemi.",
     "stats": [
       "hp",
       "armor"
     ],
-    "nameTbd": true
+    "nameTbd": true,
+    "legendary": "Un ennemi qui te frappe subit 50 % de tes PV max en dégâts, réduits par son armure, même si le coup est paré ou pris sur un bouclier. Une fois toutes les 5 s."
   },
   {
     "id": "controle-etat",
@@ -341,24 +346,28 @@
     "kind": "partage",
     "family": "Applique un état",
     "status": "wip",
-    "effect": "Un ennemi que tu étourdis, ralentis ou épuises reçoit l'état choisi, une fois toutes les 6 s. Tes coups fatiguent aussi plus vite les ennemis.",
+    "effect": "Un ennemi que tu étourdis, ralentis ou épuises reçoit l'état choisi, avec une recharge de 8 s par ennemi. Tes coups fatiguent aussi plus vite les ennemis.",
     "stats": [
       "fat"
     ],
-    "nameTbd": true
+    "nameTbd": true,
+    "legendary": "Double la durée des entraves et des états appliqués par ton sort de contrôle."
   },
   {
     "id": "offensif-etat",
     "name": "Objet offensif à état au choix",
     "kind": "partage",
     "family": "Applique un état",
-    "status": "draft",
-    "effect": "De l'Attaque ou de la Puissance, et l'état choisi posé sous une condition à définir.",
+    "status": "wip",
+    "effect": "De l'Attaque ou de la Puissance. Un sweet spot ou un coup critique pose l'état choisi : l'un ou l'autre, à choisir, jamais les deux. Recharge de 8 s par ennemi.",
     "stats": [
       "att",
-      "pow"
+      "pow",
+      "ssm",
+      "critd"
     ],
-    "nameTbd": true
+    "nameTbd": true,
+    "legendary": "Selon la condition choisie : +0,3 au multiplicateur du sweet spot, ou +0,25 aux dégâts critiques."
   },
   {
     "id": "duree-etats",
@@ -436,44 +445,6 @@
     "later": true
   },
   {
-    "id": "fatigue",
-    "name": "Objet de fatigue",
-    "kind": "partage",
-    "family": "Dégâts",
-    "status": "draft",
-    "effect": "Tes coups fatiguent plus vite les ennemis, et tu attaques un peu plus vite.",
-    "legendary": "Quand la fatigue d'un ennemi passe 25, 50 puis 75 %, il devient Vulnérable.",
-    "price": "400",
-    "stats": [
-      "fat",
-      "aspd"
-    ],
-    "states": [
-      "vulnerable"
-    ],
-    "nameTbd": true,
-    "values": [
-      {
-        "stat": "fat",
-        "values": [
-          "+6 %",
-          "+10 %",
-          "+18 %",
-          "+25 %"
-        ]
-      },
-      {
-        "stat": "aspd",
-        "values": [
-          "+1 %",
-          "+2 %",
-          "+4 %",
-          "+5 %"
-        ]
-      }
-    ]
-  },
-  {
     "id": "lourd-etats",
     "name": "Sorts aux états",
     "kind": "partage",
@@ -496,9 +467,9 @@
     "name": "Chasseur de tares",
     "kind": "partage",
     "family": "Dégâts des états",
-    "status": "wip",
-    "effect": "Augmente les dégâts de tous les états.",
-    "legendary": "Les états que tu poses durent 50 % de plus.",
+    "status": "draft",
+    "effect": "Augmente les dégâts de tous les états. Objet à revoir.",
+    "legendary": "À redéfinir.",
     "price": "400",
     "stats": [
       "dot"
@@ -990,7 +961,7 @@
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
-    "effect": "Donne 1 bénédiction, si le niveau le permet. 5 au plus par partie. Chaque niveau en offre déjà un.",
+    "effect": "Donne 1 bénédiction, si le niveau le permet. Le marchand en a 1 de plus tous les 3 niveaux, et ceux que tu ne prends pas s'accumulent. 5 au plus par partie. Chaque niveau en offre déjà un.",
     "price": "1000"
   },
   {
@@ -999,8 +970,8 @@
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
-    "effect": "Fait monter un sort. Le rang 1 en coûte 1, le rang 5 en coûte 5. Sans limite chez le marchand.",
-    "price": "400",
+    "effect": "Fait monter un sort : 1 fragment par rang. Sans limite chez le marchand.",
+    "price": "500",
     "stats": [
       "tree"
     ]
@@ -1011,8 +982,8 @@
     "kind": "consommable",
     "family": "Consommable",
     "status": "wip",
-    "effect": "Monte le niveau du compagnon : 1 panier pour le niveau 2, 2 pour le 3, 3 pour le 4, 4 pour le 5. 2 au plus par passage.",
-    "price": "300"
+    "effect": "Monte le niveau du compagnon : 1 panier pour le niveau 2, 2 pour le 3, 3 pour le 4, 4 pour le 5. 2 au plus par passage. Prix proposé.",
+    "price": "200"
   },
   {
     "id": "c-poudre",
@@ -1369,19 +1340,19 @@
       {
         "stat": "luck",
         "values": [
-          "+6",
-          "+12",
-          "+18",
-          "+24"
+          "+10",
+          "+20",
+          "+30",
+          "+40"
         ]
       },
       {
         "label": "Objet déjà possédé",
         "values": [
-          "×2",
           "×3",
-          "×4",
-          "×6"
+          "×5",
+          "×8",
+          "×12"
         ]
       }
     ]

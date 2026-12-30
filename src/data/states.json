@@ -79,7 +79,8 @@
     "duration": "chrono de 4 s",
     "summary": "État propre à Guts. −30 % de soins reçus.",
     "rules": [
-      "Un cumul par coup, au plus un par lancement et par ennemi. Chrono fini : −60 % des cumuls, puis −1 par seconde.",
+      "La Bête, une voie de l'arbre ou un objet pose le premier cumul. Ensuite, chaque nouvelle attaque de Guts en ajoute un, arbalète et canon compris. Les dégâts des états ne comptent pas.",
+      "Chrono fini : −60 % des cumuls, puis −1 par seconde.",
       "7 cumuls : épée de Damoclès, 5 s d'attente, rend 50 % des dégâts de Guts, sorts +30 % de taille."
     ],
     "color": "#e02234",
@@ -93,7 +94,7 @@
     "duration": "à définir",
     "summary": "État propre à Serpico. Son effet est à définir.",
     "rules": [
-      "C'est l'état spécial de [[hero:serpico]], comme le [[state:chaos]] pour [[hero:guts]]. Un de ses objets Uniques le posera.",
+      "C'est l'état spécial de [[hero:serpico]], comme le [[state:chaos]] pour [[hero:guts]]. Sa rune, un objet Unique, le posera.",
       "Effet, durée et cumuls : à définir."
     ],
     "color": "#5fc9a6",
@@ -109,7 +110,8 @@
     "rules": [
       "−20 % de dégâts infligés.",
       "Sa [[stat:fat|fatigue]] monte 25 % plus vite.",
-      "Aucun objet partagé, familier ou autre héros ne le pose."
+      "Aucun objet partagé, familier ou autre héros ne le pose.",
+      "Sa rune, un objet Unique, le posera 1 fois et donnera +33 % de [[stat:crit|chance de critique]] contre la cible."
     ],
     "color": "#a7a9ad",
     "hero": "farnese",
@@ -123,7 +125,7 @@
     "duration": "à définir",
     "summary": "État propre à Schierke. Raccourcit toutes ses recharges.",
     "rules": [
-      "C'est l'état spécial de [[hero:schierke]]. Un de ses objets Uniques le posera.",
+      "C'est l'état spécial de [[hero:schierke]]. Sa rune, un objet Unique, le posera.",
       "Même principe que le [[state:chaos]] : des cumuls à monter sur l'ennemi, puis un effet déclenché.",
       "Ce qu'il donne : quelques secondes de recharge en moins sur tous les sorts de Schierke.",
       "Secondes retirées, nombre de cumuls et durée : à définir."
@@ -140,7 +142,8 @@
     "summary": "Se déclenche à 4 états différents en même temps.",
     "rules": [
       "+50 % de fatigue, boucliers cassés, sweet spots +50 % pendant 10 s. Un état de plus : 150 % Attaque + 200 % Puissance. Puis 5 s sans état.",
-      "Une trombe d'encre noire tombe du ciel, explose et recouvre l'ennemi de la tête aux pieds en 0,3 s."
+      "Une trombe d'encre noire tombe du ciel, explose et recouvre l'ennemi de la tête aux pieds en 0,3 s.",
+      "Ses dégâts ne sont jamais critiques."
     ],
     "color": "#c23a2a"
   },

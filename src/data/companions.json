@@ -16,7 +16,7 @@
     },
     {
       "title": "Le faire grandir",
-      "text": "Il a 5 niveaux. On le monte avec la [[item:sucrerie-elfique|sucrerie elfique]] en Aventure et le [[item:c-panier|panier garni du compagnon]] en Arène."
+      "text": "Il a 5 niveaux. On le monte avec la [[item:sucrerie-elfique|sucrerie elfique]] en Aventure et le [[item:c-panier|panier garni du compagnon]] en Arène. Son niveau ne dépasse pas (niveau du héros − 1) ÷ 2, arrondi en dessous : 2 au niveau 5, 3 au niveau 7, 4 au niveau 9, 5 au niveau 11."
     },
     {
       "title": "L'ultime sur ordre",
@@ -70,7 +70,7 @@
       "cost": 4
     }
   ],
-  "levelsNote": "Chaque niveau donne aussi de la vie. En Arène, ce sont des paniers garnis, à 300 or pièce. Le nombre de sucreries elfiques, en Aventure, est à confirmer.",
+  "levelsNote": "Chaque niveau donne aussi de la vie. En Arène, ce sont des paniers garnis, à 200 or pièce (prix proposé). Le nombre de sucreries elfiques, en Aventure, est à confirmer.",
   "notes": [],
   "planned": 5,
   "companions": [

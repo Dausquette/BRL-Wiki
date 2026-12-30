@@ -916,13 +916,6 @@
   "range": 171,
   "parry": "Stun"
  },
- "MeleeAttacks/Enemy_Wolf_Slam": {
-  "damage": 12,
-  "windup": 0.9,
-  "recovery": 1,
-  "range": 190,
-  "parry": "Stun"
- },
  "MeleeAttacks/Enemy_SkeletonSword_Thrust": {
   "damage": 12,
   "windup": 0.7,

@@ -23,7 +23,7 @@
    "coop": "Ghost + Elite:TrollAxe + TrollTrident",
    "boss": null,
    "npc": "Kristof",
-   "biome": "Foret",
+   "biome": "Caverne",
    "room": null
   },
   {
@@ -152,7 +152,7 @@
    "coop": null,
    "boss": null,
    "npc": "Bourgmestre + Balayeuse",
-   "biome": "Marin",
+   "biome": "Plage",
    "room": null
   },
   {
@@ -221,7 +221,7 @@
    "coop": null,
    "boss": "Baron Serpent",
    "npc": "GarconEgare",
-   "biome": null,
+   "biome": "Koka",
    "room": null
   },
   {
@@ -281,7 +281,7 @@
    "coop": "GuardFootman + Elite:SkeletonSword + GuardLance",
    "boss": null,
    "npc": "Eveque",
-   "biome": "Verre",
+   "biome": "Chasse",
    "room": null
   },
   {
@@ -385,7 +385,7 @@
   {
    "id": "etage-27",
    "number": 27,
-   "title": "La caverne des trolls",
+   "title": "La forêt des trolls",
    "waves": [
     "TrollAxe + TrollTrident + TrollRock",
     "Elite:TrollTrident + Elite:TrollRock",
@@ -394,7 +394,7 @@
    "coop": "TrollAxe + Elite:TrollRock + TrollTrident",
    "boss": null,
    "npc": "Menagere",
-   "biome": "Caverne",
+   "biome": "Foret",
    "room": null
   },
   {

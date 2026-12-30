@@ -121,7 +121,8 @@
         "branches": 3,
         "steps": [
           "Rang 1 : la Bête des ténèbres surgit quand un estoc touche, ou quand un tourbillon est relâché au sweet spot. Elle croque et pose 1 cumul de Chaos",
-          "Rangs suivants : dégâts du Chaos, cumuls posés et maximum de cumuls en hausse, valeurs à définir"
+          "Rang 2 : l'estoc, la ruée légère et le tourbillon posent eux-mêmes Chaos, à tous les ennemis touchés",
+          "Rang 3 : dégâts du Chaos, cumuls posés et maximum de cumuls en hausse, valeurs à définir"
         ]
       },
       {
@@ -136,7 +137,7 @@
       }
     ],
     "upgrades": [
-      "Rien d'autre n'appelle la Bête. L'estoc et le tourbillon peuvent poser Chaos à plusieurs ennemis.",
+      "Rien d'autre n'appelle la Bête.",
       "Le coup léger s'améliore par cet arbre.",
       "Sacrifice, au rang 3, demandera une condition particulière, à définir.",
       "Rang 2 au niveau 3, rang 3 au niveau 6."
@@ -238,6 +239,7 @@
     ],
     "upgrades": [
       "La parade et l'esquive sont disponibles dès le départ, mais on ne renforce que l'une des deux.",
+      "Le rang 3 ne pose aucun état : c'est le rôle de l'objet [[item:armure-etat]].",
       "La [[stat:rip|riposte]] viendra de cet arbre : +10 % d'Attaque et de Puissance pendant 5 s après une parade réussie.",
       "Rang 2 au niveau 3, rang 3 au niveau 6."
     ],

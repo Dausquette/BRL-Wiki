@@ -180,13 +180,13 @@
       {
         "stat": "luck",
         "label": "Fortune",
-        "perRank": 3,
+        "perRank": 2,
         "unit": ""
       },
       {
         "stat": "dice",
         "label": "Dés du destin",
-        "perRank": 3,
+        "perRank": 2,
         "unit": ""
       }
     ]

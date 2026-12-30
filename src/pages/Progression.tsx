@@ -88,7 +88,7 @@ function Tree({ hero, node }: { hero: string; node?: string }) {
   if (!h) return <NotFound />;
   const current = nodes?.find(n => n.id === node) ?? nodes?.[0];
   return <>
-    <header className="page-head"><h1>Arbre de compétences</h1><p className="lead">22 rangs en tout, pour 54 fragments de sortilège. Tous les sorts s'utilisent dès le départ : on renforce l'arbalète ou le canon, et l'esquive ou la parade. L'arbre est en conception : ce qui n'est pas décidé est noté « à définir ».</p></header>
+    <header className="page-head"><h1>Arbre de compétences</h1><p className="lead">24 rangs pour Guts, 23 à 25 selon le héros, et 1 fragment de sortilège par rang : passif 3, parade ou esquive 3, projectile ou contrôle 5, coup lourd 5, soutien 3, ultime 3, plus 2 rangs optionnels. Tous les sorts s'utilisent dès le départ : on renforce l'arbalète ou le canon, et l'esquive ou la parade. L'arbre est en conception : ce qui n'est pas décidé est noté « à définir ».</p></header>
     <nav className="subtabs" aria-label="Choisir un héros">{heroes.map(x => <a key={x.id} href={`#/progression/arbre/${x.id}`} aria-current={x.id === hero ? 'page' : undefined}><Thumb entry={get('hero', x.id)!} size={44} /><span>{x.name}</span></a>)}</nav>
     {!nodes || !current ? <p className="aside big">L'arbre de {h.name} reste à concevoir. Ses sorts sont sur <EntryLink to={`hero:${h.id}`}>sa fiche</EntryLink>.</p> : (
       <div className="tree">

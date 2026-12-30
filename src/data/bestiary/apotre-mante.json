@@ -67,7 +67,7 @@
         "MobSpells/MantisApostle_ScytheLeap",
         "MobSpells/MantisApostle_Shockwave"
       ],
-      "description": "D'abord un croissant d'os le long d'une ligne grise : on peut le parer, ce qui le brise. Puis elle bondit dans un large cercle gris, en 0,37 s si vous êtes à 4 m, 0,67 s à 12 m. Le bond se pare : paré, ni lui ni son onde de choc ne touchent. Sinon, l'onde de 7 m ralentit de 30 % pendant 4 s.",
+      "description": "D'abord un croissant d'os le long d'une ligne grise : on peut le parer, ce qui le brise. Puis elle bondit dans un large cercle gris, en 0,37 s si vous êtes à 4 m, 0,67 s à 12 m. Le bond se pare : paré, ni lui ni son onde de choc ne touchent. Sinon, l'onde de 7 m ralentit de 30 % pendant 4 s. Elle le lance entre 4 et 12 m, ou dès 2 m s'il est prêt depuis plus de 10 s et qu'aucun héros n'est à plus de 4 m.",
       "states": [
         "ralentissement"
       ],

@@ -117,7 +117,7 @@
     },
     {
       "title": "Les salles",
-      "text": "Presque chaque étage a son décor posé à la main : la forêt, la mine abandonnée, la salle ronde de la [[mob:necromancienne]], les toits de la cathédrale sous l'orage, un nid d'insectes dans les blés, un autel de sacrifice, un terrain de chasse, une jungle maya, l'abysse, un village samouraï, un palais impérial au nouvel an, l'Éclipse, et la tour de l'ambre au sommet."
+      "text": "Presque chaque étage a son décor posé à la main : la caverne des trolls, la mine abandonnée, la salle ronde de la [[mob:necromancienne]], les toits de la cathédrale sous l'orage, un champ aux criquets, un autel de sacrifice, un terrain de chasse, une jungle maya, l'abysse, une école de sabre, un palais impérial au nouvel an, l'Éclipse, et la tour d'ambre au sommet."
     }
   ],
   "facts": [
@@ -143,7 +143,7 @@
     },
     {
       "label": "Décors",
-      "value": "Forêt, mine abandonnée, neige, marécage, salle ronde, terrasse de Versailles, toits de cathédrale, nid dans les blés, rues de Koka, bord de mer, cimetière, bibliothèque, autel de sacrifice, terrain de chasse, salle des arcanes, volcan, temple, salle de verre, jungle maya, abysse, village samouraï, terres arides, plage à l'épave, caverne, palais impérial, Éclipse et tour de l'ambre"
+      "value": "Caverne des trolls, mine abandonnée, neige, marécage, salle ronde, terrasse de Versailles, toits de cathédrale, champ aux criquets, rues de Koka, plage à l'épave, cimetière, bibliothèque, autel de sacrifice, terrain de chasse, salle des arcanes, volcan, temple, jungle maya, abysse, école de sabre, terres arides, forêt des trolls, palais impérial, Éclipse et tour d'ambre"
     },
     {
       "label": "Forge de Godo",
@@ -199,7 +199,7 @@
   "floorNotes": {
     "etage-05": "La [[mob:necromancienne]], seule, dans une grande salle ronde sur un abîme, aux dalles fendues de failles violettes.",
     "etage-08": "Un [[mob:paysan-goule]] seul, qui devient l'[[mob:apotre-mante]].",
-    "etage-10": "[[mob:sir-bayrou]], d'abord sous sa forme humaine, puis en [[mob:sir-bayrou-apotre|apôtre]].",
+    "etage-10": "[[mob:sir-bayrou]], d'abord sous sa forme humaine, puis en [[mob:sir-bayrou-apotre|apôtre]]. Le combat a lieu sur la plage à l'épave.",
     "etage-14": "Un [[mob:chasseur]] seul, qui devient le [[mob:fauve-corrompu]].",
     "etage-15": "[[mob:baron-serpent]] : combat à venir, l'étage est pour l'instant passé sans récompense.",
     "etage-20": "[[mob:comte]] : combat à venir, l'étage est pour l'instant passé sans récompense.",
@@ -207,7 +207,7 @@
     "etage-09": "Palier suivant : la forge de Godo, puis le village.",
     "etage-18": "Palier suivant : la forge de Godo, puis le village.",
     "etage-23": "La [[mob:necromancienne]] revient, dans la même salle.",
-    "etage-25": "Le [[mob:paysan-goule]] puis le [[mob:chasseur]], et ce qu'ils cachent.",
+    "etage-25": "Le [[mob:paysan-goule]] puis le [[mob:chasseur]], et ce qu'ils cachent. Toucher un cactus coûte 1 point de vie, une fois par seconde au plus.",
     "etage-26": "Une plage : l'épave d'un navire sur un brise-lames, et la mer à l'est.",
     "etage-27": "Palier suivant : la forge de Godo, puis le village.",
     "etage-30": "Dernier étage : la [[mob:necromancienne]], l'[[mob:apotre-mante]] puis le [[mob:fauve-corrompu]].",

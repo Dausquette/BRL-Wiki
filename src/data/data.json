@@ -61,7 +61,8 @@
           "format": "pct",
           "cap": "CritChance",
           "formula": [
-            "Tirée pour chaque cible touchée, à l'épée, à l'arbalète comme au canon."
+            "Tirée pour chaque cible touchée, à l'épée, à l'arbalète comme au canon.",
+            "Les dégâts des états et du [[state:courroux]] ne sont jamais critiques."
           ]
         },
         {
@@ -686,7 +687,7 @@
         {
           "id": "luck",
           "name": "Fortune",
-          "summary": "Tire les objets vers les raretés hautes, et rapporte de l'or à chaque vague (+75 % au plus).",
+          "summary": "Tire les objets vers les raretés hautes, et rapporte de l'or à chaque vague (+19 % à 10, +49 % à 50, +75 % à 100).",
           "guts": "0, et +10 chez le marchand",
           "status": "draft"
         },
@@ -711,8 +712,8 @@
         {
           "id": "tree",
           "name": "Fragments de sortilège",
-          "summary": "Points de l'arbre de compétences.",
-          "guts": "4 au départ, 400 or pièce",
+          "summary": "Points de l'arbre de compétences : 1 par rang. On en gagne 1 par niveau jusqu'à l'étage 24, et 2 par apôtre vaincu.",
+          "guts": "3 au départ, 500 or pièce",
           "status": "draft"
         }
       ],
@@ -934,6 +935,11 @@
       "text": "Le projectile de l'arbalète de Guts. Chaque [[stat:ech|carreau]] revient de son côté."
     },
     {
+      "id": "changement-de-cible",
+      "name": "Changement de cible",
+      "text": "En arène, à plusieurs, un ennemi de tier 3 ou plus change de héros entre deux attaques : après 4 ou 5 attaques sur le même, ou si un autre lui prend 15 % de sa vie max en 10 s."
+    },
+    {
       "id": "corps-des-ennemis",
       "name": "Corps des ennemis",
       "text": "Un ennemi mort devient un peu transparent et reste 20 s au sol, puis se fond dans le décor. Le corps d'un apôtre, lui, reste à jamais."
@@ -961,12 +967,12 @@
     {
       "id": "etat",
       "name": "État",
-      "text": "Un effet posé par les objets et l'arbre de compétences. Quatre états différents en même temps déclenchent le [[state:courroux]]."
+      "text": "Un effet posé par les objets et l'arbre de compétences. Quatre états différents en même temps déclenchent le [[state:courroux]]. Aucun de ces dégâts n'est critique."
     },
     {
       "id": "fragment-de-sortilege",
       "name": "Fragment de sortilège",
-      "text": "Un point de l'arbre de compétences. On en a 4 au départ en arène, les autres s'achètent."
+      "text": "Un point de l'arbre de compétences : chaque rang en coûte 1. En arène, on en a 3 au départ, 1 par niveau gagné jusqu'à l'étage 24 et 2 par apôtre vaincu. Les autres s'achètent."
     },
     {
       "id": "frenesie-du-fauve",
@@ -986,7 +992,7 @@
     {
       "id": "objets-magnifiques",
       "name": "Objets magnifiques",
-      "text": "Les Uniques (3 par héros), les Malins (5) et les Mythiques (5). Chacun ne se prend qu'une fois, et jamais avant l'étage 5."
+      "text": "Les Uniques (3 par héros, dont une rune qui pose son état propre), les Malins (5) et les Mythiques (5). Chacun ne se prend qu'une fois, et jamais avant l'étage 5."
     },
     {
       "id": "parade-parfaite",

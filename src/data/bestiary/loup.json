@@ -12,7 +12,8 @@
   "tagline": "Il vit en meute en forêt et se venge en bande.",
   "description": [
     "Les loups vivent en meutes près des arbres, menées par un alpha plus gros. Ils chassent les chevreuils qu'ils aperçoivent.",
-    "Ils ne vous attaquent que si vous frappez l'un d'eux : alors toute la meute se retourne contre vous."
+    "Ils ne vous attaquent que si vous frappez l'un d'eux : alors toute la meute se retourne contre vous.",
+    "En arène, dès qu'ils sont deux sur le même héros, ils l'encerclent à 2 m. Après 2 s, ils bondissent chacun leur tour, à 1 s d'écart, puis tournent 5 s autour de lui avant de recommencer."
   ],
   "model": "loup",
   "states": [
@@ -40,18 +41,7 @@
       "sources": [
         "MeleeAttacks/Enemy_Wolf_Lunge"
       ],
-      "description": "Une morsure portée en s'élançant vers sa proie. Une parade l'étourdit. En arène, il bondit dès 4,5 m, sur 4 m, puis s'écarte à 4,5 m avant la morsure suivante. Le chef de meute aussi.",
-      "states": []
-    },
-    {
-      "id": "choc",
-      "name": "Coup pesant",
-      "kind": "melee",
-      "parry": "stun",
-      "sources": [
-        "MeleeAttacks/Enemy_Wolf_Slam"
-      ],
-      "description": "Un second coup, un peu plus fort que la morsure. Une parade l'étourdit.",
+      "description": "Une morsure portée en s'élançant vers sa proie. Une parade l'étourdit. En arène, un loup seul bondit dès 4,5 m, sur 4 m, puis s'écarte à 4,5 m avant la morsure suivante. Le chef de meute aussi.",
       "states": []
     }
   ],

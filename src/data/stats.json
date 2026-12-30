@@ -50,7 +50,8 @@
     "formula": [
       "Tirée par l'hôte à chaque coup qui touche.",
       "Dégâts moyens = dégâts × (1 + chance × (multiplicateur − 1)).",
-      "Au-delà de 100 %, le surplus devient des dégâts critiques (+1 % par 1 %)."
+      "Au-delà de 100 %, le surplus devient des dégâts critiques (+1 % par 1 %).",
+      "Les dégâts des états et du [[state:courroux]] ne sont jamais critiques."
     ]
   },
   {
@@ -95,7 +96,8 @@
     "bounds": "à fixer",
     "summary": "Renforce Brûlure, Saignement, Gel et Empoisonnement.",
     "formula": [
-      "Dégâts d'un tic × (1 + bonus)."
+      "Dégâts d'un tic × (1 + bonus).",
+      "Jamais critiques."
     ]
   },
   {
@@ -599,7 +601,7 @@
     "summary": "Or reçu à chaque vague. Bourse personnelle.",
     "formula": [
       "Or de la vague : le même pour tout le groupe, selon la jauge.",
-      "Or reçu = or de la vague × (1 + bonus de ta [[stat:luck|Fortune]], +75 % au plus). Aucun objet ni bénédiction ne donne plus d'or autrement. Chacun a sa bourse.",
+      "Or reçu = or de la vague × (1 + 75 % × ([[stat:luck|Fortune]] ÷ 100)^0,6). Aucun objet ni bénédiction ne donne plus d'or autrement. Chacun a sa bourse.",
       "La jauge part de 100 % et se vide pendant la vague : finir vite paie plus.",
       "Une vague finie rapporte au moins un tiers de son or, même jauge vide. Chacun commence avec 250 or."
     ]
@@ -632,7 +634,7 @@
       "2. Épique : 25 % × (C ÷ 100)^1,4.",
       "3. Rare : R + (100 % − R) × 0,9 × C ÷ 100, où R = 10 % + 0,6 % × étage.",
       "4. Sinon, Commun. Jamais de Légendaire tiré.",
-      "Or des vagues : +75 % au plus, quelle que soit ta Fortune."
+      "Or des vagues (valeurs proposées) : +19 % à 10 de Fortune, +49 % à 50, +75 % à 100."
     ]
   },
   {
@@ -663,10 +665,11 @@
     "id": "tree",
     "name": "Fragments de sortilège",
     "family": "Or et tirage",
-    "base": "4 au départ, 400 or pièce",
-    "bounds": "54 pour tout l'arbre, dont 4 donnés",
+    "base": "3 au départ, 500 or pièce",
+    "bounds": "24 pour l'arbre de Guts, 1 par rang",
     "summary": "Points de l'arbre.",
     "formula": [
+      "On en gagne 1 par niveau jusqu'à l'étage 24, et 2 par apôtre vaincu.",
       "Tous les 6 points : un état prédisposé plus fort, ou 2 Dés du destin."
     ]
   },

@@ -138,7 +138,8 @@
       "description": "Le bras crache une vague de feu en forme de goutte, longue de 7 m : 2 m de large à la sortie, 3,5 m au bout. Il dépend de la [[stat:pow|Puissance]] et [[state:ralentissement|ralentit]] les ennemis de 25 à 50 % selon la charge.",
       "details": [
         "Un clic tire presque aussitôt. Maintenir charge les dégâts et le ralentissement ; relâché dans le vert, sweet spot : dégâts ×1,5 et 8 m de portée.",
-        "L'ennemi touché recule de 3 m, moins sa [[stat:ten]], et l'attaque ou le sort qu'il préparait est retardé d'1 s, sans être annulé. Sans effet sur un mini-boss, un apôtre ou un boss.",
+        "À bout portant, un ennemi à 1,50 m au plus subit ×1,5 dégâts, boss compris.",
+        "L'ennemi touché recule de 4 m, moins sa [[stat:ten]] (2 m à 50 %), et l'attaque ou le sort qu'il préparait est retardé d'1 s, sans être annulé. Sans effet sur un mini-boss, un apôtre ou un boss.",
         "Le ralentissement est plus faible sur les boss.",
         "Décidé, pas encore en jeu : chaque tir coûtera 50 de rage.",
         "Touche E. Il se joue en plus de l'arbalète, dès le départ."
